@@ -13,11 +13,14 @@ jobs:
   crear-pr:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Abrir Pull Request hacia main si no existe
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          PR_ABIERTA=$(gh pr list --head "${{ github.ref_name }}" --base main --state open --json number --jq 'length')
+          PR_ABIERTA=$(gh pr list -R "${{ github.repository }}" --head "${{ github.ref_name }}" --base main --state open --json number --jq 'length')
           if [ "$PR_ABIERTA" -eq "0" ]; then
-            gh pr create --base main --head "${{ github.ref_name }}" --title "Cambios de ${{ github.ref_name }}" --body "Pull Request generada automaticamente al subir cambios desde ${{ github.ref_name }}." --assignee erikcitoo
+            gh pr create -R "${{ github.repository }}" --base main --head "${{ github.ref_name }}" --title "Cambios de ${{ github.ref_name }}" --body "Pull Request generada automaticamente al subir cambios desde ${{ github.ref_name }}." --assignee erikcitoo
           fi
