@@ -15,4 +15,4 @@ if %ERRORLEVEL% NEQ 0 (
     exit /b
 )
 echo Abriendo proyecto en GDevelop...
-start "" "%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe" "%~dp0game.json"
+start "" "%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe" "%~dp0Videojuego.json"
