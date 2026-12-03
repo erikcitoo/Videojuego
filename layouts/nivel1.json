@@ -107,7 +107,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "CARGAR TODOS LOS CAMBIOS (NO TOCAR)",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -160,6 +159,42 @@
                 "0",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+              },
+              "parameters": [
+                "",
+                "\"Layout_Protagonista\"",
+                "0",
+                "0",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+              },
+              "parameters": [
+                "",
+                "\"Layout_Jefe\"",
+                "0",
+                "0",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+              },
+              "parameters": [
+                "",
+                "\"Layout_Estados_Reinicio\"",
+                "0",
+                "0",
+                ""
+              ]
             }
           ]
         },
@@ -190,6 +225,20 @@
             "includeConfig": 0
           },
           "target": "Eventos_Estados_Reinicio"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Eventos_Personajes"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Eventos_Escenario"
         }
       ],
       "parameters": []
