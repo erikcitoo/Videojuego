@@ -1,0 +1,11 @@
+preferences:
+  autosaveOnPreview: true
+  showDeprecatedInstructionWarning: true
+  eventsSheetZoomLevel: 100
+toolbarButtons:
+  - name: Bajar cambios (main)
+    icon: "⬇️"
+    npmScript: git-pull
+  - name: Subir mi rama
+    icon: "⬆️"
+    npmScript: git-sync

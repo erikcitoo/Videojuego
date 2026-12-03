@@ -1,0 +1,7 @@
+{
+  "name": "proyecto-videojuego-piloto",
+  "scripts": {
+    "git-pull": "git fetch origin && git pull origin main",
+    "git-sync": "git add . && git commit -m \"Actualizacion de progreso\" && git push -u origin HEAD"
+  }
+}
