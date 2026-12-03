@@ -10,7 +10,7 @@ if "%ERRORLEVEL%"=="0" (
 
 echo Descargando ultimos cambios aprobados desde GitHub...
 git fetch origin
-git pull origin main
+git pull --no-edit origin main
 if %ERRORLEVEL% NEQ 0 (
     echo [ERROR] Hubo un problema al sincronizar con GitHub. No abras GDevelop y avisa a Erik.
     pause
