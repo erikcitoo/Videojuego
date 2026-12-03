@@ -1,0 +1,23 @@
+name: Crear Pull Request Automaticamente
+
+on:
+  push:
+    branches-ignore:
+      - main
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  crear-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Abrir Pull Request hacia main si no existe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          PR_ABIERTA=$(gh pr list --head "${{ github.ref_name }}" --base main --state open --json number --jq 'length')
+          if [ "$PR_ABIERTA" -eq "0" ]; then
+            gh pr create --base main --head "${{ github.ref_name }}" --title "Cambios de ${{ github.ref_name }}" --body "Pull Request generada automaticamente al subir cambios desde ${{ github.ref_name }}." --assignee erikcitoo
+          fi
