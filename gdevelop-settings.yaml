@@ -3,9 +3,6 @@ preferences:
   showDeprecatedInstructionWarning: true
   eventsSheetZoomLevel: 100
 toolbarButtons:
-  - name: Bajar cambios (main)
-    icon: "⬇️"
-    npmScript: git-pull
-  - name: Subir mi rama
+  - name: Subir mi rama (pulsa Ctrl+S antes)
     icon: "⬆️"
     npmScript: git-sync

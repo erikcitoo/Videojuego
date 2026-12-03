@@ -91,7 +91,16 @@
     "currentPlatform": "GDevelop JS platform"
   },
   "resources": {
-    "resources": []
+    "resources": [
+      {
+        "file": "assets/escenarios/fondo.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo.jpg",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ]
   },
   "objects": [],
   "objectsFolderStructure": {
@@ -129,6 +138,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/eventos_estados_reinicio"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_personajes"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_escenario"
     }
   ],
   "externalEventsFolderStructure": {
@@ -145,6 +162,12 @@
       },
       {
         "itemName": "Eventos_Estados_Reinicio"
+      },
+      {
+        "itemName": "Eventos_Personajes"
+      },
+      {
+        "itemName": "Eventos_Escenario"
       }
     ]
   },
@@ -164,6 +187,18 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_interfaz"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_protagonista"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_jefe"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_estados_reinicio"
     }
   ],
   "externalLayoutsFolderStructure": {
@@ -177,6 +212,15 @@
       },
       {
         "itemName": "Layout_Interfaz"
+      },
+      {
+        "itemName": "Layout_Protagonista"
+      },
+      {
+        "itemName": "Layout_Jefe"
+      },
+      {
+        "itemName": "Layout_Estados_Reinicio"
       }
     ]
   }
