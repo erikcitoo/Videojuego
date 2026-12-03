@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Manual del Equipo (Instalación, GDevelop 5 y GitHub)
+    url: https://github.com/erikcitoo/Videojuego/blob/main/docs/MANUAL_EQUIPO.md
+    about: Consulta cómo abrir el proyecto, guardar en GDevelop 5 y subir cambios.
+  - name: Convenciones Técnicas (Nombres, Capas y Variables)
+    url: https://github.com/erikcitoo/Videojuego/blob/main/docs/CONVENCIONES_TECNICAS.md
+    about: Revisa las reglas de snake_case, prefijos, capas y formatos de recursos en assets/.
