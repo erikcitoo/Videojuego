@@ -91,7 +91,16 @@
     "currentPlatform": "GDevelop JS platform"
   },
   "resources": {
-    "resources": []
+    "resources": [
+      {
+        "file": "assets/escenarios/fondo.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo.jpg",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ]
   },
   "objects": [],
   "objectsFolderStructure": {
