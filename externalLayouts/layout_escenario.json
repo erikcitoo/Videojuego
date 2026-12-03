@@ -1,7 +1,25 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Layout_Escenario",
-  "instances": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 779,
+      "keepRatio": true,
+      "layer": "",
+      "name": "NewSprite",
+      "persistentUuid": "27b084ea-8a63-49e7-9e33-81c8b65d7a0b",
+      "width": 1335,
+      "x": -38,
+      "y": -36,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
   "editionSettings": {
     "grid": false,
     "gridType": "rectangular",
