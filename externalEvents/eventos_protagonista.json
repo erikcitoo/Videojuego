@@ -1,33 +1,5 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Eventos_Protagonista",
-  "events": [
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "Scene3D::CameraFarPlane"
-          },
-          "parameters": [
-            "",
-            "=",
-            "21",
-            "",
-            ""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "HideCursor"
-          },
-          "parameters": [
-            ""
-          ]
-        }
-      ]
-    }
-  ]
+  "events": []
 }
