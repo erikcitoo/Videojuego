@@ -151,6 +151,46 @@
           "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/c693a024a868728da3e9e91c9d23513306582bda6ba10191afc24d6c5667dd5e_Explosion1.png",
           "name": "Explosion1.png"
         }
+      },
+      {
+        "file": "assets/escenarios/fondo 3d.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo 3d.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/plataforma suelo.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/plataforma suelo.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/suelo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/suelo.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },

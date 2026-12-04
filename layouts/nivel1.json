@@ -32,86 +32,6 @@
   "instances": [],
   "objects": [
     {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "Fondos_escena_1",
-      "persistentUuid": "270f055f-c650-4ba9-8e1d-f1f5e9a52090",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "Enrafaga",
-          "persistentUuid": "0f8ab598-d168-4704-8b68-350e8fe9fa76",
-          "type": "boolean",
-          "value": true
-        },
-        {
-          "name": "DuracionFase",
-          "persistentUuid": "36bb4bc6-1f31-4d9f-b992-df04d16689c0",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "Esperapetardo_1",
-          "persistentUuid": "aec4fadf-c86e-45d1-9a11-079abbda417b",
-          "type": "number",
-          "value": 0.1
-        }
-      ],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/mascleta_definitiva.webp",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 1376,
-                        "y": 0
-                      },
-                      {
-                        "x": 1376,
-                        "y": 768
-                      },
-                      {
-                        "x": 0,
-                        "y": 768
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "additive": true,
       "assetStoreId": "635bd2782e4f1d6c7d4664c19650c5c5347e6c81075e91fe8b4c5b5b4e0b000d",
       "destroyWhenNoParticles": true,
@@ -254,6 +174,136 @@
       "variables": [],
       "effects": [],
       "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Fondos_escena_1",
+      "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/fondo 3d.webp",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1376,
+                        "y": 0
+                      },
+                      {
+                        "x": 1376,
+                        "y": 768
+                      },
+                      {
+                        "x": 0,
+                        "y": 768
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "NewSprite",
+      "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "canBeGrabbed": true,
+          "name": "Platform",
+          "platformType": "NormalPlatform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/suelo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 49
+                      },
+                      {
+                        "x": 2752,
+                        "y": 49
+                      },
+                      {
+                        "x": 2752,
+                        "y": 445
+                      },
+                      {
+                        "x": 0,
+                        "y": 445
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -270,6 +320,9 @@
       },
       {
         "objectName": "Explosion2"
+      },
+      {
+        "objectName": "NewSprite"
       }
     ]
   },
@@ -502,6 +555,10 @@
     {
       "name": "Opacity",
       "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Platform",
+      "type": "PlatformBehavior::PlatformBehavior"
     },
     {
       "name": "Resizable",
