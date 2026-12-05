@@ -182,7 +182,26 @@
       "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "Enrafaga",
+          "persistentUuid": "6253e2e6-dd6e-4d9d-b295-bb6d7ad71f4d",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "name": "DuracionFase",
+          "persistentUuid": "5b576a8b-7660-44d9-83ba-a8ab1a02ed9d",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Esperapetardo_1",
+          "persistentUuid": "e4aaf70b-4ed5-4dd1-af15-237d051e441a",
+          "type": "number",
+          "value": 0
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -247,10 +266,10 @@
       "effects": [],
       "behaviors": [
         {
-          "canBeGrabbed": true,
           "name": "Platform",
-          "platformType": "NormalPlatform",
           "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "NormalPlatform",
           "yGrabOffset": 0
         }
       ],

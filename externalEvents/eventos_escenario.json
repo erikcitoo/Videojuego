@@ -287,16 +287,6 @@
             },
             {
               "type": {
-                "value": "ParticleSystem::ParticleAlpha2"
-              },
-              "parameters": [
-                "CartoonSmokeBlast",
-                "=",
-                "90"
-              ]
-            },
-            {
-              "type": {
                 "value": "SetZOrder"
               },
               "parameters": [
