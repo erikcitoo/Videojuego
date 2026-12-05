@@ -21,7 +21,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.546875,
+    "zoomFactor": 0.7130377630690397,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",
@@ -32,10 +32,154 @@
   "instances": [],
   "objects": [
     {
+      "additive": true,
+      "assetStoreId": "635bd2782e4f1d6c7d4664c19650c5c5347e6c81075e91fe8b4c5b5b4e0b000d",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 650,
+      "emitterForceMin": 300,
+      "flow": 4000,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 300,
+      "name": "HitImpact",
+      "particleAlpha1": 255,
+      "particleAlpha2": 190,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 255,
+      "particleBlue2": 60,
+      "particleColor1": "255;255;255",
+      "particleColor2": "255;200;60",
+      "particleGravityX": 0,
+      "particleGravityY": 1,
+      "particleGreen1": 255,
+      "particleGreen2": 200,
+      "particleLifeTimeMax": 0.25,
+      "particleLifeTimeMin": 0.12,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 65,
+      "particleSize2": 17,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "f92f8540-3281-4291-a4be-4c96770a622e",
+      "rendererParam1": 64,
+      "rendererParam2": 16,
+      "rendererType": "Quad",
+      "tank": 30,
+      "textureParticleName": "Streak.png",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 0,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "additive": false,
+      "assetStoreId": "f5b691e46e089910660407ccd48e875e21065603da6952d39d0a2c99481fac17",
+      "destroyWhenNoParticles": false,
+      "emitterAngleA": 0,
+      "emitterAngleB": 20,
+      "emitterForceMax": 500,
+      "emitterForceMin": 300,
+      "flow": 170,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 500,
+      "name": "CartoonSmokeBlast",
+      "particleAlpha1": 90,
+      "particleAlpha2": 15,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 50,
+      "particleAngle2": 50,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 255,
+      "particleBlue2": 255,
+      "particleColor1": "255;255;255",
+      "particleColor2": "255;255;255",
+      "particleGravityX": 0,
+      "particleGravityY": -180,
+      "particleGreen1": 255,
+      "particleGreen2": 255,
+      "particleLifeTimeMax": 1,
+      "particleLifeTimeMin": 0.5,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 1,
+      "particleSize2": 80,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "b7887761-a9b6-4463-bda7-b8e5e45c2ada",
+      "rendererParam1": 1,
+      "rendererParam2": 1,
+      "rendererType": "Quad",
+      "tank": 30,
+      "textureParticleName": "CartoonSmokeBlast.png",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 0,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "additive": false,
+      "assetStoreId": "2b50d7cce9b82bcb13ce8c058df37c85ddb3ffc6ce9ee91c2b8869d203ba470e",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 200,
+      "emitterForceMin": 200,
+      "flow": 100,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 1000,
+      "name": "Explosion2",
+      "particleAlpha1": 120,
+      "particleAlpha2": 80,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 33,
+      "particleBlue2": 192,
+      "particleColor1": "245;163;33",
+      "particleColor2": "240;221;192",
+      "particleGravityX": 0,
+      "particleGravityY": 0,
+      "particleGreen1": 163,
+      "particleGreen2": 221,
+      "particleLifeTimeMax": 0.5,
+      "particleLifeTimeMin": 0.5,
+      "particleRed1": 245,
+      "particleRed2": 240,
+      "particleSize1": 100,
+      "particleSize2": 0,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "1a10bd0d-98c0-4209-9734-45cf8bc22457",
+      "rendererParam1": 1,
+      "rendererParam2": 1,
+      "rendererType": "Quad",
+      "tank": 30,
+      "textureParticleName": "Explosion1.png",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 10,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "NewSprite",
-      "persistentUuid": "f96f0e65-54a1-4a69-b728-5b9e383ccb8b",
+      "name": "Fondos_escena_1",
+      "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -52,7 +196,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/fondo.jpg",
+                  "image": "assets/escenarios/fondo 3d.webp",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -72,16 +216,85 @@
                         "y": 0
                       },
                       {
-                        "x": 1024,
+                        "x": 1376,
                         "y": 0
                       },
                       {
-                        "x": 1024,
-                        "y": 571
+                        "x": 1376,
+                        "y": 768
                       },
                       {
                         "x": 0,
-                        "y": 571
+                        "y": 768
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "NewSprite",
+      "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "canBeGrabbed": true,
+          "name": "Platform",
+          "platformType": "NormalPlatform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/suelo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 49
+                      },
+                      {
+                        "x": 2752,
+                        "y": 49
+                      },
+                      {
+                        "x": 2752,
+                        "y": 445
+                      },
+                      {
+                        "x": 0,
+                        "y": 445
                       }
                     ]
                   ]
@@ -96,6 +309,18 @@
   "objectsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
+      {
+        "objectName": "Fondos_escena_1"
+      },
+      {
+        "objectName": "HitImpact"
+      },
+      {
+        "objectName": "CartoonSmokeBlast"
+      },
+      {
+        "objectName": "Explosion2"
+      },
       {
         "objectName": "NewSprite"
       }
@@ -330,6 +555,10 @@
     {
       "name": "Opacity",
       "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Platform",
+      "type": "PlatformBehavior::PlatformBehavior"
     },
     {
       "name": "Resizable",
