@@ -323,6 +323,320 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Fallera",
+      "persistentUuid": "6cb45b1d-20a5-48de-a4bb-41d647a8e5c7",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "assets/personajes/plr_fallera",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.09,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera18.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera19.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera20.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera21.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera22.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera23.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera24.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera25.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 27,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 201
+                      },
+                      {
+                        "x": 159,
+                        "y": 455
+                      },
+                      {
+                        "x": 27,
+                        "y": 455
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -342,6 +656,9 @@
       },
       {
         "objectName": "NewSprite"
+      },
+      {
+        "objectName": "Fallera"
       }
     ]
   },
