@@ -327,7 +327,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "NewSprite2",
+      "name": "Fallera",
       "persistentUuid": "6cb45b1d-20a5-48de-a4bb-41d647a8e5c7",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -658,7 +658,7 @@
         "objectName": "NewSprite"
       },
       {
-        "objectName": "NewSprite2"
+        "objectName": "Fallera"
       }
     ]
   },
