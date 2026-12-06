@@ -91,7 +91,108 @@
     "currentPlatform": "GDevelop JS platform"
   },
   "resources": {
-    "resources": []
+    "resources": [
+      {
+        "file": "assets/escenarios/fondo.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/fondo upv.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo upv.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/mascleta_definitiva.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/mascleta_definitiva.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Streak.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Streak.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/GDevelop/e0929ecf1cd03b0acda6c5891d6fe58a0839847726a0907bb90d2851a1804a13_Streak.png",
+          "name": "Streak.png"
+        }
+      },
+      {
+        "file": "assets/CartoonSmokeBlast.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "CartoonSmokeBlast.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/971c74ddfb7396b4a871d3949e0970d50be470c636b91142362c15a3431ed63c_CartoonSmokeBlast.png",
+          "name": "CartoonSmokeBlast.png"
+        }
+      },
+      {
+        "file": "assets/Explosion1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion1.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/c693a024a868728da3e9e91c9d23513306582bda6ba10191afc24d6c5667dd5e_Explosion1.png",
+          "name": "Explosion1.png"
+        }
+      },
+      {
+        "file": "assets/escenarios/fondo 3d.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/fondo 3d.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/plataforma suelo.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/plataforma suelo.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/suelo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/suelo.png",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ]
   },
   "objects": [],
   "objectsFolderStructure": {
@@ -129,6 +230,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/eventos_estados_reinicio"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_personajes"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_escenario"
     }
   ],
   "externalEventsFolderStructure": {
@@ -145,6 +254,12 @@
       },
       {
         "itemName": "Eventos_Estados_Reinicio"
+      },
+      {
+        "itemName": "Eventos_Personajes"
+      },
+      {
+        "itemName": "Eventos_Escenario"
       }
     ]
   },
@@ -164,6 +279,18 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_interfaz"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_protagonista"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_jefe"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_estados_reinicio"
     }
   ],
   "externalLayoutsFolderStructure": {
@@ -177,6 +304,15 @@
       },
       {
         "itemName": "Layout_Interfaz"
+      },
+      {
+        "itemName": "Layout_Protagonista"
+      },
+      {
+        "itemName": "Layout_Jefe"
+      },
+      {
+        "itemName": "Layout_Estados_Reinicio"
       }
     ]
   }
