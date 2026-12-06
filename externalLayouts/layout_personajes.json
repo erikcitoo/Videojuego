@@ -1,7 +1,25 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Layout_Personajes",
-  "instances": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 463,
+      "keepRatio": true,
+      "layer": "",
+      "name": "Fallera",
+      "persistentUuid": "b86d031d-fbfb-4fb1-b307-aec348e02d44",
+      "width": 135,
+      "x": 65,
+      "y": 208,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
   "editionSettings": {
     "grid": false,
     "gridType": "rectangular",

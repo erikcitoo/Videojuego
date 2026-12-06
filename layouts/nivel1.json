@@ -328,7 +328,7 @@
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
       "name": "Fallera",
-      "persistentUuid": "78df440e-526a-4a72-81a8-4291252d8352",
+      "persistentUuid": "4dfbc67d-59b5-4272-81af-db3f703528d1",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -336,7 +336,7 @@
       "behaviors": [],
       "animations": [
         {
-          "name": "assets/personajes/Fallera",
+          "name": "assets/personajes/plr_fallera",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -346,7 +346,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera2.png",
+                  "image": "assets/personajes/plr_fallera10.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -382,7 +382,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera3.png",
+                  "image": "assets/personajes/plr_fallera11.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -418,7 +418,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera4.png",
+                  "image": "assets/personajes/plr_fallera12.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -454,7 +454,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera5.png",
+                  "image": "assets/personajes/plr_fallera13.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -490,7 +490,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera6.png",
+                  "image": "assets/personajes/plr_fallera14.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -526,7 +526,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera7.png",
+                  "image": "assets/personajes/plr_fallera15.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -562,7 +562,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera8.png",
+                  "image": "assets/personajes/plr_fallera16.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -598,7 +598,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/Fallera9.png",
+                  "image": "assets/personajes/plr_fallera17.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
