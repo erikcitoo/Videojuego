@@ -399,6 +399,70 @@
         "name": "assets/personajes/plr_fallera17.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera18.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera19.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera21.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera22.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera23.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera24.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera25.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
