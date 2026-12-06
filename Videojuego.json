@@ -191,6 +191,78 @@
         "name": "assets/escenarios/suelo.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/personajes/Fallera.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/Fallera9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/Fallera9.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
