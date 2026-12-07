@@ -463,6 +463,86 @@
         "name": "assets/personajes/plr_fallera25.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/Pared.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Pared.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite3.png\"}",
+        "name": "NewSprite3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Proyectil_provisional.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Proyectil_provisional.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Proyectil_provisional2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Proyectil_provisional2.png\"}",
+        "name": "Proyectil_provisional2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Proyectil_provisional3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Proyectil_provisional3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/Pared.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Temporal (alexis)/Pared.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/Proyectil_provisional3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Temporal (alexis)/Proyectil_provisional3.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -538,7 +618,12 @@
   "testsFolderStructure": {
     "folderName": "__ROOT"
   },
-  "eventsFunctionsExtensions": [],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/health"
+    }
+  ],
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,

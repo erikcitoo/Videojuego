@@ -7,24 +7,43 @@
       "conditions": [
         {
           "type": {
-            "value": "Scene3D::CameraFarPlane"
+            "value": "MouseButtonFromTextPressed"
           },
           "parameters": [
             "",
-            "=",
-            "21",
-            "",
-            ""
+            "\"Left\""
           ]
         }
       ],
       "actions": [
         {
           "type": {
-            "value": "HideCursor"
+            "value": "Create"
           },
           "parameters": [
+            "",
+            "Proyectil_provisional",
+            "Fallera.X()+5",
+            "Fallera.Y()+15",
             ""
+          ]
+        },
+        {
+          "type": {
+            "value": "SetZOrder"
+          },
+          "parameters": [
+            "Proyectil_provisional",
+            "=",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "Wait"
+          },
+          "parameters": [
+            "2"
           ]
         }
       ]

@@ -1,7 +1,42 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Layout_Protagonista",
-  "instances": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 1128,
+      "layer": "",
+      "name": "Pared",
+      "opacity": 0,
+      "persistentUuid": "89519e12-5bd3-49a2-8fb8-8febd661145b",
+      "width": 926,
+      "x": -322,
+      "y": -280,
+      "zOrder": 2,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 0,
+      "height": 1168,
+      "layer": "",
+      "name": "Pared",
+      "opacity": 0,
+      "persistentUuid": "efce12a1-1ecd-42a9-9069-412b916a5549",
+      "width": 926,
+      "x": 1027,
+      "y": -306,
+      "zOrder": 3,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
   "editionSettings": {
     "grid": false,
     "gridType": "rectangular",
@@ -14,7 +49,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.546875,
+    "zoomFactor": 0.5653158055126306,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",
