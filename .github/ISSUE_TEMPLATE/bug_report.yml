@@ -1,26 +1,20 @@
-name: Reportar un error (QA)
-description: Formulario estructurado para registrar fallos del videojuego en GDevelop 5
+name: Reportar un Bug
+description: Informa de un fallo en el juego o en una escena
 title: "[BUG]: "
-labels: ["bug"]
+labels: ["Bug"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Utiliza este formulario para registrar cualquier fallo detectado al probar el juego.
-        En la barra lateral derecha, selecciona en **Assignees** al compañero responsable del área afectada.
-
   - type: dropdown
-    id: area
+    id: rama
     attributes:
-      label: Área afectada
-      description: Selecciona el módulo del videojuego donde ocurre el error
+      label: Rama afectada
       options:
-        - Protagonista (Alexis / Marta)
-        - Jefe y Enemigos (Pablo / Marta)
-        - Escenarios y Colisiones (Laura)
-        - Interfaz UI y Menús (Jaume)
-        - Audio y Sonido (Adrián)
-        - Integración / GitHub (Erik)
+        - main (Integración)
+        - qa/integracion-erik
+        - feat/protagonista-alexis
+        - feat/jefe-pablo
+        - feat/ui-jaume
+        - art/escenarios-laura
+        - audio/sonido-adrian
     validations:
       required: true
 
@@ -28,67 +22,47 @@ body:
     id: gravedad
     attributes:
       label: Gravedad
-      description: Evalúa cuánto afecta este fallo al funcionamiento del juego
       options:
-        - Crítico - Impide jugar, cierra el juego o bloquea main
-        - Alto - Mecánica principal rota sin alternativa
-        - Medio - Fallo funcional secundario o visual notable
-        - Bajo - Detalle estético menor, sonido o texto
+        - Crítico
+        - Alto
+        - Medio
+        - Bajo
     validations:
       required: true
 
   - type: dropdown
-    id: rama
+    id: nivel_qa
     attributes:
-      label: Rama afectada
-      description: ¿En qué rama estabas probando cuando apareció el fallo?
+      label: Nivel o Caso QA relacionado
       options:
-        - main (Versión integrada)
-        - feat/protagonista-alexis
-        - feat/jefe-pablo
-        - art/personajes-marta
-        - art/escenarios-laura
-        - ui/interfaz-jaume
-        - audio/sonido-adrian
-        - qa/integracion-erik
+        - Nivel 1
+        - QA-01 - Desplazamiento lateral (Alexis)
+        - QA-02 - Salto y gravedad (Alexis)
+        - QA-03 - Disparo continuo (Alexis)
+        - QA-04 - Colisiones de la protagonista (Alexis)
+        - QA-05 - Pérdida de vidas (Alexis)
+        - QA-06 - Invulnerabilidad temporal (Alexis)
+        - QA-07 - Recepción de daño del jefe (Pablo)
+        - QA-08 - Ataque rasante (Pablo)
+        - QA-09 - Lluvia de proyectiles (Pablo)
+        - QA-10 - Triple disparo (Pablo)
+        - QA-11 - Transición entre fases (Pablo)
+        - QA-12 - Animaciones de los personajes (Pablo)
+        - QA-13 - Visibilidad de los proyectiles (Jaume)
+        - QA-14 - Actualización de la interfaz (Jaume)
+        - QA-15 - Coherencia del escenario (Laura)
+        - QA-16 - Reproducción de sonido (Adrián)
+        - QA-17 - Victoria y derrota (Erik)
+        - QA-18 - Reinicio del nivel (Erik)
+        - QA-19 - Dificultad del combate (Alexis, Pablo, Jaume)
+        - QA-20 - Funcionamiento en navegador (Cada responsable)
     validations:
       required: true
 
   - type: textarea
-    id: pasos
+    id: descripcion
     attributes:
-      label: Pasos para reproducir el error
-      description: Describe paso a paso cómo provocar el fallo en GDevelop 5
-      placeholder: |
-        1. Abrir Vista previa en la escena...
-        2. Mover al protagonista hacia...
-        3. Pulsar la tecla...
+      label: Qué ocurre y cómo reproducirlo
+      placeholder: Explica paso a paso qué estabas haciendo cuando saltó el error...
     validations:
       required: true
-
-  - type: textarea
-    id: esperado
-    attributes:
-      label: Resultado esperado vs. Resultado actual
-      description: Explica qué debería ocurrir y qué ocurre realmente
-      placeholder: |
-        Esperado: El personaje choca contra el borde de la plataforma.
-        Actual: El personaje atraviesa la plataforma y cae al vacío.
-    validations:
-      required: true
-
-  - type: textarea
-    id: notas
-    attributes:
-      label: Capturas o notas adicionales (Opcional)
-      description: Puedes arrastrar y soltar aquí una captura de pantalla o vídeo corto del fallo
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checklist
-    attributes:
-      label: Comprobación previa
-      options:
-        - label: He comprobado que este error no está ya reportado en la pestaña Issues.
-          required: true
