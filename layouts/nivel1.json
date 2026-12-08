@@ -889,7 +889,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "jefe_provisional",
+      "name": "jefe_provisional_alexis_",
       "persistentUuid": "8ea3772a-533b-44b6-b41c-8e8b221b76c9",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1003,7 +1003,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "Proyectil_provisional_jefe",
+      "name": "Proyectil_provisional_jefe_alexis_",
       "persistentUuid": "e6eac947-a2e3-4083-9806-e6cf10f282e6",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1093,10 +1093,10 @@
         "objectName": "Proyectil_provisional"
       },
       {
-        "objectName": "Proyectil_provisional_jefe"
+        "objectName": "Proyectil_provisional_jefe_alexis_"
       },
       {
-        "objectName": "jefe_provisional"
+        "objectName": "jefe_provisional_alexis_"
       }
     ]
   },

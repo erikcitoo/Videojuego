@@ -165,7 +165,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Sistema de salud protagonista",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -209,6 +208,40 @@
             },
             {
               "type": {
+                "value": "PlatformBehavior::JumpSpeed"
+              },
+              "parameters": [
+                "Fallera",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
+              },
+              "parameters": [
+                "Fallera",
+                "FireBullet",
+                "no",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetMaxAmmoOp"
+              },
+              "parameters": [
+                "Fallera",
+                "FireBullet",
+                "=",
+                "0",
+                ""
+              ]
+            },
+            {
+              "type": {
                 "value": "OpacityCapability::OpacityBehavior::SetValue"
               },
               "parameters": [
@@ -229,7 +262,7 @@
               },
               "parameters": [
                 "Fallera",
-                "jefe_provisional",
+                "jefe_provisional_alexis_",
                 "",
                 "",
                 ""
@@ -291,7 +324,7 @@
               },
               "parameters": [
                 "Fallera",
-                "Proyectil_provisional_jefe",
+                "Proyectil_provisional_jefe_alexis_",
                 "",
                 "",
                 ""
@@ -369,11 +402,11 @@
             "value": "FireBullet::FireBullet::Fire"
           },
           "parameters": [
-            "jefe_provisional",
+            "jefe_provisional_alexis_",
             "FireBullet",
-            "jefe_provisional.X()",
-            "jefe_provisional.Y()+10",
-            "Proyectil_provisional_jefe",
+            "jefe_provisional_alexis_.X()",
+            "jefe_provisional_alexis_.Y() + 10",
+            "Proyectil_provisional_jefe_alexis_",
             "180",
             "250",
             ""
@@ -384,7 +417,7 @@
             "value": "SetZOrder"
           },
           "parameters": [
-            "Proyectil_provisional_jefe",
+            "Proyectil_provisional_jefe_alexis_",
             "=",
             "1"
           ]
