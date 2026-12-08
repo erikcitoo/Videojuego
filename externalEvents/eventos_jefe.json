@@ -1,5 +1,23 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Eventos_Jefe",
-  "events": []
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "AnimatableCapability::AnimatableBehavior::Index"
+          },
+          "parameters": [
+            "jefe_provisional_alexis_",
+            "Animation",
+            "=",
+            "1"
+          ]
+        }
+      ],
+      "actions": []
+    }
+  ]
 }
