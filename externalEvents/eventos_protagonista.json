@@ -103,6 +103,32 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Right\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AdvancedJump::HorizontalDash::SimulateDashKey"
+              },
+              "parameters": [
+                "Fallera",
+                "HorizontalDash",
+                ""
+              ]
+            }
+          ]
         }
       ],
       "parameters": []
@@ -128,32 +154,6 @@
           },
           "parameters": [
             "Proyectil_provisional",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "MouseButtonFromTextPressed"
-          },
-          "parameters": [
-            "",
-            "\"Right\""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "AdvancedJump::HorizontalDash::SimulateDashKey"
-          },
-          "parameters": [
-            "Fallera",
-            "HorizontalDash",
             ""
           ]
         }
