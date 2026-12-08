@@ -1,26 +1,26 @@
-name: Reportar un error (QA)
-description: Formulario estructurado para registrar fallos del videojuego en GDevelop 5
+name: Reportar un Bug
+description: Informa de un fallo en el juego, escena o mecánica
 title: "[BUG]: "
-labels: ["bug"]
+labels: ["Bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Utiliza este formulario para registrar cualquier fallo detectado al probar el juego.
-        En la barra lateral derecha, selecciona en **Assignees** al compañero responsable del área afectada.
+        Completa los datos para que GitHub etiquete el fallo y lo asigne automáticamente al responsable.
 
   - type: dropdown
-    id: area
+    id: rama
     attributes:
-      label: Área afectada
-      description: Selecciona el módulo del videojuego donde ocurre el error
+      label: Rama afectada
+      description: ¿En qué rama estabas probando cuando apareció el error?
       options:
-        - Protagonista (Alexis / Marta)
-        - Jefe y Enemigos (Pablo / Marta)
-        - Escenarios y Colisiones (Laura)
-        - Interfaz UI y Menús (Jaume)
-        - Audio y Sonido (Adrián)
-        - Integración / GitHub (Erik)
+        - main (Integración)
+        - qa/integracion-erik
+        - feat/protagonista-alexis
+        - feat/jefe-pablo
+        - feat/ui-jaume
+        - art/escenarios-laura
+        - audio/sonido-adrian
     validations:
       required: true
 
@@ -28,60 +28,96 @@ body:
     id: gravedad
     attributes:
       label: Gravedad
-      description: Evalúa cuánto afecta este fallo al funcionamiento del juego
+      description: Impacto del fallo en el juego
       options:
-        - Crítico - Impide jugar, cierra el juego o bloquea main
-        - Alto - Mecánica principal rota sin alternativa
-        - Medio - Fallo funcional secundario o visual notable
-        - Bajo - Detalle estético menor, sonido o texto
+        - Crítico
+        - Alto
+        - Medio
+        - Bajo
     validations:
       required: true
 
   - type: dropdown
-    id: rama
+    id: nivel
     attributes:
-      label: Rama afectada
-      description: ¿En qué rama estabas probando cuando apareció el fallo?
+      label: Nivel o Escena afectada
+      description: Escena o pantalla donde ocurre el problema
       options:
-        - main (Versión integrada)
-        - feat/protagonista-alexis
-        - feat/jefe-pablo
-        - art/personajes-marta
-        - art/escenarios-laura
-        - ui/interfaz-jaume
-        - audio/sonido-adrian
-        - qa/integracion-erik
+        - Nivel 1
+        - Menú Principal
+        - Pantalla Victoria / Derrota
+        - Otro / General
+    validations:
+      required: true
+
+  - type: dropdown
+    id: caso_qa
+    attributes:
+      label: Caso QA relacionado
+      description: Si el fallo corresponde a una prueba de la tabla QA, selecciónala aquí (si no, deja "Ninguno / Bug libre")
+      options:
+        - Ninguno / Bug libre
+        - QA-01 - Desplazamiento lateral (Alexis)
+        - QA-02 - Salto y gravedad (Alexis)
+        - QA-03 - Disparo continuo (Alexis)
+        - QA-04 - Colisiones de la protagonista (Alexis)
+        - QA-05 - Pérdida de vidas (Alexis)
+        - QA-06 - Invulnerabilidad temporal (Alexis)
+        - QA-07 - Recepción de daño del jefe (Pablo)
+        - QA-08 - Ataque rasante (Pablo)
+        - QA-09 - Lluvia de proyectiles (Pablo)
+        - QA-10 - Triple disparo (Pablo)
+        - QA-11 - Transición entre fases (Pablo)
+        - QA-12 - Animaciones de los personajes (Pablo)
+        - QA-13 - Visibilidad de los proyectiles (Jaume)
+        - QA-14 - Actualización de la interfaz (Jaume)
+        - QA-15 - Coherencia del escenario (Laura)
+        - QA-16 - Reproducción de sonido (Adrián)
+        - QA-17 - Victoria y derrota (Erik)
+        - QA-18 - Reinicio del nivel (Erik)
+        - QA-19 - Dificultad del combate (Alexis, Pablo, Jaume)
+        - QA-20 - Funcionamiento en navegador (Cada responsable)
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del problema
+      description: Explica de forma clara qué falla
+      placeholder: Ej. Al recibir daño del jefe en la fase 2, la protagonista pierde todas las vidas de golpe en lugar de una.
     validations:
       required: true
 
   - type: textarea
     id: pasos
     attributes:
-      label: Pasos para reproducir el error
-      description: Describe paso a paso cómo provocar el fallo en GDevelop 5
-      placeholder: |
-        1. Abrir Vista previa en la escena...
-        2. Mover al protagonista hacia...
-        3. Pulsar la tecla...
+      label: Pasos para reproducirlo
+      description: Indica los pasos exactos para provocar el error en GDevelop
+      value: |
+        1. Abrir la escena...
+        2. Pulsar/hacer...
+        3. Ocurre el fallo cuando...
     validations:
       required: true
 
   - type: textarea
-    id: esperado
+    id: esperado_vs_real
     attributes:
-      label: Resultado esperado vs. Resultado actual
-      description: Explica qué debería ocurrir y qué ocurre realmente
+      label: Comportamiento esperado vs. real
+      description: Qué debería haber pasado y qué ocurre en su lugar
       placeholder: |
-        Esperado: El personaje choca contra el borde de la plataforma.
-        Actual: El personaje atraviesa la plataforma y cae al vacío.
+        - **Esperado:** ...
+        - **Real:** ...
     validations:
       required: true
 
   - type: textarea
-    id: notas
+    id: capturas_diagnostico
     attributes:
-      label: Capturas o notas adicionales (Opcional)
-      description: Puedes arrastrar y soltar aquí una captura de pantalla o vídeo corto del fallo
+      label: Capturas de pantalla, vídeos o Informe de diagnóstico
+      description: Arrastra aquí imágenes o clips cortos (MP4/GIF), pégalos directamente con Ctrl+V, o copia el aviso del Informe de diagnóstico de GDevelop 5.
+      placeholder: Pega aquí tus capturas (Ctrl+V) o el texto del Informe de diagnóstico de GDevelop...
     validations:
       required: false
 
@@ -90,5 +126,7 @@ body:
     attributes:
       label: Comprobación previa
       options:
-        - label: He comprobado que este error no está ya reportado en la pestaña Issues.
+        - label: He revisado que este fallo no esté ya abierto en la pestaña Issues.
+          required: true
+        - label: He actualizado mi copia local antes de probar (1 - Abrir Videojuego).
           required: true

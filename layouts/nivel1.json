@@ -948,10 +948,10 @@
               },
               "parameters": [
                 "",
-                "\"Layout_Escenario\"",
+                "\"Layout_Personajes\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -960,10 +960,10 @@
               },
               "parameters": [
                 "",
-                "\"Layout_Personajes\"",
+                "\"Layout_Escenario\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -975,7 +975,7 @@
                 "\"Layout_Interfaz\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -987,7 +987,7 @@
                 "\"Layout_Protagonista\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -999,7 +999,7 @@
                 "\"Layout_Jefe\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -1011,7 +1011,7 @@
                 "\"Layout_Estados_Reinicio\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             }
           ]
