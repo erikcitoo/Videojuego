@@ -37,20 +37,29 @@ if errorlevel 1 (
     exit /b 1
 )
 
-:: 5. Buscar GDevelop 5 y abrir el proyecto
-set "GDEV_EXE="
-if exist "%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe"
-if exist "%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe" set "GDEV_EXE=%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe"
-if exist "%ProgramFiles%\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%ProgramFiles%\GDevelop 5\GDevelop 5.exe"
-if exist "%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe"
+:: 5. Buscar GDevelop 5 (accesos directos del menu Inicio + rutas directas)
+set "GD_PATH="
+if exist "%APPDATA%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk" (
+    set "GD_PATH=%APPDATA%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk"
+) else if exist "%ProgramData%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk" (
+    set "GD_PATH=%ProgramData%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk"
+) else if exist "%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe" (
+    set "GD_PATH=%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe"
+) else if exist "%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe" (
+    set "GD_PATH=%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe"
+) else if exist "%ProgramFiles%\GDevelop 5\GDevelop 5.exe" (
+    set "GD_PATH=%ProgramFiles%\GDevelop 5\GDevelop 5.exe"
+) else if exist "%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe" (
+    set "GD_PATH=%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe"
+)
 
 echo.
-if defined GDEV_EXE (
+if defined GD_PATH (
     echo [OK] Todo sincronizado. Abriendo GDevelop 5...
-    start "" "%GDEV_EXE%" "%~dp0Videojuego.json"
+    start "" "%GD_PATH%" "%~dp0Videojuego.json"
 ) else (
-    echo [OK] Todo sincronizado, pero no se encontro GDevelop 5 en la ruta estandar.
+    echo [OK] Todo sincronizado, pero no se encontro GDevelop 5.
     echo Abre GDevelop 5 manualmente y carga: %~dp0Videojuego.json
-    echo [AVISO] Avisa a Erik por privado de esto, asi podra solucionarte y que se te abra automaticamente. <3
+    echo [AVISO] Avisa a Erik de esta situación para que te lo solicione. Gracias <3
     pause
 )
