@@ -191,6 +191,14 @@
         "name": "assets/escenarios/suelo.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_fondo_escena_1.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_fondo_escena_1.jpg",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },

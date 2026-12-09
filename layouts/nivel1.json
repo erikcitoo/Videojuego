@@ -215,7 +215,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/fondo 3d.webp",
+                  "image": "assets/escenarios/env_fondo_escena_1.jpg",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -235,16 +235,16 @@
                         "y": 0
                       },
                       {
-                        "x": 1376,
+                        "x": 1935,
                         "y": 0
                       },
                       {
-                        "x": 1376,
-                        "y": 768
+                        "x": 1935,
+                        "y": 1080
                       },
                       {
                         "x": 0,
-                        "y": 768
+                        "y": 1080
                       }
                     ]
                   ]
@@ -342,24 +342,6 @@
       },
       {
         "objectName": "NewSprite"
-      },
-      {
-        "objectName": "Fallera"
-      },
-      {
-        "objectName": "NewSprite2"
-      },
-      {
-        "objectName": "Pared"
-      },
-      {
-        "objectName": "Proyectil_provisional"
-      },
-      {
-        "objectName": "Proyectil_provisional_jefe_alexis_"
-      },
-      {
-        "objectName": "jefe_provisional_alexis_"
       }
     ]
   },
@@ -586,20 +568,8 @@
       "type": "EffectCapability::EffectBehavior"
     },
     {
-      "name": "FireBullet",
-      "type": "FireBullet::FireBullet"
-    },
-    {
       "name": "Flippable",
       "type": "FlippableCapability::FlippableBehavior"
-    },
-    {
-      "name": "Health",
-      "type": "Health::Health"
-    },
-    {
-      "name": "HorizontalDash",
-      "type": "AdvancedJump::HorizontalDash"
     },
     {
       "name": "Opacity",
