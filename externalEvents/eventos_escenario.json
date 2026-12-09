@@ -7,10 +7,22 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "name": "Efectos_Mascleta_Fondo",
+      "name": "=== CAMARA Y EFECTOS ===",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Alterna ráfagas y pausas aleatorias de la mascletà usando los temporizadores FaseMascleta y DisparoPetardo"
+        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
@@ -29,7 +41,7 @@
                 "value": "ResetObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"FaseMascleta\""
               ]
             },
@@ -38,7 +50,7 @@
                 "value": "ResetObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"DisparoPetardo\""
               ]
             }
@@ -52,8 +64,8 @@
                 "value": "BooleanObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Enrafaga",
+                "env_fondo_escena_1",
+                "en_rafaga",
                 "True",
                 ""
               ]
@@ -63,10 +75,10 @@
                 "value": "CompareObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"FaseMascleta\"",
                 ">",
-                "Fondos_escena_1.DuracionFase"
+                "env_fondo_escena_1.duracion_fase"
               ]
             }
           ],
@@ -76,8 +88,8 @@
                 "value": "SetBooleanObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Enrafaga",
+                "env_fondo_escena_1",
+                "en_rafaga",
                 "False",
                 ""
               ]
@@ -87,8 +99,8 @@
                 "value": "SetNumberObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "DuracionFase",
+                "env_fondo_escena_1",
+                "duracion_fase",
                 "=",
                 "RandomFloatInRange(0.8, 1.8)"
               ]
@@ -98,7 +110,7 @@
                 "value": "ResetObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"FaseMascleta\""
               ]
             }
@@ -112,8 +124,8 @@
                 "value": "BooleanObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Enrafaga",
+                "env_fondo_escena_1",
+                "en_rafaga",
                 "False",
                 ""
               ]
@@ -123,10 +135,10 @@
                 "value": "CompareObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"FaseMascleta\"",
                 ">",
-                "Fondos_escena_1.DuracionFase"
+                "env_fondo_escena_1.duracion_fase"
               ]
             }
           ],
@@ -136,8 +148,8 @@
                 "value": "SetBooleanObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Enrafaga",
+                "env_fondo_escena_1",
+                "en_rafaga",
                 "True",
                 ""
               ]
@@ -147,8 +159,8 @@
                 "value": "SetNumberObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "DuracionFase",
+                "env_fondo_escena_1",
+                "duracion_fase",
                 "=",
                 "RandomFloatInRange(1.5, 3.5)"
               ]
@@ -158,7 +170,7 @@
                 "value": "ResetObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"FaseMascleta\""
               ]
             }
@@ -172,8 +184,8 @@
                 "value": "BooleanObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Enrafaga",
+                "env_fondo_escena_1",
+                "en_rafaga",
                 "True",
                 ""
               ]
@@ -183,10 +195,10 @@
                 "value": "CompareObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"DisparoPetardo\"",
                 ">",
-                "Fondos_escena_1.Esperapetardo_1"
+                "env_fondo_escena_1.espera_petardo_1"
               ]
             }
           ],
@@ -197,7 +209,7 @@
               },
               "parameters": [
                 "",
-                "HitImpact",
+                "env_hit_impact",
                 "RandomInRange(150, 1100)",
                 "RandomInRange(400, 520)",
                 "\"Fondo\""
@@ -208,7 +220,7 @@
                 "value": "SetZOrder"
               },
               "parameters": [
-                "HitImpact",
+                "env_hit_impact",
                 "=",
                 "6"
               ]
@@ -218,8 +230,8 @@
                 "value": "SetNumberObjectVariable"
               },
               "parameters": [
-                "Fondos_escena_1",
-                "Esperapetardo_1",
+                "env_fondo_escena_1",
+                "espera_petardo_1",
                 "=",
                 "RandomFloatInRange(0.05, 0.18)"
               ]
@@ -229,7 +241,7 @@
                 "value": "ResetObjectTimer"
               },
               "parameters": [
-                "Fondos_escena_1",
+                "env_fondo_escena_1",
                 "\"DisparoPetardo\""
               ]
             }
@@ -256,7 +268,7 @@
                   },
                   "parameters": [
                     "",
-                    "Explosion2",
+                    "env_explosion_2",
                     "RandomInRange(150, 1100)",
                     "RandomInRange(430, 540)",
                     "\"Fondo\""
@@ -267,7 +279,7 @@
                     "value": "SetZOrder"
                   },
                   "parameters": [
-                    "Explosion2",
+                    "env_explosion_2",
                     "=",
                     "5"
                   ]
@@ -278,7 +290,7 @@
                   },
                   "parameters": [
                     "",
-                    "CartoonSmokeBlast",
+                    "env_humo_mascleta",
                     "RandomInRange(150, 1100)",
                     "RandomInRange(400, 520)",
                     "\"Fondo\""
@@ -289,7 +301,7 @@
                     "value": "ParticleSystem::EmitterAngle"
                   },
                   "parameters": [
-                    "CartoonSmokeBlast",
+                    "env_humo_mascleta",
                     "=",
                     "-90"
                   ]
@@ -299,7 +311,7 @@
                     "value": "SetZOrder"
                   },
                   "parameters": [
-                    "CartoonSmokeBlast",
+                    "env_humo_mascleta",
                     "=",
                     "4"
                   ]
@@ -309,7 +321,7 @@
                     "value": "ParticleSystem::ParticleAlpha2"
                   },
                   "parameters": [
-                    "CartoonSmokeBlast",
+                    "env_humo_mascleta",
                     "=",
                     "25"
                   ]

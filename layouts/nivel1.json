@@ -42,7 +42,7 @@
       "flow": 4000,
       "jumpForwardInTimeOnCreation": 0,
       "maxParticleNb": 300,
-      "name": "HitImpact",
+      "name": "env_hit_impact",
       "particleAlpha1": 255,
       "particleAlpha2": 190,
       "particleAlphaRandomness1": 0,
@@ -90,7 +90,7 @@
       "flow": 170,
       "jumpForwardInTimeOnCreation": 0,
       "maxParticleNb": 500,
-      "name": "CartoonSmokeBlast",
+      "name": "env_humo_mascleta",
       "particleAlpha1": 90,
       "particleAlpha2": 15,
       "particleAlphaRandomness1": 0,
@@ -138,7 +138,7 @@
       "flow": 100,
       "jumpForwardInTimeOnCreation": 0,
       "maxParticleNb": 1000,
-      "name": "Explosion2",
+      "name": "env_explosion_2",
       "particleAlpha1": 120,
       "particleAlpha2": 80,
       "particleAlphaRandomness1": 0,
@@ -178,25 +178,25 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "Fondos_escena_1",
+      "name": "env_fondo_escena_1",
       "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [
         {
-          "name": "Enrafaga",
+          "name": "en_rafaga",
           "persistentUuid": "6253e2e6-dd6e-4d9d-b295-bb6d7ad71f4d",
           "type": "boolean",
           "value": true
         },
         {
-          "name": "DuracionFase",
+          "name": "duracion_fase",
           "persistentUuid": "5b576a8b-7660-44d9-83ba-a8ab1a02ed9d",
           "type": "number",
           "value": 0
         },
         {
-          "name": "Esperapetardo_1",
+          "name": "espera_petardo_1",
           "persistentUuid": "e4aaf70b-4ed5-4dd1-af15-237d051e441a",
           "type": "number",
           "value": 0
@@ -258,7 +258,7 @@
     {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "NewSprite",
+      "name": "env_suelo_plaza",
       "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -329,19 +329,19 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "objectName": "Fondos_escena_1"
+        "objectName": "env_fondo_escena_1"
       },
       {
-        "objectName": "HitImpact"
+        "objectName": "env_hit_impact"
       },
       {
-        "objectName": "CartoonSmokeBlast"
+        "objectName": "env_humo_mascleta"
       },
       {
-        "objectName": "Explosion2"
+        "objectName": "env_explosion_2"
       },
       {
-        "objectName": "NewSprite"
+        "objectName": "env_suelo_plaza"
       }
     ]
   },
