@@ -1,38 +1,44 @@
 @echo off
-title Subir cambios a GitHub
+title Subir Cambios a GitHub
 cd /d "%~dp0"
 
-if "%~1"=="--desde-gdevelop" goto saltar_comprobacion
-
+:: 1. Comprobar que GDevelop esta cerrado para asegurar que guardo todo en disco
 tasklist /FI "IMAGENAME eq GDevelop 5.exe" 2>NUL | find /I "GDevelop 5.exe" >NUL
-if errorlevel 1 goto saltar_comprobacion
-
-echo [AVISO] GDevelop 5 sigue abierto (o quedo un proceso en segundo plano).
-echo Guarda tu trabajo en GDevelop y cierralo antes de subir cambios.
-pause
-exit /b
-
-:saltar_comprobacion
-for /f "tokens=*" %%i in ('git branch --show-current') do set RAMA=%%i
-if "%RAMA%"=="main" (
-    echo [ERROR] Estas en la rama main. No se puede subir directo aqui. Avisa a Erik.
+if not errorlevel 1 (
+    echo [ERROR] Tienes GDevelop 5 abierto. Guarda (Ctrl+S), cierralo y vuelve a ejecutar este archivo.
     pause
-    exit /b
+    exit /b 1
 )
 
-echo Rama actual: %RAMA%
-git status -s
-echo.
-set /p MSG="Escribe brevemente que has hecho (o pulsa Enter): "
-if "%MSG%"=="" set MSG=Actualizacion en %RAMA%
+:: 2. Limpiar bloqueos o .autosave rastreados
+if exist ".git\MERGE_HEAD" (
+    git merge --abort >nul 2>&1
+    git reset --merge >nul 2>&1
+)
+git rm -f --cached *.autosave >nul 2>&1
 
-git add -A
-git commit -m "%MSG%"
-git push -u origin "%RAMA%"
+:: 3. Guardar cambios locales en la rama actual
+git add .
+git commit -m "Actualizacion de cambios en GDevelop"
 
+:: 4. Traer novedades de main antes de subir
+git fetch origin
+git merge origin/main --no-edit
 if errorlevel 1 (
-    echo [ERROR] No se pudieron subir los cambios. Revisa tu conexion o avisa a Erik.
-) else (
-    echo [OK] Cambios subidos a %RAMA%. La Pull Request se creara automaticamente en GitHub.
+    git merge --abort >nul 2>&1
+    echo [ERROR] Conflicto al mezclar con main. Tu trabajo local esta a salvo, avisa a Erik por privado.
+    pause
+    exit /b 1
 )
+
+:: 5. Subir a la rama activa del companero
+git push -u origin HEAD
+if errorlevel 1 (
+    echo [ERROR] No se pudo subir a GitHub. Revisa tu conexion o credenciales. Ejecuta otra vez, si ves que vuelve a fallar, avisa a Erik por privado.
+    pause
+    exit /b 1
+)
+
+echo.
+echo [OK] Cambios subidos correctamente a GitHub. Erik lo comprobará pronto...
 pause
