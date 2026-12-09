@@ -335,7 +335,6 @@
       "effects": [],
       "behaviors": [
         {
-          "isFolded": true,
           "name": "FireBullet",
           "type": "FireBullet::FireBullet",
           "FireCooldown": 0.25,
@@ -366,6 +365,7 @@
           "RandomizedAngle": 0
         },
         {
+          "isFolded": true,
           "name": "Health",
           "type": "Health::Health",
           "Health": 3,
@@ -394,6 +394,7 @@
           "PercentDamageReduction": 0
         },
         {
+          "isFolded": true,
           "name": "HorizontalDash",
           "type": "AdvancedJump::HorizontalDash",
           "PlatformerCharacter": "PlatformerObject",
@@ -413,6 +414,7 @@
           "CanDash": true
         },
         {
+          "isFolded": true,
           "name": "PlatformerConfigurationStack",
           "type": "AdvancedJump::PlatformerConfigurationStack",
           "PlatformerCharacter": "PlatformerObject"
@@ -964,8 +966,8 @@
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
-                    "y": 0
+                    "x": 21,
+                    "y": 20.5
                   },
                   "centerPoint": {
                     "automatic": true,
