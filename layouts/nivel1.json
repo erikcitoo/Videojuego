@@ -342,6 +342,24 @@
       },
       {
         "objectName": "NewSprite"
+      },
+      {
+        "objectName": "Fallera"
+      },
+      {
+        "objectName": "NewSprite2"
+      },
+      {
+        "objectName": "Pared"
+      },
+      {
+        "objectName": "Proyectil_provisional"
+      },
+      {
+        "objectName": "Proyectil_provisional_jefe_alexis_"
+      },
+      {
+        "objectName": "jefe_provisional_alexis_"
       }
     ]
   },
@@ -374,10 +392,10 @@
               },
               "parameters": [
                 "",
-                "\"Layout_Escenario\"",
+                "\"Layout_Personajes\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -386,10 +404,10 @@
               },
               "parameters": [
                 "",
-                "\"Layout_Personajes\"",
+                "\"Layout_Escenario\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -401,7 +419,7 @@
                 "\"Layout_Interfaz\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -413,7 +431,7 @@
                 "\"Layout_Protagonista\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -425,7 +443,7 @@
                 "\"Layout_Jefe\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             },
             {
@@ -437,7 +455,7 @@
                 "\"Layout_Estados_Reinicio\"",
                 "0",
                 "0",
-                ""
+                "0"
               ]
             }
           ]
@@ -568,8 +586,20 @@
       "type": "EffectCapability::EffectBehavior"
     },
     {
+      "name": "FireBullet",
+      "type": "FireBullet::FireBullet"
+    },
+    {
       "name": "Flippable",
       "type": "FlippableCapability::FlippableBehavior"
+    },
+    {
+      "name": "Health",
+      "type": "Health::Health"
+    },
+    {
+      "name": "HorizontalDash",
+      "type": "AdvancedJump::HorizontalDash"
     },
     {
       "name": "Opacity",
