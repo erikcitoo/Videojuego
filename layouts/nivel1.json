@@ -27,7 +27,12 @@
     "gameEditorMode": "instances-editor",
     "editorMode": "2d-editor"
   },
-  "objectsGroups": [],
+  "objectsGroups": [
+    {
+      "name": "Grupo_Suelos",
+      "objects": []
+    }
+  ],
   "variables": [],
   "instances": [],
   "objects": [
@@ -259,20 +264,12 @@
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
       "name": "env_suelo_plaza",
-      "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
+      "persistentUuid": "3ff480a3-cb41-4830-9dcb-892f00a112ef",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Platform",
-          "type": "PlatformBehavior::PlatformBehavior",
-          "canBeGrabbed": true,
-          "platformType": "NormalPlatform",
-          "yGrabOffset": 0
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "",
@@ -284,7 +281,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/suelo.png",
+                  "image": "assets/escenarios/env_suelo_plaza.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -301,19 +298,19 @@
                     [
                       {
                         "x": 0,
-                        "y": 49
+                        "y": 55
                       },
                       {
                         "x": 2752,
-                        "y": 49
+                        "y": 55
                       },
                       {
                         "x": 2752,
-                        "y": 445
+                        "y": 275
                       },
                       {
                         "x": 0,
-                        "y": 445
+                        "y": 275
                       }
                     ]
                   ]
@@ -574,10 +571,6 @@
     {
       "name": "Opacity",
       "type": "OpacityCapability::OpacityBehavior"
-    },
-    {
-      "name": "Platform",
-      "type": "PlatformBehavior::PlatformBehavior"
     },
     {
       "name": "Resizable",

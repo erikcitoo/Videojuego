@@ -262,23 +262,6 @@
     {
       "angle": 0,
       "customSize": true,
-      "depth": 1,
-      "height": 306,
-      "keepRatio": true,
-      "layer": "",
-      "name": "env_suelo_plaza",
-      "persistentUuid": "04c01924-5b4b-4bd5-85fb-8a9a2e0bf289",
-      "width": 1286,
-      "x": -6,
-      "y": 543,
-      "zOrder": 18,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
       "depth": 1.00139082058,
       "height": 720,
       "keepRatio": true,

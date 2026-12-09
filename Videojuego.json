@@ -93,30 +93,6 @@
   "resources": {
     "resources": [
       {
-        "file": "assets/escenarios/fondo.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/fondo upv.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo upv.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/mascleta_definitiva.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/mascleta_definitiva.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/Streak.png",
         "kind": "image",
         "metadata": "",
@@ -153,50 +129,18 @@
         }
       },
       {
-        "file": "assets/escenarios/fondo 3d.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo 3d.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/plataforma suelo.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/plataforma suelo.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/suelo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/suelo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/escenarios/env_fondo_escena_1.jpg",
         "kind": "image",
         "metadata": "",
         "name": "assets/escenarios/env_fondo_escena_1.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_suelo_plaza.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_suelo_plaza.png",
         "smoothed": true,
         "userAdded": false
       }
