@@ -1,5 +1,5 @@
 @echo off
-title Lanzador GDevelop - Sincronizacion con GitHub
+title Lanzador GDevelop - Sincronizacion
 cd /d "%~dp0"
 
 :: 1. Evitar sincronizar con GDevelop abierto
@@ -32,11 +32,25 @@ if errorlevel 1 (
     echo.
     echo [ERROR] Hay un conflicto real con main. Revertiendo para no bloquear tu carpeta...
     git merge --abort >nul 2>&1
-    echo No abras GDevelop y avisa a Erik por privado.
+    echo No abras GDevelop y avisa a Erik.
     pause
     exit /b 1
 )
 
+:: 5. Buscar GDevelop 5 y abrir el proyecto
+set "GDEV_EXE="
+if exist "%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%LOCALAPPDATA%\Programs\GDevelop 5\GDevelop 5.exe"
+if exist "%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe" set "GDEV_EXE=%LOCALAPPDATA%\Programs\gdevelop\GDevelop 5.exe"
+if exist "%ProgramFiles%\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%ProgramFiles%\GDevelop 5\GDevelop 5.exe"
+if exist "%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe" set "GDEV_EXE=%ProgramFiles(x86)%\GDevelop 5\GDevelop 5.exe"
+
 echo.
-echo [OK] Todo sincronizado. Abriendo GDevelop...
-start "" "Videojuego.json"
+if defined GDEV_EXE (
+    echo [OK] Todo sincronizado. Abriendo GDevelop 5...
+    start "" "%GDEV_EXE%" "%~dp0Videojuego.json"
+) else (
+    echo [OK] Todo sincronizado, pero no se encontro GDevelop 5 en la ruta estandar.
+    echo Abre GDevelop 5 manualmente y carga: %~dp0Videojuego.json
+    echo [AVISO] Avisa a Erik por privado de esto, asi podra solucionarte y que se te abra automaticamente. <3
+    pause
+)
