@@ -1,0 +1,157 @@
+name: Auto-etiquetar y Asignar Bugs
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  etiquetar_y_asignar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Asignar etiquetas y responsables
+        uses: actions/github-script@v7
+        with:
+          script: |
+            // Sustituye USUARIO_... por el usuario exacto de GitHub de cada miembro (sin @)
+            const USUARIOS = {
+              erik: 'erikcitoo',
+              alexis: 'Hxpnotik',
+              pablo: 'USUARIO_PABLO',
+              jaume: 'USUARIO_JAUME',
+              laura: 'pellicerlaura80-ctrl',
+              marta: 'martaseguiis',
+              adrian: 'adrianbou8899-sketch'
+            };
+
+            const body = context.payload.issue.body || '';
+            const sections = body.split(/^### /m).slice(1);
+            const labels = new Set(['Bug']);
+            const assignees = new Set();
+
+            const normalize = (str) =>
+              str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+            let ramaAsignada = null;
+            let qaAsignado = false;
+
+            for (const section of sections) {
+              const lines = section.split(/\r?\n/);
+              const heading = normalize(lines[0].trim());
+              const rawValue = lines.slice(1).join(' ').trim();
+              const value = normalize(rawValue);
+
+              if (!rawValue || rawValue === '_No response_') continue;
+
+              // 1. Rama -> Etiqueta de área y responsable por defecto
+              if (heading.includes('rama') || heading.includes('area') || heading.includes('parte')) {
+                if (value.includes('protagonista') || value.includes('alexis')) {
+                  labels.add('Protagonista');
+                  ramaAsignada = [USUARIOS.alexis];
+                } else if (value.includes('jefe') || value.includes('pablo')) {
+                  labels.add('Jefe');
+                  ramaAsignada = [USUARIOS.pablo];
+                } else if (value.includes('ui') || value.includes('interfaz') || value.includes('jaume')) {
+                  labels.add('UI');
+                  ramaAsignada = [USUARIOS.jaume];
+                } else if (value.includes('art') || value.includes('escenario') || value.includes('laura') || value.includes('marta')) {
+                  labels.add('Arte');
+                  ramaAsignada = [USUARIOS.laura, USUARIOS.marta];
+                } else if (value.includes('audio') || value.includes('sonido') || value.includes('adrian')) {
+                  labels.add('Audio');
+                  ramaAsignada = [USUARIOS.adrian];
+                } else if (value.includes('integracion') || value.includes('qa/') || value.includes('erik') || value === 'main') {
+                  labels.add('Integración');
+                  ramaAsignada = [USUARIOS.erik];
+                }
+              }
+
+              // 2. Gravedad -> Crítico, Alto, Medio, Bajo
+              if (heading.includes('gravedad') || heading.includes('prioridad') || heading.includes('severidad')) {
+                if (value.includes('critico')) labels.add('Crítico');
+                else if (value.includes('alto')) labels.add('Alto');
+                else if (value.includes('medio')) labels.add('Medio');
+                else if (value.includes('bajo')) labels.add('Bajo');
+              }
+
+              // 3. Caso QA -> Etiqueta QA-XX y responsable según "Corrige:"
+              const qaMatches = rawValue.match(/\bQA-(0[1-9]|1[0-9]|20)\b/gi);
+              if (qaMatches) {
+                for (const match of qaMatches) {
+                  const qa = match.toUpperCase();
+                  labels.add(qa);
+
+                  if (['QA-01', 'QA-02', 'QA-03', 'QA-04', 'QA-05', 'QA-06'].includes(qa)) {
+                    assignees.add(USUARIOS.alexis);
+                    qaAsignado = true;
+                  } else if (['QA-07', 'QA-08', 'QA-09', 'QA-10', 'QA-11', 'QA-12'].includes(qa)) {
+                    assignees.add(USUARIOS.pablo);
+                    qaAsignado = true;
+                  } else if (['QA-13', 'QA-14'].includes(qa)) {
+                    assignees.add(USUARIOS.jaume);
+                    qaAsignado = true;
+                  } else if (qa === 'QA-15') {
+                    assignees.add(USUARIOS.laura);
+                    qaAsignado = true;
+                  } else if (qa === 'QA-16') {
+                    assignees.add(USUARIOS.adrian);
+                    qaAsignado = true;
+                  } else if (['QA-17', 'QA-18'].includes(qa)) {
+                    assignees.add(USUARIOS.erik);
+                    qaAsignado = true;
+                  } else if (qa === 'QA-19') {
+                    assignees.add(USUARIOS.alexis);
+                    assignees.add(USUARIOS.pablo);
+                    assignees.add(USUARIOS.jaume);
+                    qaAsignado = true;
+                  }
+                }
+              }
+
+              // 4. Nivel -> Crea y asigna la etiqueta si no es un código QA
+              if (heading.includes('nivel') && !qaMatches) {
+                const levelLabel = rawValue.trim();
+                try {
+                  await github.rest.issues.createLabel({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    name: levelLabel,
+                    color: '0e8a16'
+                  });
+                } catch (e) {}
+                labels.add(levelLabel);
+              }
+            }
+
+            // Si no había un QA específico (ej. Nivel 1 o QA-20), asigna según la rama
+            if (!qaAsignado && ramaAsignada) {
+              for (const u of ramaAsignada) assignees.add(u);
+            }
+
+            // Aplicar etiquetas
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              labels: Array.from(labels)
+            });
+
+            // Aplicar responsables (filtrando placeholders sin rellenar)
+            const validAssignees = Array.from(assignees).filter(
+              (u) => u && !u.startsWith('USUARIO_')
+            );
+
+            if (validAssignees.length > 0) {
+              try {
+                await github.rest.issues.addAssignees({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: context.issue.number,
+                  assignees: validAssignees
+                });
+              } catch (err) {
+                core.warning(`No se pudo asignar algún usuario: ${err.message}`);
+              }
+            }

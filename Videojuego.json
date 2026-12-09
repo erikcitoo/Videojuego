@@ -539,8 +539,48 @@
       {
         "file": "assets/Temporal (alexis)/Proyectil_provisional3.png",
         "kind": "image",
-        "metadata": "",
+        "metadata": "{\"localFilePath\":\"assets/Temporal (alexis)/Proyectil_provisional3.png\",\"extension\":\".png\"}",
         "name": "assets/Temporal (alexis)/Proyectil_provisional3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/jefe_provisional.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "jefe_provisional.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/jefe_provisional.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Temporal (alexis)/jefe_provisional.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/Proyectil_provisional4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/Temporal (alexis)/Proyectil_provisional4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/Proyectil_provisional.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Temporal (alexis)/Proyectil_provisional.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
         "smoothed": true,
         "userAdded": false
       }
