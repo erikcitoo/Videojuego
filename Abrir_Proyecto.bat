@@ -10,34 +10,55 @@ if not errorlevel 1 (
     exit /b 1
 )
 
-:: 2. Desbloquear automaticamente cualquier fusion atascada anterior
+:: 2. Limpiar cualquier fusion o rebase atascado anterior
 if exist ".git\MERGE_HEAD" (
-    echo Limpiando fusion incompleta anterior...
     git merge --abort >nul 2>&1
     git reset --merge >nul 2>&1
 )
+if exist ".git\rebase-merge" git rebase --abort >nul 2>&1
+if exist ".git\rebase-apply" git rebase --abort >nul 2>&1
 
-:: 3. Sacar cualquier .autosave del rastreo de Git sin borrar el archivo local
-git rm -f --cached *.autosave >nul 2>&1
-if not errorlevel 1 (
-    git commit -m "Eliminar autosave del control de Git" >nul 2>&1
+:: 3. Configurar usuario Git local si falta en este PC
+git config user.name >nul 2>&1
+if errorlevel 1 git config user.name "%USERNAME%"
+git config user.email >nul 2>&1
+if errorlevel 1 git config user.email "%USERNAME%@videojuego.local"
+
+:: 4. Eliminar cualquier .autosave o .backup de Git en raiz y subcarpetas (sin borrar del PC)
+git rm -r -f --cached "*.autosave" "*.backup" >nul 2>&1
+
+:: 5. Guardar cambios locales pendientes para dejar la carpeta limpia antes de mezclar
+git add -A >nul 2>&1
+git diff --cached --quiet
+if errorlevel 1 (
+    echo Guardando cambios locales pendientes...
+    git commit -m "Autoguardado local antes de sincronizar" >nul 2>&1
 )
 
-:: 4. Descargar e integrar cambios aprobados de main
+:: 6. Descargar e integrar novedades de main sin bloquearse por metadatos JSON
 echo Descargando ultimos cambios aprobados desde GitHub...
 git fetch origin
-git merge origin/main --no-edit
-
 if errorlevel 1 (
-    echo.
-    echo [ERROR] Hay un conflicto real con main. Revertiendo para no bloquear tu carpeta...
-    git merge --abort >nul 2>&1
-    echo No abras GDevelop y avisa a Erik.
+    echo [ERROR] No se pudo conectar con GitHub. Revisa tu internet.
     pause
     exit /b 1
 )
 
-:: 5. Buscar GDevelop 5 (accesos directos del menu Inicio + rutas directas)
+git merge origin/main --no-edit >nul 2>&1
+if errorlevel 1 (
+    git merge --abort >nul 2>&1
+    echo Resolviendo diferencias automaticas con main...
+    git merge origin/main -X ours --no-edit >nul 2>&1
+    if errorlevel 1 (
+        git merge --abort >nul 2>&1
+        git reset --merge >nul 2>&1
+        echo [ERROR] No se pudo completar la sincronizacion. Avisa a Erik.
+        pause
+        exit /b 1
+    )
+)
+
+:: 7. Buscar GDevelop 5 y abrir el proyecto
 set "GD_PATH="
 if exist "%APPDATA%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk" (
     set "GD_PATH=%APPDATA%\Microsoft\Windows\Start Menu\Programs\GDevelop 5.lnk"
@@ -60,6 +81,5 @@ if defined GD_PATH (
 ) else (
     echo [OK] Todo sincronizado, pero no se encontro GDevelop 5.
     echo Abre GDevelop 5 manualmente y carga: %~dp0Videojuego.json
-    echo [AVISO] Avisa a Erik de esta situación para que te lo solicione. Gracias <3
     pause
 )
