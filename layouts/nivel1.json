@@ -757,19 +757,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "NewSprite2",
-      "persistentUuid": "67a444ff-a398-4a67-941b-c76fe4344c44",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": []
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "Pared",
+      "name": "env_pared",
       "persistentUuid": "ca8cfa03-d3bc-4eae-801c-5dabd658457a",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -838,7 +826,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "Proyectil_provisional",
+      "name": "plr_proyectil_provisional",
       "persistentUuid": "6eb50178-76de-42fb-9f09-20af1fd6bdce",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -899,7 +887,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "jefe_provisional_alexis_",
+      "name": "boss_provisional_alexis_",
       "persistentUuid": "8ea3772a-533b-44b6-b41c-8e8b221b76c9",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1013,7 +1001,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "Proyectil_provisional_jefe_alexis_",
+      "name": "boss_proyectil_provisional_jefe_alexis_",
       "persistentUuid": "e6eac947-a2e3-4083-9806-e6cf10f282e6",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1444,19 +1432,16 @@
         "objectName": "Fallera"
       },
       {
-        "objectName": "NewSprite2"
+        "objectName": "env_pared"
       },
       {
-        "objectName": "Pared"
+        "objectName": "plr_proyectil_provisional"
       },
       {
-        "objectName": "Proyectil_provisional"
+        "objectName": "boss_proyectil_provisional_jefe_alexis_"
       },
       {
-        "objectName": "Proyectil_provisional_jefe_alexis_"
-      },
-      {
-        "objectName": "jefe_provisional_alexis_"
+        "objectName": "boss_provisional_alexis_"
       },
       {
         "objectName": "ui_velo_jugar"

@@ -86,7 +86,7 @@
                 "FireBullet",
                 "Fallera.X()+80",
                 "Fallera.Y()+200",
-                "Proyectil_provisional",
+                "plr_proyectil_provisional",
                 "0",
                 "330",
                 ""
@@ -97,7 +97,7 @@
                 "value": "SetZOrder"
               },
               "parameters": [
-                "Proyectil_provisional",
+                "plr_proyectil_provisional",
                 "=",
                 "1"
               ]
@@ -141,7 +141,7 @@
             "value": "PosX"
           },
           "parameters": [
-            "Proyectil_provisional",
+            "plr_proyectil_provisional",
             ">=",
             "1300"
           ]
@@ -153,7 +153,7 @@
             "value": "Delete"
           },
           "parameters": [
-            "Proyectil_provisional",
+            "plr_proyectil_provisional",
             ""
           ]
         }
@@ -262,7 +262,7 @@
               },
               "parameters": [
                 "Fallera",
-                "jefe_provisional_alexis_",
+                "boss_provisional_alexis_",
                 "",
                 "",
                 ""
@@ -324,7 +324,7 @@
               },
               "parameters": [
                 "Fallera",
-                "Proyectil_provisional_jefe_alexis_",
+                "boss_proyectil_provisional_jefe_alexis_",
                 "",
                 "",
                 ""
@@ -402,11 +402,11 @@
             "value": "FireBullet::FireBullet::Fire"
           },
           "parameters": [
-            "jefe_provisional_alexis_",
+            "boss_provisional_alexis_",
             "FireBullet",
-            "jefe_provisional_alexis_.X()",
-            "jefe_provisional_alexis_.Y() + 10",
-            "Proyectil_provisional_jefe_alexis_",
+            "boss_provisional_alexis_.X()",
+            "boss_provisional_alexis_.Y() + 10",
+            "boss_proyectil_provisional_jefe_alexis_",
             "180",
             "250",
             ""
@@ -417,7 +417,7 @@
             "value": "SetZOrder"
           },
           "parameters": [
-            "Proyectil_provisional_jefe_alexis_",
+            "boss_proyectil_provisional_jefe_alexis_",
             "=",
             "1"
           ]
