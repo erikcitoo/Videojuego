@@ -680,6 +680,30 @@
         "name": "assets/estados/Black Decorated Button_Idle2.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_inicio.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_inicio.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_derrota.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_derrota.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_victoria.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_victoria.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
