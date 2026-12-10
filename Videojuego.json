@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -676,6 +676,31 @@
       "referenceTo": "/eventsFunctionsExtensions/advancedjump"
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "Health"
+          },
+          {
+            "itemName": "AdvancedProjectile"
+          },
+          {
+            "itemName": "FireBullet"
+          },
+          {
+            "itemName": "AdvancedJump"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
