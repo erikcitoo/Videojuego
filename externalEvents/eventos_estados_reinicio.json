@@ -36,30 +36,10 @@
             },
             {
               "type": {
-                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-              },
-              "parameters": [
-                "ui_texto_estado_provisional",
-                "Text",
-                "=",
-                "\"LA SEMANA DEL FUEGO\""
-              ]
-            },
-            {
-              "type": {
                 "value": "Show"
               },
               "parameters": [
-                "ui_velo_fondo_provisional",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "ui_texto_estado_provisional",
+                "ui_velo_jugar",
                 ""
               ]
             },
@@ -150,15 +130,7 @@
                 "value": "Hide"
               },
               "parameters": [
-                "ui_velo_fondo_provisional"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "ui_texto_estado_provisional"
+                "ui_velo_jugar"
               ]
             },
             {
@@ -215,27 +187,7 @@
             "value": "Show"
           },
           "parameters": [
-            "ui_velo_fondo_provisional",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-          },
-          "parameters": [
-            "ui_texto_estado_provisional",
-            "Text",
-            "=",
-            "\"¡DERROTA!\""
-          ]
-        },
-        {
-          "type": {
-            "value": "Show"
-          },
-          "parameters": [
-            "ui_texto_estado_provisional",
+            "ui_velo_derrota",
             ""
           ]
         },
@@ -390,15 +342,7 @@
             "value": "Hide"
           },
           "parameters": [
-            "ui_texto_estado_provisional"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "ui_velo_fondo_provisional"
+            "ui_velo_derrota"
           ]
         },
         {
