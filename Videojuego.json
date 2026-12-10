@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -193,7 +193,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/escenarios/env_fondo_escena_1.jpg",
+        "file": "assets/personajes/Fallera.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/personajes/Fallera.png",
@@ -591,7 +591,13 @@
     "folderName": "__ROOT"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "s_estado_juego",
+      "type": "string",
+      "value": "inicio"
+    }
+  ],
   "layouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -674,8 +680,40 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/advancedjump"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "Health"
+          },
+          {
+            "itemName": "AdvancedProjectile"
+          },
+          {
+            "itemName": "FireBullet"
+          },
+          {
+            "itemName": "AdvancedJump"
+          },
+          {
+            "itemName": "PanelSpriteButton"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
