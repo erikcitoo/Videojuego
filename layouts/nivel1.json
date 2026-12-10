@@ -347,7 +347,7 @@
           "isFolded": true,
           "name": "FireBullet",
           "type": "FireBullet::FireBullet",
-          "FireCooldown": 0.25,
+          "FireCooldown": 0.4,
           "HasJustFired": false,
           "RotateBullet": true,
           "FiringArc": 45,
@@ -375,6 +375,7 @@
           "RandomizedAngle": 0
         },
         {
+          "isFolded": true,
           "name": "Health",
           "type": "Health::Health",
           "Health": 3,

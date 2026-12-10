@@ -7,7 +7,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Controles",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -89,7 +88,7 @@
                 "Fallera.Y()+200",
                 "Proyectil_provisional",
                 "0",
-                "250",
+                "330",
                 ""
               ]
             },
@@ -165,6 +164,7 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
+      "folded": true,
       "name": "Sistema de salud protagonista",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
