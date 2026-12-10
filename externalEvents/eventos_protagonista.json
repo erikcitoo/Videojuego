@@ -7,7 +7,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Controles",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -89,7 +88,7 @@
                 "Fallera.Y()+200",
                 "Proyectil_provisional",
                 "0",
-                "250",
+                "500",
                 ""
               ]
             },
@@ -409,7 +408,7 @@
             "jefe_provisional_alexis_.Y() + 10",
             "Proyectil_provisional_jefe_alexis_",
             "180",
-            "250",
+            "500",
             ""
           ]
         },

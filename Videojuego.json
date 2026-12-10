@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 289,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -686,34 +686,6 @@
       "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
     }
   ],
-  "eventsFunctionsExtensionsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "folderName": "Custom"
-      },
-      {
-        "folderName": "GDevelop Store",
-        "children": [
-          {
-            "itemName": "Health"
-          },
-          {
-            "itemName": "AdvancedProjectile"
-          },
-          {
-            "itemName": "FireBullet"
-          },
-          {
-            "itemName": "AdvancedJump"
-          },
-          {
-            "itemName": "PanelSpriteButton"
-          }
-        ]
-      }
-    ]
-  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
