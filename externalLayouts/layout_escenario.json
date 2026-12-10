@@ -275,6 +275,23 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 275,
+      "keepRatio": true,
+      "layer": "",
+      "name": "env_suelo_plaza",
+      "persistentUuid": "017c576b-cab4-43ec-9d2f-e4694f8c9f4a",
+      "width": 1288,
+      "x": 0,
+      "y": 547,
+      "zOrder": 18,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "editionSettings": {
