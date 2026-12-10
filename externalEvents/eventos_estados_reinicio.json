@@ -1,5 +1,20 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Eventos_Estados_Reinicio",
-  "events": []
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": []
+    }
+  ]
 }
