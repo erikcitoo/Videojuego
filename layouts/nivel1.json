@@ -1073,7 +1073,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "ui_velo_fondo_provisional",
+      "name": "ui_velo_jugar",
       "persistentUuid": "4c0b1948-7363-4a32-8b51-27950d6e7910",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1091,7 +1091,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/estados/ui_velo_fondo.png",
+                  "image": "assets/ui/ui_boceto_inicio.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -1111,16 +1111,16 @@
                         "y": 0
                       },
                       {
-                        "x": 64,
+                        "x": 1280,
                         "y": 0
                       },
                       {
-                        "x": 64,
-                        "y": 64
+                        "x": 1280,
+                        "y": 720
                       },
                       {
                         "x": 0,
-                        "y": 64
+                        "y": 720
                       }
                     ]
                   ]
@@ -1130,50 +1130,6 @@
           ]
         }
       ]
-    },
-    {
-      "assetStoreId": "",
-      "bold": false,
-      "italic": false,
-      "name": "ui_texto_estado_provisional",
-      "persistentUuid": "c14ef740-f24e-4a7a-b8f5-b2ec5e6b6b4b",
-      "smoothed": true,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "Texta",
-      "font": "assets/estados/BubbleRound.ttf",
-      "textAlignment": "center",
-      "characterSize": 52,
-      "color": {
-        "b": 255,
-        "g": 255,
-        "r": 255
-      },
-      "content": {
-        "bold": false,
-        "isOutlineEnabled": false,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "255;255;255",
-        "outlineThickness": 2,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": true,
-        "underlined": false,
-        "text": "Texta",
-        "font": "assets/estados/BubbleRound.ttf",
-        "textAlignment": "center",
-        "verticalTextAlignment": "top",
-        "characterSize": 52,
-        "lineHeight": 0,
-        "color": "255;255;255"
-      }
     },
     {
       "assetStoreId": "",
@@ -1341,6 +1297,128 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_velo_derrota",
+      "persistentUuid": "dd6eebfe-275d-4714-976e-61eb6dd10fcf",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boceto_derrota.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 720
+                      },
+                      {
+                        "x": 0,
+                        "y": 720
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_velo_victoria",
+      "persistentUuid": "6d778b46-0056-4488-a856-514643702571",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boceto_victoria.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 720
+                      },
+                      {
+                        "x": 0,
+                        "y": 720
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -1380,10 +1458,7 @@
         "objectName": "jefe_provisional_alexis_"
       },
       {
-        "objectName": "ui_velo_fondo_provisional"
-      },
-      {
-        "objectName": "ui_texto_estado_provisional"
+        "objectName": "ui_velo_jugar"
       },
       {
         "objectName": "ui_texto_controles_provisional"
@@ -1393,6 +1468,12 @@
       },
       {
         "objectName": "ui_boton_jugar_rpovisional"
+      },
+      {
+        "objectName": "ui_velo_derrota"
+      },
+      {
+        "objectName": "ui_velo_victoria"
       }
     ]
   },
