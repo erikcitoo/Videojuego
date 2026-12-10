@@ -583,6 +583,103 @@
         "name": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui_velo_fondo.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "ui_velo_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/estados/ui_velo_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/estados/ui_velo_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BubbleRound.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/Toybox UI/e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "file": "assets/estados/BubbleRound.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/estados/BubbleRound.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/Black Decorated Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Black Decorated Button_Hovered.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/8a9f8afaf0442f49cd7d5318d31ac6117137ec91d9086e9bdd59b052a4fa71f0_Black Decorated Button_Hovered.png",
+          "name": "Black Decorated Button_Hovered.png"
+        }
+      },
+      {
+        "file": "assets/Black Decorated Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Black Decorated Button_Idle.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/6652cc81d33cb5485e0bf19ed2a92aac70b5c9fb45837762d094c8dbecc30d4d_Black Decorated Button_Idle.png",
+          "name": "Black Decorated Button_Idle.png"
+        }
+      },
+      {
+        "file": "assets/Black Decorated Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Black Decorated Button_Pressed.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/61997299d1d329fff69772b1111ba7c07b6c0a96a9a17090d2bf2cc31ff08e00_Black Decorated Button_Pressed.png",
+          "name": "Black Decorated Button_Pressed.png"
+        }
+      },
+      {
+        "file": "assets/ArchitectsDaughter.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "ArchitectsDaughter.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/ab812c7d15ad3474b6e55761235713b68f34374f3f064d1b8685ed46720df2f8_ArchitectsDaughter.ttf",
+          "name": "ArchitectsDaughter.ttf"
+        }
+      },
+      {
+        "file": "assets/estados/Black Decorated Button_Idle.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"assets/estados/Black Decorated Button_Idle.png\",\"extension\":\".png\"}",
+        "name": "assets/estados/Black Decorated Button_Idle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/estados/Black Decorated Button_Idle2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/estados/Black Decorated Button_Idle2.png\"}",
+        "name": "assets/estados/Black Decorated Button_Idle2.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -591,7 +688,13 @@
     "folderName": "__ROOT"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "s_estado_juego",
+      "type": "string",
+      "value": "inicio"
+    }
+  ],
   "layouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -674,6 +777,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/advancedjump"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -696,6 +803,9 @@
           },
           {
             "itemName": "AdvancedJump"
+          },
+          {
+            "itemName": "PanelSpriteButton"
           }
         ]
       }
