@@ -1,3 +1,5 @@
 *.autosave.json
+*.autosave
+*.backup
 .DS_Store
 Thumbs.db
