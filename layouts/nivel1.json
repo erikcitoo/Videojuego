@@ -35,6 +35,39 @@
           "name": "env_suelo_plaza"
         }
       ]
+    },
+    {
+      "name": "ui_grupo_inicio",
+      "objects": [
+        {
+          "name": "ui_velo_jugar"
+        },
+        {
+          "name": "ui_boton_jugar"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_victoria",
+      "objects": [
+        {
+          "name": "ui_velo_victoria"
+        },
+        {
+          "name": "ui_boton_volverjugar"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_derrota",
+      "objects": [
+        {
+          "name": "ui_velo_derrota"
+        },
+        {
+          "name": "ui_boton_reintentar"
+        }
+      ]
     }
   ],
   "variables": [],
@@ -1167,129 +1200,6 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "ui_boton_volver_jugar_rpovisional",
-      "persistentUuid": "a5d07998-fc16-46b8-98e0-63cf0c10c796",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "assets/estados/Black Decorated Button_Idle",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "metadata": "{\"pskl\":{}}",
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/estados/Black Decorated Button_Idle2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 192,
-                        "y": 0
-                      },
-                      {
-                        "x": 192,
-                        "y": 64
-                      },
-                      {
-                        "x": 0,
-                        "y": 64
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "ui_boton_jugar_rpovisional",
-      "persistentUuid": "5fcc72c7-f1f2-4793-806e-beb45c1889ca",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/estados/Black Decorated Button_Idle.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 192,
-                        "y": 0
-                      },
-                      {
-                        "x": 192,
-                        "y": 64
-                      },
-                      {
-                        "x": 0,
-                        "y": 64
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
       "name": "ui_velo_derrota",
       "persistentUuid": "dd6eebfe-275d-4714-976e-61eb6dd10fcf",
       "type": "Sprite",
@@ -1408,6 +1318,189 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_jugar",
+      "persistentUuid": "c376c5c7-852d-4948-966a-011c77839438",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_jugar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 29,
+                        "y": 23
+                      },
+                      {
+                        "x": 481,
+                        "y": 23
+                      },
+                      {
+                        "x": 481,
+                        "y": 201
+                      },
+                      {
+                        "x": 29,
+                        "y": 201
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_volverjugar",
+      "persistentUuid": "7e6b388b-4e39-4470-9c56-efcdf78be48f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_volver_jugar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 2,
+                        "y": 11
+                      },
+                      {
+                        "x": 510,
+                        "y": 11
+                      },
+                      {
+                        "x": 510,
+                        "y": 213
+                      },
+                      {
+                        "x": 2,
+                        "y": 213
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_reintentar",
+      "persistentUuid": "1ff78047-89cc-45b1-ac59-aeee916177f6",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_reintentar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 48
+                      },
+                      {
+                        "x": 484,
+                        "y": 48
+                      },
+                      {
+                        "x": 484,
+                        "y": 179
+                      },
+                      {
+                        "x": 25,
+                        "y": 179
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -1450,16 +1543,19 @@
         "objectName": "ui_texto_controles_provisional"
       },
       {
-        "objectName": "ui_boton_volver_jugar_rpovisional"
-      },
-      {
-        "objectName": "ui_boton_jugar_rpovisional"
-      },
-      {
         "objectName": "ui_velo_derrota"
       },
       {
         "objectName": "ui_velo_victoria"
+      },
+      {
+        "objectName": "ui_boton_jugar"
+      },
+      {
+        "objectName": "ui_boton_volverjugar"
+      },
+      {
+        "objectName": "ui_boton_reintentar"
       }
     ]
   },
