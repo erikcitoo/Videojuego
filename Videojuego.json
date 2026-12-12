@@ -704,6 +704,30 @@
         "name": "assets/ui/ui_boceto_victoria.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_volver_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_volver_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_reintentar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_reintentar.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -715,6 +739,7 @@
   "variables": [
     {
       "name": "s_estado_juego",
+      "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
       "type": "string",
       "value": "inicio"
     }
