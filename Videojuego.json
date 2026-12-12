@@ -607,7 +607,14 @@
     "folderName": "__ROOT"
   },
   "objectsGroups": [],
-  "variables": [],
+  "variables": [
+    {
+      "name": "s_estado_juego",
+      "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
+      "type": "string",
+      "value": "inicio"
+    }
+  ],
   "layouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -690,6 +697,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/advancedjump"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -712,6 +723,9 @@
           },
           {
             "itemName": "AdvancedJump"
+          },
+          {
+            "itemName": "PanelSpriteButton"
           }
         ]
       }

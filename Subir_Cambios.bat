@@ -27,12 +27,33 @@ git config user.email >NUL 2>&1 || git config user.email "%USERNAME%@videojuego.
 REM 5. Sacar archivos .autosave y .backup del rastreo de Git
 git rm -r -f --cached "*.autosave" "*.backup" >NUL 2>&1
 
-REM 6. Guardar cambios locales
+REM 6. Detectar cambios locales y pedir descripcion
 git add -A >NUL 2>&1
 git diff --cached --quiet
-if not "%ERRORLEVEL%"=="0" git commit -m "Actualizacion de cambios en GDevelop" >NUL 2>&1
+if "%ERRORLEVEL%"=="0" goto :sin_cambios_nuevos
 
-REM 7. Sincronizar con main antes de subir
+echo Archivos modificados o anadidos:
+git status -s
+echo.
+set "DESC="
+set /p "DESC=Escribe brevemente que has hecho: "
+if not defined DESC set "DESC=Actualizacion de cambios en GDevelop"
+set "DESC=%DESC:"='%"
+
+git commit -m "%DESC%"
+if not "%ERRORLEVEL%"=="0" goto :err_commit
+goto :sincronizar
+
+:sin_cambios_nuevos
+set PENDIENTES=0
+for /f "delims=" %%c in ('git rev-list --count origin/%RAMA_ACTUAL%..HEAD 2^>NUL') do set PENDIENTES=%%c
+if not "%PENDIENTES%"=="0" goto :sincronizar
+echo [AVISO] No se han detectado cambios nuevos para subir.
+echo Si editaste algo en GDevelop, abre el proyecto, pulsa Ctrl+S y cierra GDevelop antes de subir.
+goto :fin
+
+:sincronizar
+echo.
 echo Descargando novedades de main...
 git fetch origin
 if not "%ERRORLEVEL%"=="0" goto :err_red
@@ -64,6 +85,10 @@ goto :fin
 :err_main
 echo [ERROR] Estas en la rama main y no se puede subir directo aqui.
 echo Cambia a tu rama con: git checkout tu-rama
+goto :fin
+
+:err_commit
+echo [ERROR] No se pudo guardar el commit local.
 goto :fin
 
 :err_red
