@@ -583,6 +583,22 @@
         "name": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_cielo_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_cielo_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_fondo.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
