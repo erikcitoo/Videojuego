@@ -3,74 +3,70 @@
   "name": "Eventos_Estados_Reinicio",
   "events": [
     {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "name": "=== ESTADO INICIO ===",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
         {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "SceneJustBegins"
-              },
-              "parameters": [
-                ""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetStringVariable"
-              },
-              "parameters": [
-                "s_estado_juego",
-                "=",
-                "\"inicio\""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "ui_velo_jugar",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "ui_texto_controles_provisional",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "ui_boton_jugar_rpovisional",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "ui_boton_volver_jugar_rpovisional"
-              ]
-            }
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_inicio"
           ]
         },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_victoria"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_derrota"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "s_estado_juego",
+            "=",
+            "\"inicio\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ui_grupo_inicio",
+            ""
+          ]
+        }
+      ],
+      "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
@@ -79,7 +75,7 @@
                 "value": "MouseButtonFromTextPressed"
               },
               "parameters": [
-                "",
+                "ui_boton_jugar",
                 "\"Left\""
               ]
             },
@@ -88,21 +84,11 @@
                 "value": "IsCursorOnObject"
               },
               "parameters": [
-                "ui_boton_jugar_rpovisional",
+                "ui_boton_reintentar",
                 "",
                 "",
                 "",
                 ""
-              ]
-            },
-            {
-              "type": {
-                "value": "StringVariable"
-              },
-              "parameters": [
-                "s_estado_juego",
-                "=",
-                "\"inicio\""
               ]
             }
           ],
@@ -122,121 +108,16 @@
                 "value": "Hide"
               },
               "parameters": [
-                "ui_boton_jugar_rpovisional"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "ui_velo_jugar"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "ui_texto_controles_provisional"
+                "ui_grupo_inicio"
               ]
             }
-          ]
-        }
-      ],
-      "parameters": []
-    },
-    {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "name": "=== ESTADO DERROTA ===",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [],
-      "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "Health::Health::IsDead"
-          },
-          "parameters": [
-            "Fallera",
-            "Health",
-            ""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "SetStringVariable"
-          },
-          "parameters": [
-            "s_estado_juego",
-            "=",
-            "\"derrota\""
-          ]
-        },
-        {
-          "type": {
-            "value": "Show"
-          },
-          "parameters": [
-            "ui_velo_derrota",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "Show"
-          },
-          "parameters": [
-            "ui_boton_volver_jugar_rpovisional",
-            ""
           ]
         }
       ]
     },
     {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "name": "=== REINTENTAR ===",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
-      "events": [],
-      "parameters": []
-    },
-    {
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [
-        {
-          "type": {
-            "value": "MouseButtonFromTextPressed"
-          },
-          "parameters": [
-            "",
-            "\"Left\""
-          ]
-        },
-        {
-          "type": {
-            "value": "IsCursorOnObject"
-          },
-          "parameters": [
-            "ui_boton_volver_jugar_rpovisional",
-            "",
-            "",
-            "",
-            ""
-          ]
-        },
         {
           "type": {
             "value": "StringVariable"
@@ -251,106 +132,133 @@
       "actions": [
         {
           "type": {
-            "value": "Health::Health::SetHealth"
+            "value": "Show"
           },
           "parameters": [
-            "Fallera",
-            "Health",
-            "3",
+            "ui_grupo_derrota",
             ""
           ]
-        },
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "ui_boton_reintentar",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "ui_grupo_derrota"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
         {
           "type": {
-            "value": "SetStringVariable"
+            "value": "StringVariable"
           },
           "parameters": [
             "s_estado_juego",
             "=",
-            "\"jugando\""
+            "\"victoria\""
           ]
-        },
+        }
+      ],
+      "actions": [
         {
           "type": {
-            "value": "PlatformBehavior::Acceleration"
+            "value": "Show"
           },
           "parameters": [
-            "Fallera",
-            "PlatformerObject",
-            "=",
-            "1500"
-          ]
-        },
-        {
-          "type": {
-            "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
-          },
-          "parameters": [
-            "Fallera",
-            "PlatformerObject",
-            "=",
-            "250"
-          ]
-        },
-        {
-          "type": {
-            "value": "PlatformBehavior::JumpSpeed"
-          },
-          "parameters": [
-            "Fallera",
-            "PlatformerObject",
-            "=",
-            "600"
-          ]
-        },
-        {
-          "type": {
-            "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
-          },
-          "parameters": [
-            "Fallera",
-            "FireBullet",
-            "yes",
+            "ui_grupo_victoria",
             ""
           ]
-        },
+        }
+      ],
+      "events": [
         {
-          "type": {
-            "value": "FireBullet::FireBullet::SetMaxAmmoOp"
-          },
-          "parameters": [
-            "Fallera",
-            "FireBullet",
-            "=",
-            "1",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "OpacityCapability::OpacityBehavior::SetValue"
-          },
-          "parameters": [
-            "Fallera",
-            "Opacity",
-            "=",
-            "100"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "ui_velo_derrota"
-          ]
-        },
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "ui_boton_volver_jugar_rpovisional"
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "ui_boton_volverjugar",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "ui_grupo_victoria"
+              ]
+            }
           ]
         }
       ]
