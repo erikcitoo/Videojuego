@@ -249,6 +249,16 @@
                 "=",
                 "50"
               ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"derrota\""
+              ]
             }
           ]
         },

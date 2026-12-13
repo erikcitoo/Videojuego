@@ -184,6 +184,17 @@
               "parameters": [
                 "ui_grupo_derrota"
               ]
+            },
+            {
+              "type": {
+                "value": "Health::Health::SetHealth"
+              },
+              "parameters": [
+                "Fallera",
+                "Health",
+                "3",
+                ""
+              ]
             }
           ]
         }
