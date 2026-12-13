@@ -2357,6 +2357,67 @@
       "variables": [],
       "effects": [],
       "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "boss_ataque_rasante",
+      "persistentUuid": "26ba5a23-5194-4746-b29e-7016d4384bbb",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_proyectil_rasante(2).png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 321,
+                        "y": 307
+                      },
+                      {
+                        "x": 933,
+                        "y": 307
+                      },
+                      {
+                        "x": 933,
+                        "y": 938
+                      },
+                      {
+                        "x": 321,
+                        "y": 938
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -2427,6 +2488,9 @@
       },
       {
         "objectName": "env_mascleta_fondo"
+      },
+      {
+        "objectName": "boss_ataque_rasante"
       }
     ]
   },
