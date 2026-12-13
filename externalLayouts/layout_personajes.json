@@ -1,7 +1,40 @@
 {
   "associatedLayout": "Nivel1",
   "name": "Layout_Personajes",
-  "instances": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "plr_fallera",
+      "persistentUuid": "37c132b8-ac8d-4171-8ba0-097cd72f51a6",
+      "width": 0,
+      "x": 125,
+      "y": 375,
+      "zOrder": 30,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "boss_ninot1",
+      "persistentUuid": "7b8755fd-3e7c-477c-9979-8484f158c991",
+      "width": 0,
+      "x": 978,
+      "y": 174,
+      "zOrder": 30,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
   "editionSettings": {
     "grid": false,
     "gridType": "rectangular",
