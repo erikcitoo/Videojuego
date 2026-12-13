@@ -490,6 +490,34 @@
           ]
         }
       ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CollisionNP"
+          },
+          "parameters": [
+            "plr_proyectil_provisional",
+            "boss_provisional_alexis_",
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Delete"
+          },
+          "parameters": [
+            "plr_proyectil_provisional",
+            ""
+          ]
+        }
+      ]
     }
   ]
 }
