@@ -3,10 +3,68 @@
   "name": "Eventos_Protagonista",
   "events": [
     {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "s_estado_juego",
+            "=",
+            "\"jugando\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::Once"
+          },
+          "parameters": []
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
+          },
+          "parameters": [
+            "Fallera",
+            "FireBullet",
+            "yes",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "FireBullet::FireBullet::SetAmmoQuantityOp"
+          },
+          "parameters": [
+            "Fallera",
+            "FireBullet",
+            "=",
+            "123",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "OpacityCapability::OpacityBehavior::SetValue"
+          },
+          "parameters": [
+            "Fallera",
+            "Opacity",
+            "=",
+            "255"
+          ]
+        }
+      ]
+    },
+    {
       "colorB": 228,
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
+      "folded": true,
       "name": "Controles",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -99,7 +157,7 @@
               "parameters": [
                 "plr_proyectil_provisional",
                 "=",
-                "1"
+                "20"
               ]
             }
           ]
@@ -164,7 +222,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Sistema de salud protagonista",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -249,6 +306,16 @@
                 "Opacity",
                 "=",
                 "50"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"derrota\""
               ]
             }
           ]
@@ -419,7 +486,35 @@
           "parameters": [
             "boss_proyectil_provisional_jefe_alexis_",
             "=",
-            "1"
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CollisionNP"
+          },
+          "parameters": [
+            "plr_proyectil_provisional",
+            "boss_provisional_alexis_",
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Delete"
+          },
+          "parameters": [
+            "plr_proyectil_provisional",
+            ""
           ]
         }
       ]

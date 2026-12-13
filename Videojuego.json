@@ -704,6 +704,242 @@
         "name": "assets/ui/ui_boceto_victoria.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_volver_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_volver_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_reintentar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_reintentar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_cielo_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_cielo_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_suave (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_suave (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_mascleta_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_mascleta_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_suelo_plataforma.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_suelo_plataforma.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_1.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/f294b0cd603cdc44f1e7487d58da75f183877798b5165561001224d60ccc7470_Explosion Smoke_Explode_1.png",
+          "name": "Explosion Smoke_Explode_1.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_2.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3cf817b2f56e0fd963f0fc6c3e07c7cc64e1357d308309c512db3bd614b279ee_Explosion Smoke_Explode_2.png",
+          "name": "Explosion Smoke_Explode_2.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_3.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3409ba6f0a64f1fe32583279acd0ee4d900661529664d3758048e1f3abf38155_Explosion Smoke_Explode_3.png",
+          "name": "Explosion Smoke_Explode_3.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_4.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/dc26325e04f4c98e73a0bc0e51ba72b412dc31ced7d391517a7682d02f3fc460_Explosion Smoke_Explode_4.png",
+          "name": "Explosion Smoke_Explode_4.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_5.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/b91967d9e8f222d933d09a71668ba28c0cf95a80074140a4f5bcd0fddff4d558_Explosion Smoke_Explode_5.png",
+          "name": "Explosion Smoke_Explode_5.png"
+        }
+      },
+      {
+        "file": "assets/escenarios/explosion_3_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_3_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_4_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_4_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_5_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_5_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_6_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_6_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_7_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_7_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_8_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_8_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_9___mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_9___mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_2_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_2_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -715,6 +951,7 @@
   "variables": [
     {
       "name": "s_estado_juego",
+      "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
       "type": "string",
       "value": "inicio"
     }
@@ -805,6 +1042,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/camerashake"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -830,6 +1071,9 @@
           },
           {
             "itemName": "PanelSpriteButton"
+          },
+          {
+            "itemName": "CameraShake"
           }
         ]
       }
