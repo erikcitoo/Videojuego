@@ -7,6 +7,196 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
+      "name": "Inicialización",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
+              },
+              "parameters": [
+                "Fallera",
+                "FireBullet",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetAmmoQuantityOp"
+              },
+              "parameters": [
+                "Fallera",
+                "FireBullet",
+                "=",
+                "123",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "Fallera",
+                "Opacity",
+                "=",
+                "255"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::Acceleration"
+              },
+              "parameters": [
+                "Fallera",
+                "PlatformerObject",
+                "=",
+                "1500"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::JumpSpeed"
+              },
+              "parameters": [
+                "Fallera",
+                "PlatformerObject",
+                "=",
+                "600"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "plr_proyectil_provisional",
+                ">=",
+                "1300"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "plr_proyectil_provisional",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "Health::Health::Health"
+              },
+              "parameters": [
+                "Fallera",
+                "Health",
+                ">",
+                "0",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::Fire"
+              },
+              "parameters": [
+                "boss_provisional_alexis_",
+                "FireBullet",
+                "boss_provisional_alexis_.X()",
+                "boss_provisional_alexis_.Y() + 10",
+                "boss_proyectil_provisional_jefe_alexis_",
+                "180",
+                "250",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "boss_proyectil_provisional_jefe_alexis_",
+                "=",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "plr_proyectil_provisional",
+                "boss_provisional_alexis_",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "plr_proyectil_provisional",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "folded": true,
       "name": "Controles",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -99,7 +289,7 @@
               "parameters": [
                 "plr_proyectil_provisional",
                 "=",
-                "1"
+                "20"
               ]
             }
           ]
@@ -132,32 +322,6 @@
         }
       ],
       "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "PosX"
-          },
-          "parameters": [
-            "plr_proyectil_provisional",
-            ">=",
-            "1300"
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Delete"
-          },
-          "parameters": [
-            "plr_proyectil_provisional",
-            ""
-          ]
-        }
-      ]
     },
     {
       "colorB": 228,
@@ -294,32 +458,13 @@
             },
             {
               "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
+                "value": "Flash::Flash::Flash"
               },
               "parameters": [
                 "Fallera",
-                "Opacity",
-                "=",
-                "50"
-              ]
-            },
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "1.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
-              },
-              "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "255"
+                "Flash",
+                "1.5",
+                ""
               ]
             }
           ]
@@ -356,82 +501,19 @@
             },
             {
               "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
+                "value": "Flash::Flash::Flash"
               },
               "parameters": [
                 "Fallera",
-                "Opacity",
-                "=",
-                "50"
-              ]
-            },
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "1.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
-              },
-              "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "255"
+                "Flash",
+                "1.5",
+                ""
               ]
             }
           ]
         }
       ],
       "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "Health::Health::Health"
-          },
-          "parameters": [
-            "Fallera",
-            "Health",
-            ">",
-            "0",
-            ""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "FireBullet::FireBullet::Fire"
-          },
-          "parameters": [
-            "boss_provisional_alexis_",
-            "FireBullet",
-            "boss_provisional_alexis_.X()",
-            "boss_provisional_alexis_.Y() + 10",
-            "boss_proyectil_provisional_jefe_alexis_",
-            "180",
-            "250",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetZOrder"
-          },
-          "parameters": [
-            "boss_proyectil_provisional_jefe_alexis_",
-            "=",
-            "1"
-          ]
-        }
-      ]
     }
   ]
 }

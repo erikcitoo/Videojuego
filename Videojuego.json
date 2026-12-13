@@ -1046,6 +1046,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/camerashake"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/flash"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -1074,6 +1078,9 @@
           },
           {
             "itemName": "CameraShake"
+          },
+          {
+            "itemName": "Flash"
           }
         ]
       }
