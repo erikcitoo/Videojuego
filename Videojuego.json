@@ -1636,6 +1636,102 @@
         "name": "Attack18.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/personajes/plr_bombeta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta12.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },

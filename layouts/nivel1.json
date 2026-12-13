@@ -98,10 +98,10 @@
       "keepRatio": true,
       "layer": "",
       "name": "boss_ninot1",
-      "persistentUuid": "f40643ee-923e-43c7-934d-b13cc7bfab87",
+      "persistentUuid": "d47b2a39-ca06-4ada-a195-dca0204139b6",
       "width": 0,
-      "x": 930,
-      "y": 213,
+      "x": 966,
+      "y": 221,
       "zOrder": 31,
       "numberProperties": [],
       "stringProperties": [],
@@ -3500,7 +3500,7 @@
           ]
         },
         {
-          "name": "attack",
+          "name": "Idle",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -3729,7 +3729,7 @@
           ]
         },
         {
-          "name": "Idle",
+          "name": "Attack2",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -3958,6 +3958,428 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "plr_bombeta",
+      "persistentUuid": "ffd18546-926e-45b5-8020-3f6b2a4f7e40",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Explosion",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -4031,6 +4453,9 @@
       },
       {
         "objectName": "boss_ninot1"
+      },
+      {
+        "objectName": "plr_bombeta"
       }
     ]
   },
