@@ -48,7 +48,7 @@ git merge origin/main --no-edit >nul 2>&1
 if errorlevel 1 (
     git merge --abort >nul 2>&1
     echo Resolviendo diferencias automaticas con main...
-    git merge origin/main -X ours --no-edit >nul 2>&1
+    git merge origin/main -X theirs --no-edit >nul 2>&1
     if errorlevel 1 (
         git merge --abort >nul 2>&1
         git reset --merge >nul 2>&1

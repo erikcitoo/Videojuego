@@ -45,7 +45,7 @@ fi
 if ! git merge origin/main --no-edit >/dev/null 2>&1; then
     git merge --abort >/dev/null 2>&1 || true
     echo "Resolviendo diferencias automaticas con main..."
-    if ! git merge origin/main -X ours --no-edit >/dev/null 2>&1; then
+    if ! git merge origin/main -X theirs --no-edit >/dev/null 2>&1; then
         git merge --abort >/dev/null 2>&1 || true
         git reset --merge >/dev/null 2>&1 || true
         echo "[ERROR] No se pudo completar la sincronizacion. Avisa a Erik."
