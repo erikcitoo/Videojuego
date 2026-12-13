@@ -1,912 +1,1145 @@
 {
-  "firstLayout": "",
-  "gdVersion": {
-    "build": 289,
-    "major": 5,
-    "minor": 6,
-    "revision": 0
-  },
-  "initialGDVersion": "5.6.288",
-  "properties": {
-    "adaptGameResolutionAtRuntime": true,
-    "antialiasingMode": "MSAA",
-    "antialisingEnabledOnMobile": false,
-    "folderProject": true,
-    "orientation": "landscape",
-    "packageName": "com.example.gamename",
-    "pixelsRounding": false,
-    "projectUuid": "94d7ce3f-4576-4f03-a8de-460844547d4f",
-    "scaleMode": "linear",
-    "sizeOnStartupMode": "adaptWidth",
-    "templateSlug": "",
-    "version": "1.0.0",
-    "name": "Videojuego",
-    "description": "",
-    "author": "",
-    "windowWidth": 1280,
-    "windowHeight": 720,
-    "latestCompilationDirectory": "",
-    "maxFPS": 60,
-    "minFPS": 20,
-    "verticalSync": false,
-    "platformSpecificAssets": {
-      "android-icon-144": "",
-      "android-icon-192": "",
-      "android-icon-36": "",
-      "android-icon-48": "",
-      "android-icon-72": "",
-      "android-icon-96": "",
-      "android-windowSplashScreenAnimatedIcon": "",
-      "desktop-icon-512": "",
-      "ios-icon-100": "",
-      "ios-icon-1024": "",
-      "ios-icon-114": "",
-      "ios-icon-120": "",
-      "ios-icon-144": "",
-      "ios-icon-152": "",
-      "ios-icon-167": "",
-      "ios-icon-180": "",
-      "ios-icon-20": "",
-      "ios-icon-29": "",
-      "ios-icon-40": "",
-      "ios-icon-50": "",
-      "ios-icon-57": "",
-      "ios-icon-58": "",
-      "ios-icon-60": "",
-      "ios-icon-72": "",
-      "ios-icon-76": "",
-      "ios-icon-80": "",
-      "ios-icon-87": ""
-    },
-    "loadingScreen": {
-      "backgroundColor": 0,
-      "backgroundFadeInDuration": 0.2,
-      "backgroundImageResourceName": "",
-      "gdevelopLogoStyle": "light",
-      "logoAndProgressFadeInDuration": 0.2,
-      "logoAndProgressLogoFadeInDelay": 0,
-      "minDuration": 1.5,
-      "progressBarColor": 16777215,
-      "progressBarHeight": 20,
-      "progressBarMaxWidth": 200,
-      "progressBarMinWidth": 40,
-      "progressBarWidthPercent": 30,
-      "showGDevelopSplash": true,
-      "showProgressBar": true
-    },
-    "watermark": {
-      "placement": "bottom-left",
-      "showWatermark": true
-    },
-    "authorIds": [],
-    "authorUsernames": [],
-    "categories": [],
-    "playableDevices": [],
-    "extensionProperties": [],
-    "platforms": [
-      {
-        "name": "GDevelop JS platform"
-      }
-    ],
-    "currentPlatform": "GDevelop JS platform"
-  },
-  "resources": {
-    "resources": [
-      {
-        "file": "assets/escenarios/fondo.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/fondo upv.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo upv.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/mascleta_definitiva.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/mascleta_definitiva.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Streak.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Streak.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/GDevelop/e0929ecf1cd03b0acda6c5891d6fe58a0839847726a0907bb90d2851a1804a13_Streak.png",
-          "name": "Streak.png"
-        }
-      },
-      {
-        "file": "assets/CartoonSmokeBlast.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "CartoonSmokeBlast.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/971c74ddfb7396b4a871d3949e0970d50be470c636b91142362c15a3431ed63c_CartoonSmokeBlast.png",
-          "name": "CartoonSmokeBlast.png"
-        }
-      },
-      {
-        "file": "assets/Explosion1.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Explosion1.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/c693a024a868728da3e9e91c9d23513306582bda6ba10191afc24d6c5667dd5e_Explosion1.png",
-          "name": "Explosion1.png"
-        }
-      },
-      {
-        "file": "assets/escenarios/fondo 3d.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo 3d.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/plataforma suelo.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/plataforma suelo.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/suelo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/suelo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/personajes/Fallera.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera2.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera2.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera3.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera4.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera4.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera5.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera5.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera6.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera6.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera7.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera7.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera8.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera8.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/Fallera9.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/Fallera9.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/personajes/plr_fallera.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera2.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera2.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera3.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera4.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera4.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera5.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera5.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera6.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera6.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera7.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera7.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera8.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera8.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera9.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera9.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera10.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera10.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera11.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera11.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera12.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera12.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera13.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera13.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera14.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera14.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera15.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera15.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera16.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera16.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera17.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera17.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera18.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera18.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera19.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera19.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera20.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera20.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera21.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera21.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera22.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera22.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera23.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera23.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera24.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera24.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/personajes/plr_fallera25.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/personajes/plr_fallera25.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Pared.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "Pared.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/NewSprite3.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite3.png\"}",
-        "name": "NewSprite3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/NewSprite4.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "NewSprite4.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/NewSprite5.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "NewSprite5.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/NewSprite6.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "NewSprite6.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Proyectil_provisional.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "Proyectil_provisional.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Proyectil_provisional2.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Proyectil_provisional2.png\"}",
-        "name": "Proyectil_provisional2.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Proyectil_provisional3.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "Proyectil_provisional3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/Pared.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/Temporal (alexis)/Pared.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/Proyectil_provisional3.png",
-        "kind": "image",
-        "metadata": "{\"localFilePath\":\"assets/Temporal (alexis)/Proyectil_provisional3.png\",\"extension\":\".png\"}",
-        "name": "assets/Temporal (alexis)/Proyectil_provisional3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/jefe_provisional.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "jefe_provisional.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/jefe_provisional.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/Temporal (alexis)/jefe_provisional.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/Proyectil_provisional4.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "assets/Temporal (alexis)/Proyectil_provisional4.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/Proyectil_provisional.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/Temporal (alexis)/Proyectil_provisional.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui_velo_fondo.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "ui_velo_fondo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/estados/ui_velo_fondo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/estados/ui_velo_fondo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/BubbleRound.ttf",
-        "kind": "font",
-        "metadata": "",
-        "name": "e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/Toybox UI/e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
-          "name": "gdevelop-asset-store"
-        }
-      },
-      {
-        "file": "assets/estados/BubbleRound.ttf",
-        "kind": "font",
-        "metadata": "",
-        "name": "assets/estados/BubbleRound.ttf",
-        "userAdded": false
-      },
-      {
-        "file": "assets/Black Decorated Button_Hovered.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Black Decorated Button_Hovered.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/8a9f8afaf0442f49cd7d5318d31ac6117137ec91d9086e9bdd59b052a4fa71f0_Black Decorated Button_Hovered.png",
-          "name": "Black Decorated Button_Hovered.png"
-        }
-      },
-      {
-        "file": "assets/Black Decorated Button_Idle.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Black Decorated Button_Idle.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/6652cc81d33cb5485e0bf19ed2a92aac70b5c9fb45837762d094c8dbecc30d4d_Black Decorated Button_Idle.png",
-          "name": "Black Decorated Button_Idle.png"
-        }
-      },
-      {
-        "file": "assets/Black Decorated Button_Pressed.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Black Decorated Button_Pressed.png",
-        "smoothed": true,
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/61997299d1d329fff69772b1111ba7c07b6c0a96a9a17090d2bf2cc31ff08e00_Black Decorated Button_Pressed.png",
-          "name": "Black Decorated Button_Pressed.png"
-        }
-      },
-      {
-        "file": "assets/ArchitectsDaughter.ttf",
-        "kind": "font",
-        "metadata": "",
-        "name": "ArchitectsDaughter.ttf",
-        "userAdded": false,
-        "origin": {
-          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/ab812c7d15ad3474b6e55761235713b68f34374f3f064d1b8685ed46720df2f8_ArchitectsDaughter.ttf",
-          "name": "ArchitectsDaughter.ttf"
-        }
-      },
-      {
-        "file": "assets/estados/Black Decorated Button_Idle.png",
-        "kind": "image",
-        "metadata": "{\"localFilePath\":\"assets/estados/Black Decorated Button_Idle.png\",\"extension\":\".png\"}",
-        "name": "assets/estados/Black Decorated Button_Idle.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/estados/Black Decorated Button_Idle2.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/estados/Black Decorated Button_Idle2.png\"}",
-        "name": "assets/estados/Black Decorated Button_Idle2.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boceto_inicio.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boceto_inicio.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boceto_derrota.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boceto_derrota.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boceto_victoria.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boceto_victoria.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boton_jugar.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boton_jugar.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boton_volver_jugar.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boton_volver_jugar.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_boton_reintentar.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/ui/ui_boton_reintentar.png",
-        "smoothed": true,
-        "userAdded": false
-      }
-    ]
-  },
-  "objects": [],
-  "objectsFolderStructure": {
-    "folderName": "__ROOT"
-  },
-  "objectsGroups": [],
-  "variables": [
-    {
-      "name": "s_estado_juego",
-      "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
-      "type": "string",
-      "value": "inicio"
-    }
-  ],
-  "layouts": [
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/layouts/nivel1"
-    }
-  ],
-  "layoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Nivel1"
-      }
-    ]
-  },
-  "externalEvents": [
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_protagonista"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_jefe"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_interfaz"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_estados_reinicio"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_personajes"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/eventos_escenario"
-    }
-  ],
-  "externalEventsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Eventos_Protagonista"
-      },
-      {
-        "itemName": "Eventos_Jefe"
-      },
-      {
-        "itemName": "Eventos_Interfaz"
-      },
-      {
-        "itemName": "Eventos_Estados_Reinicio"
-      },
-      {
-        "itemName": "Eventos_Personajes"
-      },
-      {
-        "itemName": "Eventos_Escenario"
-      }
-    ]
-  },
-  "testsFolderStructure": {
-    "folderName": "__ROOT"
-  },
-  "eventsFunctionsExtensions": [
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/eventsFunctionsExtensions/health"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/eventsFunctionsExtensions/advancedprojectile"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/eventsFunctionsExtensions/firebullet"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/eventsFunctionsExtensions/advancedjump"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
-    }
-  ],
-  "eventsFunctionsExtensionsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "folderName": "Custom"
-      },
-      {
-        "folderName": "GDevelop Store",
-        "children": [
-          {
-            "itemName": "Health"
-          },
-          {
-            "itemName": "AdvancedProjectile"
-          },
-          {
-            "itemName": "FireBullet"
-          },
-          {
-            "itemName": "AdvancedJump"
-          },
-          {
-            "itemName": "PanelSpriteButton"
-          }
-        ]
-      }
-    ]
-  },
-  "externalLayouts": [
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_escenario"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_personajes"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_interfaz"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_protagonista"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_jefe"
-    },
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalLayouts/layout_estados_reinicio"
-    }
-  ],
-  "externalLayoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Layout_Escenario"
-      },
-      {
-        "itemName": "Layout_Personajes"
-      },
-      {
-        "itemName": "Layout_Interfaz"
-      },
-      {
-        "itemName": "Layout_Protagonista"
-      },
-      {
-        "itemName": "Layout_Jefe"
-      },
-      {
-        "itemName": "Layout_Estados_Reinicio"
-      }
-    ]
-  }
+    "firstLayout":  "",
+    "gdVersion":  {
+                      "build":  289,
+                      "major":  5,
+                      "minor":  6,
+                      "revision":  0
+                  },
+    "initialGDVersion":  "5.6.288",
+    "properties":  {
+                       "adaptGameResolutionAtRuntime":  true,
+                       "antialiasingMode":  "MSAA",
+                       "antialisingEnabledOnMobile":  false,
+                       "folderProject":  true,
+                       "orientation":  "landscape",
+                       "packageName":  "com.example.gamename",
+                       "pixelsRounding":  false,
+                       "projectUuid":  "94d7ce3f-4576-4f03-a8de-460844547d4f",
+                       "scaleMode":  "linear",
+                       "sizeOnStartupMode":  "adaptWidth",
+                       "templateSlug":  "",
+                       "version":  "1.0.0",
+                       "name":  "Videojuego",
+                       "description":  "",
+                       "author":  "",
+                       "windowWidth":  1280,
+                       "windowHeight":  720,
+                       "latestCompilationDirectory":  "",
+                       "maxFPS":  60,
+                       "minFPS":  20,
+                       "verticalSync":  false,
+                       "platformSpecificAssets":  {
+                                                      "android-icon-144":  "",
+                                                      "android-icon-192":  "",
+                                                      "android-icon-36":  "",
+                                                      "android-icon-48":  "",
+                                                      "android-icon-72":  "",
+                                                      "android-icon-96":  "",
+                                                      "android-windowSplashScreenAnimatedIcon":  "",
+                                                      "desktop-icon-512":  "",
+                                                      "ios-icon-100":  "",
+                                                      "ios-icon-1024":  "",
+                                                      "ios-icon-114":  "",
+                                                      "ios-icon-120":  "",
+                                                      "ios-icon-144":  "",
+                                                      "ios-icon-152":  "",
+                                                      "ios-icon-167":  "",
+                                                      "ios-icon-180":  "",
+                                                      "ios-icon-20":  "",
+                                                      "ios-icon-29":  "",
+                                                      "ios-icon-40":  "",
+                                                      "ios-icon-50":  "",
+                                                      "ios-icon-57":  "",
+                                                      "ios-icon-58":  "",
+                                                      "ios-icon-60":  "",
+                                                      "ios-icon-72":  "",
+                                                      "ios-icon-76":  "",
+                                                      "ios-icon-80":  "",
+                                                      "ios-icon-87":  ""
+                                                  },
+                       "loadingScreen":  {
+                                             "backgroundColor":  0,
+                                             "backgroundFadeInDuration":  0.2,
+                                             "backgroundImageResourceName":  "",
+                                             "gdevelopLogoStyle":  "light",
+                                             "logoAndProgressFadeInDuration":  0.2,
+                                             "logoAndProgressLogoFadeInDelay":  0,
+                                             "minDuration":  1.5,
+                                             "progressBarColor":  16777215,
+                                             "progressBarHeight":  20,
+                                             "progressBarMaxWidth":  200,
+                                             "progressBarMinWidth":  40,
+                                             "progressBarWidthPercent":  30,
+                                             "showGDevelopSplash":  true,
+                                             "showProgressBar":  true
+                                         },
+                       "watermark":  {
+                                         "placement":  "bottom-left",
+                                         "showWatermark":  true
+                                     },
+                       "authorIds":  [
+
+                                     ],
+                       "authorUsernames":  [
+
+                                           ],
+                       "categories":  [
+
+                                      ],
+                       "playableDevices":  [
+
+                                           ],
+                       "extensionProperties":  [
+
+                                               ],
+                       "platforms":  [
+                                         {
+                                             "name":  "GDevelop JS platform"
+                                         }
+                                     ],
+                       "currentPlatform":  "GDevelop JS platform"
+                   },
+    "resources":  {
+                      "resources":  [
+                                        {
+                                            "file":  "assets/escenarios/fondo.jpg",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/fondo.jpg",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/fondo upv.webp",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/fondo upv.webp",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/mascleta_definitiva.webp",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/mascleta_definitiva.webp",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Streak.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Streak.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Particles/GDevelop/e0929ecf1cd03b0acda6c5891d6fe58a0839847726a0907bb90d2851a1804a13_Streak.png",
+                                                           "name":  "Streak.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/CartoonSmokeBlast.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "CartoonSmokeBlast.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/971c74ddfb7396b4a871d3949e0970d50be470c636b91142362c15a3431ed63c_CartoonSmokeBlast.png",
+                                                           "name":  "CartoonSmokeBlast.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Explosion1.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion1.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/c693a024a868728da3e9e91c9d23513306582bda6ba10191afc24d6c5667dd5e_Explosion1.png",
+                                                           "name":  "Explosion1.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/fondo 3d.webp",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/fondo 3d.webp",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/Gemini_Generated_Image_gxx63hgxx63hgxx6.jpg",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/plataforma suelo.jpg",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/plataforma suelo.jpg",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/Gemini_Generated_Image_yfrh8zyfrh8zyfrh.jpg",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/suelo.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/suelo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/personajes/Fallera.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera2.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera3.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera4.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera4.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera5.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera5.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera6.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera6.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera7.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera7.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera8.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera8.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/Fallera9.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/Fallera9.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/personajes/plr_fallera.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera2.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera3.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera4.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera4.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera5.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera5.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera6.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera6.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera7.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera7.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera8.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera8.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera9.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera9.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera10.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera10.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera11.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera11.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera12.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera12.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera13.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera13.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera14.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera14.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera15.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera15.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera16.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera16.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera17.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera17.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera18.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera18.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera19.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera19.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera20.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera20.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera21.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera21.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera22.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera22.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera23.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera23.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera24.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera24.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/personajes/plr_fallera25.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/personajes/plr_fallera25.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Pared.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "Pared.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/NewSprite3.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite3.png\"}",
+                                            "name":  "NewSprite3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/NewSprite4.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "NewSprite4.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/NewSprite5.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "NewSprite5.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/NewSprite6.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "NewSprite6.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Proyectil_provisional.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "Proyectil_provisional.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Proyectil_provisional2.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\",\"localFilePath\":\"assets/Proyectil_provisional2.png\"}",
+                                            "name":  "Proyectil_provisional2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Proyectil_provisional3.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "Proyectil_provisional3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/Pared.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/Temporal (alexis)/Pared.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/Proyectil_provisional3.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"localFilePath\":\"assets/Temporal (alexis)/Proyectil_provisional3.png\",\"extension\":\".png\"}",
+                                            "name":  "assets/Temporal (alexis)/Proyectil_provisional3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/jefe_provisional.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "jefe_provisional.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/jefe_provisional.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/Temporal (alexis)/jefe_provisional.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/Proyectil_provisional4.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "assets/Temporal (alexis)/Proyectil_provisional4.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/Proyectil_provisional.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/Temporal (alexis)/Proyectil_provisional.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui_velo_fondo.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\"}",
+                                            "name":  "ui_velo_fondo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/estados/ui_velo_fondo.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/estados/ui_velo_fondo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/BubbleRound.ttf",
+                                            "kind":  "font",
+                                            "metadata":  "",
+                                            "name":  "e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Menu buttons/Toybox UI/e6c3525ee53d0b38c821e5d2d7e80aaf0d4783cc3973d4295b8c8e143d01d5f2_BubbleRound.ttf",
+                                                           "name":  "gdevelop-asset-store"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/estados/BubbleRound.ttf",
+                                            "kind":  "font",
+                                            "metadata":  "",
+                                            "name":  "assets/estados/BubbleRound.ttf",
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Black Decorated Button_Hovered.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Black Decorated Button_Hovered.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Menu buttons/8a9f8afaf0442f49cd7d5318d31ac6117137ec91d9086e9bdd59b052a4fa71f0_Black Decorated Button_Hovered.png",
+                                                           "name":  "Black Decorated Button_Hovered.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Black Decorated Button_Idle.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Black Decorated Button_Idle.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Menu buttons/6652cc81d33cb5485e0bf19ed2a92aac70b5c9fb45837762d094c8dbecc30d4d_Black Decorated Button_Idle.png",
+                                                           "name":  "Black Decorated Button_Idle.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Black Decorated Button_Pressed.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Black Decorated Button_Pressed.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Menu buttons/61997299d1d329fff69772b1111ba7c07b6c0a96a9a17090d2bf2cc31ff08e00_Black Decorated Button_Pressed.png",
+                                                           "name":  "Black Decorated Button_Pressed.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/ArchitectsDaughter.ttf",
+                                            "kind":  "font",
+                                            "metadata":  "",
+                                            "name":  "ArchitectsDaughter.ttf",
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Menu buttons/ab812c7d15ad3474b6e55761235713b68f34374f3f064d1b8685ed46720df2f8_ArchitectsDaughter.ttf",
+                                                           "name":  "ArchitectsDaughter.ttf"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/estados/Black Decorated Button_Idle.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"localFilePath\":\"assets/estados/Black Decorated Button_Idle.png\",\"extension\":\".png\"}",
+                                            "name":  "assets/estados/Black Decorated Button_Idle.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/estados/Black Decorated Button_Idle2.png",
+                                            "kind":  "image",
+                                            "metadata":  "{\"extension\":\".png\",\"localFilePath\":\"assets/estados/Black Decorated Button_Idle2.png\"}",
+                                            "name":  "assets/estados/Black Decorated Button_Idle2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boceto_inicio.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boceto_inicio.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boceto_derrota.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boceto_derrota.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boceto_victoria.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boceto_victoria.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boton_jugar.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boton_jugar.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boton_volver_jugar.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boton_volver_jugar.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/ui/ui_boton_reintentar.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/ui/ui_boton_reintentar.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/env_cielo_fondo.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/env_cielo_fondo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/env_edificios_fondo.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/env_edificios_fondo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/env_edificios_abajo_fondo (2).png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/env_edificios_abajo_fondo (2).png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_suave (1).png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_suave (1).png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_1.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_1.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_2.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_3.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_5.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_5.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/edificios_fondo_6.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/edificios_fondo_6.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/env_mascleta_fondo.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/env_mascleta_fondo.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/env_suelo_plataforma.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/env_suelo_plataforma.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/Explosion Smoke_Explode_1.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion Smoke_Explode_1.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/f294b0cd603cdc44f1e7487d58da75f183877798b5165561001224d60ccc7470_Explosion Smoke_Explode_1.png",
+                                                           "name":  "Explosion Smoke_Explode_1.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Explosion Smoke_Explode_2.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion Smoke_Explode_2.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3cf817b2f56e0fd963f0fc6c3e07c7cc64e1357d308309c512db3bd614b279ee_Explosion Smoke_Explode_2.png",
+                                                           "name":  "Explosion Smoke_Explode_2.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Explosion Smoke_Explode_3.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion Smoke_Explode_3.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3409ba6f0a64f1fe32583279acd0ee4d900661529664d3758048e1f3abf38155_Explosion Smoke_Explode_3.png",
+                                                           "name":  "Explosion Smoke_Explode_3.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Explosion Smoke_Explode_4.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion Smoke_Explode_4.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/dc26325e04f4c98e73a0bc0e51ba72b412dc31ced7d391517a7682d02f3fc460_Explosion Smoke_Explode_4.png",
+                                                           "name":  "Explosion Smoke_Explode_4.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/Explosion Smoke_Explode_5.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "Explosion Smoke_Explode_5.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false,
+                                            "origin":  {
+                                                           "identifier":  "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/b91967d9e8f222d933d09a71668ba28c0cf95a80074140a4f5bcd0fddff4d558_Explosion Smoke_Explode_5.png",
+                                                           "name":  "Explosion Smoke_Explode_5.png"
+                                                       }
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_3_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_3_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_4_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_4_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_5_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_5_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_6_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_6_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_7_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_7_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_8_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_8_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_9___mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_9___mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        },
+                                        {
+                                            "file":  "assets/escenarios/explosion_2_mascleta.png",
+                                            "kind":  "image",
+                                            "metadata":  "",
+                                            "name":  "assets/escenarios/explosion_2_mascleta.png",
+                                            "smoothed":  true,
+                                            "userAdded":  false
+                                        }
+                                    ]
+                  },
+    "objects":  [
+
+                ],
+    "objectsFolderStructure":  {
+                                   "folderName":  "__ROOT"
+                               },
+    "objectsGroups":  [
+
+                      ],
+    "variables":  [
+                      {
+                          "name":  "s_estado_juego",
+                          "persistentUuid":  "e86f9854-dc2f-4427-bbd2-18bd59358b19",
+                          "type":  "string",
+                          "value":  "inicio"
+                      }
+                  ],
+    "layouts":  [
+                    {
+                        "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                        "referenceTo":  "/layouts/nivel1"
+                    }
+                ],
+    "layoutsFolderStructure":  {
+                                   "folderName":  "__ROOT",
+                                   "children":  [
+                                                    {
+                                                        "itemName":  "Nivel1"
+                                                    }
+                                                ]
+                               },
+    "externalEvents":  [
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_protagonista"
+                           },
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_jefe"
+                           },
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_interfaz"
+                           },
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_estados_reinicio"
+                           },
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_personajes"
+                           },
+                           {
+                               "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                               "referenceTo":  "/externalEvents/eventos_escenario"
+                           }
+                       ],
+    "externalEventsFolderStructure":  {
+                                          "folderName":  "__ROOT",
+                                          "children":  [
+                                                           {
+                                                               "itemName":  "Eventos_Protagonista"
+                                                           },
+                                                           {
+                                                               "itemName":  "Eventos_Jefe"
+                                                           },
+                                                           {
+                                                               "itemName":  "Eventos_Interfaz"
+                                                           },
+                                                           {
+                                                               "itemName":  "Eventos_Estados_Reinicio"
+                                                           },
+                                                           {
+                                                               "itemName":  "Eventos_Personajes"
+                                                           },
+                                                           {
+                                                               "itemName":  "Eventos_Escenario"
+                                                           }
+                                                       ]
+                                      },
+    "testsFolderStructure":  {
+                                 "folderName":  "__ROOT"
+                             },
+    "eventsFunctionsExtensions":  [
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/health"
+                                      },
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/advancedprojectile"
+                                      },
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/firebullet"
+                                      },
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/advancedjump"
+                                      },
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/panelspritebutton"
+                                      },
+                                      {
+                                          "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                          "referenceTo":  "/eventsFunctionsExtensions/camerashake"
+                                      }
+                                  ],
+    "eventsFunctionsExtensionsFolderStructure":  {
+                                                     "folderName":  "__ROOT",
+                                                     "children":  [
+                                                                      {
+                                                                          "folderName":  "Custom"
+                                                                      },
+                                                                      {
+                                                                          "folderName":  "GDevelop Store",
+                                                                          "children":  [
+                                                                                           {
+                                                                                               "itemName":  "Health"
+                                                                                           },
+                                                                                           {
+                                                                                               "itemName":  "AdvancedProjectile"
+                                                                                           },
+                                                                                           {
+                                                                                               "itemName":  "FireBullet"
+                                                                                           },
+                                                                                           {
+                                                                                               "itemName":  "AdvancedJump"
+                                                                                           },
+                                                                                           {
+                                                                                               "itemName":  "PanelSpriteButton"
+                                                                                           },
+                                                                                           {
+                                                                                               "itemName":  "CameraShake"
+                                                                                           }
+                                                                                       ]
+                                                                      }
+                                                                  ]
+                                                 },
+    "externalLayouts":  [
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_escenario"
+                            },
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_personajes"
+                            },
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_interfaz"
+                            },
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_protagonista"
+                            },
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_jefe"
+                            },
+                            {
+                                "__REFERENCE_TO_SPLIT_OBJECT":  true,
+                                "referenceTo":  "/externalLayouts/layout_estados_reinicio"
+                            }
+                        ],
+    "externalLayoutsFolderStructure":  {
+                                           "folderName":  "__ROOT",
+                                           "children":  [
+                                                            {
+                                                                "itemName":  "Layout_Escenario"
+                                                            },
+                                                            {
+                                                                "itemName":  "Layout_Personajes"
+                                                            },
+                                                            {
+                                                                "itemName":  "Layout_Interfaz"
+                                                            },
+                                                            {
+                                                                "itemName":  "Layout_Protagonista"
+                                                            },
+                                                            {
+                                                                "itemName":  "Layout_Jefe"
+                                                            },
+                                                            {
+                                                                "itemName":  "Layout_Estados_Reinicio"
+                                                            }
+                                                        ]
+                                       }
 }
