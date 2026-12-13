@@ -827,7 +827,284 @@
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
       "name": "env_edificios_fondo",
-      "persistentUuid": "f9608552-8865-4637-849a-35240f0b8f66",
+      "persistentUuid": "b6481796-e790-43dd-bb7c-209dd3bcc490",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.75,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 33,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 98
+                      },
+                      {
+                        "x": 2588,
+                        "y": 1057
+                      },
+                      {
+                        "x": 33,
+                        "y": 1057
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "env_mascleta_fondo",
+      "persistentUuid": "3e47bec8-6ffc-459a-9ad8-0f22657b57b8",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -844,7 +1121,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/env_edificios_fondo.png",
+                  "image": "assets/escenarios/env_mascleta_fondo.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -860,20 +1137,89 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 7,
-                        "y": 129
+                        "x": 0,
+                        "y": 627
                       },
                       {
-                        "x": 2712,
-                        "y": 129
+                        "x": 2720,
+                        "y": 627
                       },
                       {
-                        "x": 2712,
-                        "y": 1050
+                        "x": 2720,
+                        "y": 1530
                       },
                       {
-                        "x": 7,
-                        "y": 1050
+                        "x": 0,
+                        "y": 1530
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "env_suelo_plataforma",
+      "persistentUuid": "4d535e3f-dde8-42d1-8b67-8d01cb05990a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "canBeGrabbed": true,
+          "name": "Platform",
+          "platformType": "NormalPlatform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/env_suelo_plataforma.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 2,
+                        "y": 1350
+                      },
+                      {
+                        "x": 2720,
+                        "y": 1350
+                      },
+                      {
+                        "x": 2720,
+                        "y": 1530
+                      },
+                      {
+                        "x": 0,
+                        "y": 1530
                       }
                     ]
                   ]
@@ -904,13 +1250,16 @@
         "objectName": "boss_provisional_alexis_"
       },
       {
-        "objectName": "jefe_provisional_alexis_"
-      },
-      {
         "objectName": "env_cielo_fondo"
       },
       {
         "objectName": "env_edificios_fondo"
+      },
+      {
+        "objectName": "env_mascleta_fondo"
+      },
+      {
+        "objectName": "env_suelo_plataforma"
       }
     ]
   },
@@ -1232,10 +1581,6 @@
     {
       "name": "Scale",
       "type": "ScalableCapability::ScalableBehavior"
-    },
-    {
-      "name": "Text",
-      "type": "TextContainerCapability::TextContainerBehavior"
     }
   ]
 }

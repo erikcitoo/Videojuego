@@ -28,20 +28,7 @@
     {
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [],
-      "actions": [
-        {
-          "type": {
-            "value": "SetXY"
-          },
-          "parameters": [
-            "env_edificios_fondo",
-            "=",
-            "-10 + sin(sin(TimeFromStart() * 1.2) * 1.57) * 6",
-            "=",
-            "-243"
-          ]
-        }
-      ]
+      "actions": []
     },
     {
       "type": "BuiltinCommonInstructions::Standard",

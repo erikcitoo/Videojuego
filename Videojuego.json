@@ -599,6 +599,78 @@
         "name": "assets/escenarios/env_edificios_fondo.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_suave (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_suave (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_mascleta_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_mascleta_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_suelo_plataforma.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_suelo_plataforma.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
