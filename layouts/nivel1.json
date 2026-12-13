@@ -793,81 +793,6 @@
                     {
                         "adaptCollisionMaskAutomatically":  true,
                         "assetStoreId":  "",
-                        "name":  "env_pared",
-                        "persistentUuid":  "ca8cfa03-d3bc-4eae-801c-5dabd658457a",
-                        "type":  "Sprite",
-                        "updateIfNotVisible":  false,
-                        "variables":  [
-
-                                      ],
-                        "effects":  [
-
-                                    ],
-                        "behaviors":  [
-                                          {
-                                              "name":  "Platform",
-                                              "type":  "PlatformBehavior::PlatformBehavior",
-                                              "canBeGrabbed":  true,
-                                              "platformType":  "NormalPlatform",
-                                              "yGrabOffset":  0
-                                          }
-                                      ],
-                        "animations":  [
-                                           {
-                                               "name":  "",
-                                               "useMultipleDirections":  false,
-                                               "directions":  [
-                                                                  {
-                                                                      "looping":  false,
-                                                                      "timeBetweenFrames":  0.08,
-                                                                      "sprites":  [
-                                                                                      {
-                                                                                          "hasCustomCollisionMask":  true,
-                                                                                          "image":  "assets/Temporal (alexis)/Pared.png",
-                                                                                          "points":  [
-
-                                                                                                     ],
-                                                                                          "originPoint":  {
-                                                                                                              "name":  "origine",
-                                                                                                              "x":  0,
-                                                                                                              "y":  0
-                                                                                                          },
-                                                                                          "centerPoint":  {
-                                                                                                              "automatic":  true,
-                                                                                                              "name":  "centre",
-                                                                                                              "x":  0,
-                                                                                                              "y":  0
-                                                                                                          },
-                                                                                          "customCollisionMask":  [
-                                                                                                                      [
-                                                                                                                          {
-                                                                                                                              "x":  16,
-                                                                                                                              "y":  15
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  23,
-                                                                                                                              "y":  15
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  23,
-                                                                                                                              "y":  57
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  16,
-                                                                                                                              "y":  57
-                                                                                                                          }
-                                                                                                                      ]
-                                                                                                                  ]
-                                                                                      }
-                                                                                  ]
-                                                                  }
-                                                              ]
-                                           }
-                                       ]
-                    },
-                    {
-                        "adaptCollisionMaskAutomatically":  true,
-                        "assetStoreId":  "",
                         "name":  "plr_proyectil_provisional",
                         "persistentUuid":  "6eb50178-76de-42fb-9f09-20af1fd6bdce",
                         "type":  "Sprite",
@@ -1588,135 +1513,6 @@
                                        ]
                     },
                     {
-                        "adaptCollisionMaskAutomatically":  false,
-                        "assetStoreId":  "",
-                        "name":  "env_suelo_plataforma",
-                        "persistentUuid":  "4d535e3f-dde8-42d1-8b67-8d01cb05990a",
-                        "type":  "Sprite",
-                        "updateIfNotVisible":  false,
-                        "variables":  [
-
-                                      ],
-                        "effects":  [
-
-                                    ],
-                        "behaviors":  [
-                                          {
-                                              "name":  "Platform",
-                                              "type":  "PlatformBehavior::PlatformBehavior",
-                                              "canBeGrabbed":  true,
-                                              "platformType":  "NormalPlatform",
-                                              "yGrabOffset":  0
-                                          }
-                                      ],
-                        "animations":  [
-                                           {
-                                               "name":  "",
-                                               "useMultipleDirections":  false,
-                                               "directions":  [
-                                                                  {
-                                                                      "looping":  false,
-                                                                      "timeBetweenFrames":  0.08,
-                                                                      "sprites":  [
-                                                                                      {
-                                                                                          "hasCustomCollisionMask":  true,
-                                                                                          "image":  "assets/escenarios/env_suelo_plataforma.png",
-                                                                                          "points":  [
-
-                                                                                                     ],
-                                                                                          "originPoint":  {
-                                                                                                              "name":  "origine",
-                                                                                                              "x":  0,
-                                                                                                              "y":  0
-                                                                                                          },
-                                                                                          "centerPoint":  {
-                                                                                                              "automatic":  true,
-                                                                                                              "name":  "centre",
-                                                                                                              "x":  0,
-                                                                                                              "y":  0
-                                                                                                          },
-                                                                                          "customCollisionMask":  [
-                                                                                                                      [
-                                                                                                                          {
-                                                                                                                              "x":  2,
-                                                                                                                              "y":  1350
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  2720,
-                                                                                                                              "y":  1350
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  2720,
-                                                                                                                              "y":  1530
-                                                                                                                          },
-                                                                                                                          {
-                                                                                                                              "x":  0,
-                                                                                                                              "y":  1530
-                                                                                                                          }
-                                                                                                                      ]
-                                                                                                                  ]
-                                                                                      }
-                                                                                  ]
-                                                                  }
-                                                              ]
-                                           }
-                                       ]
-                    },
-                    {
-                        "additive":  false,
-                        "assetStoreId":  "f5b691e46e089910660407ccd48e875e21065603da6952d39d0a2c99481fac17",
-                        "destroyWhenNoParticles":  false,
-                        "emitterAngleA":  0,
-                        "emitterAngleB":  20,
-                        "emitterForceMax":  75,
-                        "emitterForceMin":  35,
-                        "flow":  5,
-                        "jumpForwardInTimeOnCreation":  3,
-                        "maxParticleNb":  500,
-                        "name":  "env_humo_mascleta",
-                        "particleAlpha1":  130,
-                        "particleAlpha2":  0,
-                        "particleAlphaRandomness1":  0,
-                        "particleAlphaRandomness2":  0,
-                        "particleAngle1":  50,
-                        "particleAngle2":  50,
-                        "particleAngleRandomness1":  0,
-                        "particleAngleRandomness2":  0,
-                        "particleBlue1":  255,
-                        "particleBlue2":  255,
-                        "particleColor1":  "255;255;255",
-                        "particleColor2":  "255;255;255",
-                        "particleGravityX":  0,
-                        "particleGravityY":  0,
-                        "particleGreen1":  255,
-                        "particleGreen2":  255,
-                        "particleLifeTimeMax":  4,
-                        "particleLifeTimeMin":  2.5,
-                        "particleRed1":  255,
-                        "particleRed2":  255,
-                        "particleSize1":  25,
-                        "particleSize2":  85,
-                        "particleSizeRandomness1":  0,
-                        "particleSizeRandomness2":  0,
-                        "persistentUuid":  "9346e7a1-c71a-420a-923b-7a1cde3fdb44",
-                        "rendererParam1":  1,
-                        "rendererParam2":  1,
-                        "rendererType":  "Quad",
-                        "tank":  -1,
-                        "textureParticleName":  "CartoonSmokeBlast.png",
-                        "type":  "ParticleSystem::ParticleEmitter",
-                        "zoneRadius":  40,
-                        "variables":  [
-
-                                      ],
-                        "effects":  [
-
-                                    ],
-                        "behaviors":  [
-
-                                      ]
-                    },
-                    {
                         "adaptCollisionMaskAutomatically":  true,
                         "assetStoreId":  "",
                         "name":  "fx_explosion_mascleta",
@@ -2126,6 +1922,645 @@
                                                               ]
                                            }
                                        ]
+                    },
+                    {
+                        "adaptCollisionMaskAutomatically":  true,
+                        "assetStoreId":  "",
+                        "name":  "env_pared",
+                        "persistentUuid":  "ca8cfa03-d3bc-4eae-801c-5dabd658457a",
+                        "type":  "Sprite",
+                        "updateIfNotVisible":  false,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+                                          {
+                                              "name":  "Platform",
+                                              "type":  "PlatformBehavior::PlatformBehavior",
+                                              "canBeGrabbed":  true,
+                                              "platformType":  "NormalPlatform",
+                                              "yGrabOffset":  0
+                                          }
+                                      ],
+                        "animations":  [
+                                           {
+                                               "name":  "",
+                                               "useMultipleDirections":  false,
+                                               "directions":  [
+                                                                  {
+                                                                      "looping":  false,
+                                                                      "timeBetweenFrames":  0.08,
+                                                                      "sprites":  [
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/Temporal (alexis)/Pared.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  16,
+                                                                                                                              "y":  15
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  23,
+                                                                                                                              "y":  15
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  23,
+                                                                                                                              "y":  57
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  16,
+                                                                                                                              "y":  57
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      }
+                                                                                  ]
+                                                                  }
+                                                              ]
+                                           }
+                                       ]
+                    },
+                    {
+                        "adaptCollisionMaskAutomatically":  true,
+                        "assetStoreId":  "",
+                        "name":  "env_cielo_fondo",
+                        "persistentUuid":  "6d77c85d-e273-48ae-98fa-d0c74f7fe7b6",
+                        "type":  "Sprite",
+                        "updateIfNotVisible":  false,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+
+                                      ],
+                        "animations":  [
+                                           {
+                                               "name":  "",
+                                               "useMultipleDirections":  false,
+                                               "directions":  [
+                                                                  {
+                                                                      "looping":  false,
+                                                                      "timeBetweenFrames":  0.08,
+                                                                      "sprites":  [
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/env_cielo_fondo.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  0,
+                                                                                                                              "y":  0
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  0
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  1530
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  0,
+                                                                                                                              "y":  1530
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      }
+                                                                                  ]
+                                                                  }
+                                                              ]
+                                           }
+                                       ]
+                    },
+                    {
+                        "adaptCollisionMaskAutomatically":  true,
+                        "assetStoreId":  "",
+                        "name":  "env_edificios_fondo",
+                        "persistentUuid":  "b6481796-e790-43dd-bb7c-209dd3bcc490",
+                        "type":  "Sprite",
+                        "updateIfNotVisible":  false,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+
+                                      ],
+                        "animations":  [
+                                           {
+                                               "name":  "",
+                                               "useMultipleDirections":  false,
+                                               "directions":  [
+                                                                  {
+                                                                      "looping":  true,
+                                                                      "timeBetweenFrames":  0.13,
+                                                                      "sprites":  [
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_1.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_2.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_2.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_3.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_1.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_5.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      },
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/edificios_fondo_6.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  98
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2588,
+                                                                                                                              "y":  1057
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  33,
+                                                                                                                              "y":  1057
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      }
+                                                                                  ]
+                                                                  }
+                                                              ]
+                                           }
+                                       ]
+                    },
+                    {
+                        "adaptCollisionMaskAutomatically":  true,
+                        "assetStoreId":  "",
+                        "name":  "env_mascleta_fondo",
+                        "persistentUuid":  "3e47bec8-6ffc-459a-9ad8-0f22657b57b8",
+                        "type":  "Sprite",
+                        "updateIfNotVisible":  false,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+
+                                      ],
+                        "animations":  [
+                                           {
+                                               "name":  "",
+                                               "useMultipleDirections":  false,
+                                               "directions":  [
+                                                                  {
+                                                                      "looping":  false,
+                                                                      "timeBetweenFrames":  0.08,
+                                                                      "sprites":  [
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/env_mascleta_fondo.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  0,
+                                                                                                                              "y":  627
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  627
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  1530
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  0,
+                                                                                                                              "y":  1530
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      }
+                                                                                  ]
+                                                                  }
+                                                              ]
+                                           }
+                                       ]
+                    },
+                    {
+                        "adaptCollisionMaskAutomatically":  false,
+                        "assetStoreId":  "",
+                        "name":  "env_suelo_plataforma",
+                        "persistentUuid":  "4d535e3f-dde8-42d1-8b67-8d01cb05990a",
+                        "type":  "Sprite",
+                        "updateIfNotVisible":  false,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+                                          {
+                                              "name":  "Platform",
+                                              "type":  "PlatformBehavior::PlatformBehavior",
+                                              "canBeGrabbed":  true,
+                                              "platformType":  "NormalPlatform",
+                                              "yGrabOffset":  0
+                                          }
+                                      ],
+                        "animations":  [
+                                           {
+                                               "name":  "",
+                                               "useMultipleDirections":  false,
+                                               "directions":  [
+                                                                  {
+                                                                      "looping":  false,
+                                                                      "timeBetweenFrames":  0.08,
+                                                                      "sprites":  [
+                                                                                      {
+                                                                                          "hasCustomCollisionMask":  true,
+                                                                                          "image":  "assets/escenarios/env_suelo_plataforma.png",
+                                                                                          "points":  [
+
+                                                                                                     ],
+                                                                                          "originPoint":  {
+                                                                                                              "name":  "origine",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "centerPoint":  {
+                                                                                                              "automatic":  true,
+                                                                                                              "name":  "centre",
+                                                                                                              "x":  0,
+                                                                                                              "y":  0
+                                                                                                          },
+                                                                                          "customCollisionMask":  [
+                                                                                                                      [
+                                                                                                                          {
+                                                                                                                              "x":  2,
+                                                                                                                              "y":  1350
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  1350
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  2720,
+                                                                                                                              "y":  1530
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "x":  0,
+                                                                                                                              "y":  1530
+                                                                                                                          }
+                                                                                                                      ]
+                                                                                                                  ]
+                                                                                      }
+                                                                                  ]
+                                                                  }
+                                                              ]
+                                           }
+                                       ]
+                    },
+                    {
+                        "additive":  false,
+                        "assetStoreId":  "f5b691e46e089910660407ccd48e875e21065603da6952d39d0a2c99481fac17",
+                        "destroyWhenNoParticles":  false,
+                        "emitterAngleA":  0,
+                        "emitterAngleB":  20,
+                        "emitterForceMax":  75,
+                        "emitterForceMin":  35,
+                        "flow":  5,
+                        "jumpForwardInTimeOnCreation":  3,
+                        "maxParticleNb":  500,
+                        "name":  "env_humo_mascleta",
+                        "particleAlpha1":  130,
+                        "particleAlpha2":  0,
+                        "particleAlphaRandomness1":  0,
+                        "particleAlphaRandomness2":  0,
+                        "particleAngle1":  50,
+                        "particleAngle2":  50,
+                        "particleAngleRandomness1":  0,
+                        "particleAngleRandomness2":  0,
+                        "particleBlue1":  255,
+                        "particleBlue2":  255,
+                        "particleColor1":  "255;255;255",
+                        "particleColor2":  "255;255;255",
+                        "particleGravityX":  0,
+                        "particleGravityY":  0,
+                        "particleGreen1":  255,
+                        "particleGreen2":  255,
+                        "particleLifeTimeMax":  4,
+                        "particleLifeTimeMin":  2.5,
+                        "particleRed1":  255,
+                        "particleRed2":  255,
+                        "particleSize1":  25,
+                        "particleSize2":  85,
+                        "particleSizeRandomness1":  0,
+                        "particleSizeRandomness2":  0,
+                        "persistentUuid":  "9346e7a1-c71a-420a-923b-7a1cde3fdb44",
+                        "rendererParam1":  1,
+                        "rendererParam2":  1,
+                        "rendererType":  "Quad",
+                        "tank":  -1,
+                        "textureParticleName":  "CartoonSmokeBlast.png",
+                        "type":  "ParticleSystem::ParticleEmitter",
+                        "zoneRadius":  40,
+                        "variables":  [
+
+                                      ],
+                        "effects":  [
+
+                                    ],
+                        "behaviors":  [
+
+                                      ]
                     }
                 ],
     "objectsFolderStructure":  {
@@ -2187,6 +2622,15 @@
                                                     },
                                                     {
                                                         "objectName":  "env_suelo_plataforma"
+                                                    },
+                                                    {
+                                                        "objectName":  "env_cielo_fondo"
+                                                    },
+                                                    {
+                                                        "objectName":  "env_edificios_fondo"
+                                                    },
+                                                    {
+                                                        "objectName":  "env_mascleta_fondo"
                                                     }
                                                 ]
                                },
