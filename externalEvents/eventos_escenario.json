@@ -10,328 +10,149 @@
       "name": "=== CAMARA Y EFECTOS ===",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
-      "events": [
+      "events": [],
+      "parameters": []
+    },
+    {
+      "type": "BuiltinCommonInstructions::Comment",
+      "color": {
+        "b": 109,
+        "g": 230,
+        "r": 255,
+        "textB": 0,
+        "textG": 0,
+        "textR": 0
+      },
+      "comment": "Pausas aleatorias de la mascletà usando los temporizadores mascleta \n"
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
         {
-          "type": "BuiltinCommonInstructions::Comment",
-          "color": {
-            "b": 109,
-            "g": 230,
-            "r": 255,
-            "textB": 0,
-            "textG": 0,
-            "textR": 0
+          "type": {
+            "value": "SceneJustBegins"
           },
-          "comment": "Alterna ráfagas y pausas aleatorias de la mascletà usando los temporizadores FaseMascleta y DisparoPetardo"
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "SceneJustBegins"
-              },
-              "parameters": [
-                ""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "ResetObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"FaseMascleta\""
-              ]
-            },
-            {
-              "type": {
-                "value": "ResetObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"DisparoPetardo\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "BooleanObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "en_rafaga",
-                "True",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "CompareObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"FaseMascleta\"",
-                ">",
-                "env_fondo_escena_1.duracion_fase"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetBooleanObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "en_rafaga",
-                "False",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "duracion_fase",
-                "=",
-                "RandomFloatInRange(0.8, 1.8)"
-              ]
-            },
-            {
-              "type": {
-                "value": "ResetObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"FaseMascleta\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "BooleanObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "en_rafaga",
-                "False",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "CompareObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"FaseMascleta\"",
-                ">",
-                "env_fondo_escena_1.duracion_fase"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetBooleanObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "en_rafaga",
-                "True",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "duracion_fase",
-                "=",
-                "RandomFloatInRange(1.5, 3.5)"
-              ]
-            },
-            {
-              "type": {
-                "value": "ResetObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"FaseMascleta\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "BooleanObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "en_rafaga",
-                "True",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "CompareObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"DisparoPetardo\"",
-                ">",
-                "env_fondo_escena_1.espera_petardo_1"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Create"
-              },
-              "parameters": [
-                "",
-                "env_hit_impact",
-                "RandomInRange(150, 1100)",
-                "RandomInRange(400, 520)",
-                "\"Fondo\""
-              ]
-            },
-            {
-              "type": {
-                "value": "SetZOrder"
-              },
-              "parameters": [
-                "env_hit_impact",
-                "=",
-                "6"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "espera_petardo_1",
-                "=",
-                "RandomFloatInRange(0.05, 0.18)"
-              ]
-            },
-            {
-              "type": {
-                "value": "ResetObjectTimer"
-              },
-              "parameters": [
-                "env_fondo_escena_1",
-                "\"DisparoPetardo\""
-              ]
-            }
-          ],
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "RandomInRange(1, 3)",
-                    "=",
-                    "1"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "env_explosion_2",
-                    "RandomInRange(150, 1100)",
-                    "RandomInRange(430, 540)",
-                    "\"Fondo\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "env_explosion_2",
-                    "=",
-                    "5"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "env_humo_mascleta",
-                    "RandomInRange(150, 1100)",
-                    "RandomInRange(400, 520)",
-                    "\"Fondo\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ParticleSystem::EmitterAngle"
-                  },
-                  "parameters": [
-                    "env_humo_mascleta",
-                    "=",
-                    "-90"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "env_humo_mascleta",
-                    "=",
-                    "4"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ParticleSystem::ParticleAlpha2"
-                  },
-                  "parameters": [
-                    "env_humo_mascleta",
-                    "=",
-                    "25"
-                  ]
-                }
-              ]
-            }
+          "parameters": [
+            ""
           ]
         }
       ],
-      "parameters": []
+      "actions": [
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"mascleta\""
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "fx_explosion_mascleta"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "CompareTimer"
+          },
+          "parameters": [
+            "",
+            "\"mascleta\"",
+            ">",
+            "0.25"
+          ]
+        },
+        {
+          "type": {
+            "inverted": true,
+            "value": "Visible"
+          },
+          "parameters": [
+            "fx_explosion_mascleta"
+          ]
+        },
+        {
+          "type": {
+            "value": "PickRandomInstance"
+          },
+          "parameters": [
+            "",
+            "fx_explosion_mascleta"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "fx_explosion_mascleta",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "ChangeSprite"
+          },
+          "parameters": [
+            "fx_explosion_mascleta",
+            "=",
+            "0"
+          ]
+        },
+        {
+          "type": {
+            "value": "AnimatableCapability::AnimatableBehavior::PlayAnimation"
+          },
+          "parameters": [
+            "fx_explosion_mascleta",
+            "Animation"
+          ]
+        },
+        {
+          "type": {
+            "value": "ResetTimer"
+          },
+          "parameters": [
+            "",
+            "\"mascleta\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+          },
+          "parameters": [
+            "fx_explosion_mascleta",
+            "Animation"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "fx_explosion_mascleta"
+          ]
+        }
+      ]
     }
   ]
 }
