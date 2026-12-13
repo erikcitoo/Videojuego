@@ -364,6 +364,14 @@
         },
         {
           "isFolded": true,
+          "name": "Flash",
+          "type": "Flash::Flash",
+          "HalfPeriodTime": 0.1,
+          "IsFlashing": false,
+          "FlashDuration": 0
+        },
+        {
+          "isFolded": true,
           "name": "Health",
           "type": "Health::Health",
           "Health": 3,
@@ -392,6 +400,7 @@
           "PercentDamageReduction": 0
         },
         {
+          "isFolded": true,
           "name": "HorizontalDash",
           "type": "AdvancedJump::HorizontalDash",
           "PlatformerCharacter": "PlatformerObject",
@@ -411,6 +420,7 @@
           "CanDash": true
         },
         {
+          "isFolded": true,
           "name": "PlatformerConfigurationStack",
           "type": "AdvancedJump::PlatformerConfigurationStack",
           "PlatformerCharacter": "PlatformerObject"
@@ -2719,6 +2729,10 @@
     {
       "name": "FireBullet",
       "type": "FireBullet::FireBullet"
+    },
+    {
+      "name": "Flash",
+      "type": "Flash::Flash"
     },
     {
       "name": "Flippable",
