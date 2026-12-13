@@ -1732,6 +1732,22 @@
         "name": "assets/personajes/plr_bombeta12.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite29.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_lluvia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_lluvia.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1846,6 +1862,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/platformercharacteranimator"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/linearmovement"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -1880,6 +1900,9 @@
           },
           {
             "itemName": "PlatformerCharacterAnimator"
+          },
+          {
+            "itemName": "LinearMovement"
           }
         ]
       }
