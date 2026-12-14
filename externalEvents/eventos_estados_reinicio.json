@@ -190,7 +190,7 @@
                 "value": "Health::Health::SetHealth"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "Health",
                 "3",
                 ""
