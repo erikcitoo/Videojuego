@@ -1,329 +1,329 @@
 {
-    "associatedLayout":  "Nivel1",
-    "name":  "Eventos_Estados_Reinicio",
-    "events":  [
-                   {
-                       "type":  "BuiltinCommonInstructions::Standard",
-                       "conditions":  [
-                                          {
-                                              "type":  {
-                                                           "value":  "SceneJustBegins"
-                                                       },
-                                              "parameters":  [
-                                                                 ""
-                                                             ]
-                                          }
-                                      ],
-                       "actions":  [
-                                       {
-                                           "type":  {
-                                                        "value":  "Hide"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_inicio"
-                                                          ]
-                                       },
-                                       {
-                                           "type":  {
-                                                        "value":  "Hide"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_victoria"
-                                                          ]
-                                       },
-                                       {
-                                           "type":  {
-                                                        "value":  "Hide"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_derrota"
-                                                          ]
-                                       }
-                                   ]
-                   },
-                   {
-                       "type":  "BuiltinCommonInstructions::Standard",
-                       "conditions":  [
-                                          {
-                                              "type":  {
-                                                           "value":  "StringVariable"
-                                                       },
-                                              "parameters":  [
-                                                                 "s_estado_juego",
-                                                                 "=",
-                                                                 "\"inicio\""
-                                                             ]
-                                          }
-                                      ],
-                       "actions":  [
-                                       {
-                                           "type":  {
-                                                        "value":  "Show"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_inicio",
-                                                              ""
-                                                          ]
-                                       }
-                                   ],
-                       "events":  [
-                                      {
-                                          "type":  "BuiltinCommonInstructions::Standard",
-                                          "conditions":  [
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "MouseButtonFromTextPressed"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_jugar",
-                                                                                    "\"Left\""
-                                                                                ]
-                                                             },
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "IsCursorOnObject"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_jugar",
-                                                                                    "",
-                                                                                    "",
-                                                                                    "",
-                                                                                    ""
-                                                                                ]
-                                                             }
-                                                         ],
-                                          "actions":  [
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetStringVariable"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "s_estado_juego",
-                                                                                 "=",
-                                                                                 "\"jugando\""
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "Hide"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "ui_grupo_inicio"
-                                                                             ]
-                                                          }
-                                                      ]
-                                      }
-                                  ]
-                   },
-                   {
-                       "type":  "BuiltinCommonInstructions::Standard",
-                       "conditions":  [
-                                          {
-                                              "type":  {
-                                                           "value":  "StringVariable"
-                                                       },
-                                              "parameters":  [
-                                                                 "s_estado_juego",
-                                                                 "=",
-                                                                 "\"derrota\""
-                                                             ]
-                                          }
-                                      ],
-                       "actions":  [
-                                       {
-                                           "type":  {
-                                                        "value":  "Show"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_derrota",
-                                                              ""
-                                                          ]
-                                       }
-                                   ],
-                       "events":  [
-                                      {
-                                          "type":  "BuiltinCommonInstructions::Standard",
-                                          "conditions":  [
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "MouseButtonFromTextPressed"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_jugar",
-                                                                                    "\"Left\""
-                                                                                ]
-                                                             },
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "IsCursorOnObject"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_reintentar",
-                                                                                    "",
-                                                                                    "",
-                                                                                    "",
-                                                                                    ""
-                                                                                ]
-                                                             }
-                                                         ],
-                                          "actions":  [
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetStringVariable"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "s_estado_juego",
-                                                                                 "=",
-                                                                                 "\"jugando\""
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "Hide"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "ui_grupo_derrota"
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "Health::Health::SetHealth"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "plr_fallera",
-                                                                                 "Health",
-                                                                                 "3",
-                                                                                 ""
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetXY"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "plr_fallera",
-                                                                                 "=",
-                                                                                 "125",
-                                                                                 "=",
-                                                                                 "375"
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "plr_fallera",
-                                                                                 "PlatformerObject",
-                                                                                 "=",
-                                                                                 "0"
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "ClearForces"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "plr_fallera"
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetNumberVariable"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "vidas_jugador",
-                                                                                 "=",
-                                                                                 "3"
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetNumberVariable"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "vidas_jefe",
-                                                                                 "=",
-                                                                                 "100"
-                                                                             ]
-                                                          }
-                                                      ]
-                                      }
-                                  ]
-                   },
-                   {
-                       "type":  "BuiltinCommonInstructions::Standard",
-                       "conditions":  [
-                                          {
-                                              "type":  {
-                                                           "value":  "StringVariable"
-                                                       },
-                                              "parameters":  [
-                                                                 "s_estado_juego",
-                                                                 "=",
-                                                                 "\"victoria\""
-                                                             ]
-                                          }
-                                      ],
-                       "actions":  [
-                                       {
-                                           "type":  {
-                                                        "value":  "Show"
-                                                    },
-                                           "parameters":  [
-                                                              "ui_grupo_victoria",
-                                                              ""
-                                                          ]
-                                       }
-                                   ],
-                       "events":  [
-                                      {
-                                          "type":  "BuiltinCommonInstructions::Standard",
-                                          "conditions":  [
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "MouseButtonFromTextPressed"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_jugar",
-                                                                                    "\"Left\""
-                                                                                ]
-                                                             },
-                                                             {
-                                                                 "type":  {
-                                                                              "value":  "IsCursorOnObject"
-                                                                          },
-                                                                 "parameters":  [
-                                                                                    "ui_boton_volverjugar",
-                                                                                    "",
-                                                                                    "",
-                                                                                    "",
-                                                                                    ""
-                                                                                ]
-                                                             }
-                                                         ],
-                                          "actions":  [
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "SetStringVariable"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "s_estado_juego",
-                                                                                 "=",
-                                                                                 "\"jugando\""
-                                                                             ]
-                                                          },
-                                                          {
-                                                              "type":  {
-                                                                           "value":  "Hide"
-                                                                       },
-                                                              "parameters":  [
-                                                                                 "ui_grupo_victoria"
-                                                                             ]
-                                                          }
-                                                      ]
-                                      }
-                                  ]
-                   }
-               ]
+  "associatedLayout": "Nivel1",
+  "name": "Eventos_Estados_Reinicio",
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "SceneJustBegins"
+          },
+          "parameters": [
+            ""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_inicio"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_victoria"
+          ]
+        },
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_grupo_derrota"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "s_estado_juego",
+            "=",
+            "\"inicio\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ui_grupo_inicio",
+            ""
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "ui_grupo_inicio"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "s_estado_juego",
+            "=",
+            "\"derrota\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ui_grupo_derrota",
+            ""
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "ui_boton_reintentar",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "ui_grupo_derrota"
+              ]
+            },
+            {
+              "type": {
+                "value": "Health::Health::SetHealth"
+              },
+              "parameters": [
+                "plr_fallera",
+                "Health",
+                "3",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "plr_fallera",
+                "=",
+                "125",
+                "=",
+                "375"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
+              },
+              "parameters": [
+                "plr_fallera",
+                "PlatformerObject",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "ClearForces"
+              },
+              "parameters": [
+                "plr_fallera"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "vidas_jugador",
+                "=",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "vidas_jefe",
+                "=",
+                "100"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "StringVariable"
+          },
+          "parameters": [
+            "s_estado_juego",
+            "=",
+            "\"victoria\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ui_grupo_victoria",
+            ""
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "ui_boton_jugar",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "ui_boton_volverjugar",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "ui_grupo_victoria"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
