@@ -21,7 +21,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.7130377630690397,
+    "zoomFactor": 0.7619362677197599,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",
@@ -113,7 +113,25 @@
       "value": 512
     }
   ],
-  "instances": [],
+  "variables": [],
+  "instances": [
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "Boss_TextoVida",
+      "persistentUuid": "15f8eb87-5e38-470c-97ac-f762f0aefddb",
+      "width": 0,
+      "x": 780,
+      "y": 45,
+      "zOrder": 1,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    }
+  ],
   "objects": [
     {
       "additive": true,
@@ -3349,7 +3367,23 @@
       "persistentUuid": "ff04689a-539b-432c-b461-b0dc3633087e",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "Vida",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "VidaMaxima",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "Fase",
+          "type": "number",
+          "value": 1
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -4583,23 +4617,16 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "ui_barra_jefe_marco",
-      "persistentUuid": "7fdd5c46-a86f-4f9a-8a97-42ad88866339",
+      "name": "boss_proyectil_rasante",
+      "persistentUuid": "2d89f5bc-74cb-422e-a5a6-7c81a81a54e9",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "num_vida",
-          "persistentUuid": "a8b368af-c9ac-4ebc-b25f-02388a86d705",
-          "type": "number",
-          "value": 1
-        }
-      ],
+      "variables": [],
       "effects": [],
       "behaviors": [],
       "animations": [
         {
-          "name": "marco",
+          "name": "",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -4608,7 +4635,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/ui/ui_barra_jefe_marco.png",
+                  "image": "assets/ui/ui_proyectil_rasante(2).png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -4624,20 +4651,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 19
+                        "x": 321,
+                        "y": 307
                       },
                       {
-                        "x": 504,
-                        "y": 19
+                        "x": 933,
+                        "y": 307
                       },
                       {
-                        "x": 504,
-                        "y": 120
+                        "x": 933,
+                        "y": 938
                       },
                       {
-                        "x": 0,
-                        "y": 120
+                        "x": 321,
+                        "y": 938
                       }
                     ]
                   ]
@@ -4651,23 +4678,16 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "ui_barra_jefe_relleno",
-      "persistentUuid": "439bd44a-8023-4358-b3bf-abbae6ce4a39",
+      "name": "boss_proyectil_lluvia",
+      "persistentUuid": "cdaacd1e-b1bc-40fd-aca8-08c6cdf91d26",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "num_vida",
-          "persistentUuid": "21c30dee-6b99-44c3-81ce-77237f74ba08",
-          "type": "number",
-          "value": 1
-        }
-      ],
+      "variables": [],
       "effects": [],
       "behaviors": [],
       "animations": [
         {
-          "name": "relleno",
+          "name": "",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -4676,7 +4696,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/ui/ui_barra_jefe_relleno_f1.png",
+                  "image": "assets/ui/ui_proyectil_lluvia.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -4692,20 +4712,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 9,
-                        "y": 44
+                        "x": 181,
+                        "y": 35
                       },
                       {
-                        "x": 512,
-                        "y": 44
+                        "x": 331,
+                        "y": 35
                       },
                       {
-                        "x": 512,
-                        "y": 86
+                        "x": 331,
+                        "y": 466
                       },
                       {
-                        "x": 9,
-                        "y": 86
+                        "x": 181,
+                        "y": 466
                       }
                     ]
                   ]
@@ -4717,52 +4737,48 @@
       ]
     },
     {
-      "additive": false,
       "assetStoreId": "",
-      "destroyWhenNoParticles": true,
-      "emitterAngleA": 0,
-      "emitterAngleB": 360,
-      "emitterForceMax": 300,
-      "emitterForceMin": 150,
-      "flow": 200,
-      "jumpForwardInTimeOnCreation": 0,
-      "maxParticleNb": 300,
-      "name": "fx_chispas",
-      "particleAlpha1": 250,
-      "particleAlpha2": 0,
-      "particleAlphaRandomness1": 0,
-      "particleAlphaRandomness2": 0,
-      "particleAngle1": 0,
-      "particleAngle2": 0,
-      "particleAngleRandomness1": 0,
-      "particleAngleRandomness2": 0,
-      "particleBlue1": 80,
-      "particleBlue2": 0,
-      "particleColor1": "255;230;80",
-      "particleColor2": "255;90;0",
-      "particleGravityX": 0,
-      "particleGravityY": 350,
-      "particleGreen1": 230,
-      "particleGreen2": 90,
-      "particleLifeTimeMax": 0.35,
-      "particleLifeTimeMin": 0.15,
-      "particleRed1": 255,
-      "particleRed2": 255,
-      "particleSize1": 100,
-      "particleSize2": 100,
-      "particleSizeRandomness1": 0,
-      "particleSizeRandomness2": 0,
-      "persistentUuid": "7d144c1f-3480-4b70-aeb4-351ae5b42f1a",
-      "rendererParam1": 10,
-      "rendererParam2": 2,
-      "rendererType": "Line",
-      "tank": 20,
-      "textureParticleName": "",
-      "type": "ParticleSystem::ParticleEmitter",
-      "zoneRadius": 3,
+      "bold": false,
+      "italic": false,
+      "name": "Boss_TextoVida",
+      "persistentUuid": "a5e33563-3a4a-421a-af3d-d3395c9cc122",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": []
+      "behaviors": [],
+      "string": "Vida de Jefe: 200",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 40,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Vida de Jefe: 200",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 40,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -4835,16 +4851,16 @@
         "objectName": "plr_bombeta"
       },
       {
-        "objectName": "ui_peineta"
+        "objectName": "NewSprite"
       },
       {
-        "objectName": "ui_barra_jefe_marco"
+        "objectName": "boss_proyectil_rasante"
       },
       {
-        "objectName": "ui_barra_jefe_relleno"
+        "objectName": "boss_proyectil_lluvia"
       },
       {
-        "objectName": "fx_chispas"
+        "objectName": "Boss_TextoVida"
       }
     ]
   },
