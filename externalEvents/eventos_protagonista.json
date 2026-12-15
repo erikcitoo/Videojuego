@@ -7,6 +7,176 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
+      "name": "Inicialización",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
+              },
+              "parameters": [
+                "plr_fallera",
+                "FireBullet",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "FireBullet::FireBullet::SetAmmoQuantityOp"
+              },
+              "parameters": [
+                "plr_fallera",
+                "FireBullet",
+                "=",
+                "123",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "plr_fallera",
+                "Opacity",
+                "=",
+                "255"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::Acceleration"
+              },
+              "parameters": [
+                "plr_fallera",
+                "PlatformerObject",
+                "=",
+                "1500"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::JumpSpeed"
+              },
+              "parameters": [
+                "plr_fallera",
+                "PlatformerObject",
+                "=",
+                "600"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "plr_bombeta",
+                ">=",
+                "1300"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "plr_bombeta",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "plr_bombeta",
+                "boss_ninot1",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::PlayAnimation"
+              },
+              "parameters": [
+                "plr_bombeta",
+                "Animation"
+              ]
+            },
+            {
+              "type": {
+                "value": "ClearForces"
+              },
+              "parameters": [
+                "plr_bombeta"
+              ]
+            },
+            {
+              "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "0.5"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "plr_bombeta",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
       "name": "Controles",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -30,7 +200,7 @@
                 "value": "PlatformBehavior::SimulateControl"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "PlatformerObject",
                 "\"Left\""
               ]
@@ -56,7 +226,7 @@
                 "value": "PlatformBehavior::SimulateControl"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "PlatformerObject",
                 "\"Right\""
               ]
@@ -82,11 +252,11 @@
                 "value": "FireBullet::FireBullet::Fire"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "FireBullet",
-                "Fallera.X()+80",
-                "Fallera.Y()+200",
-                "plr_proyectil_provisional",
+                "plr_fallera.PointX(\"ataque\")-50",
+                "plr_fallera.PointY(\"ataque\")-80",
+                "plr_bombeta",
                 "0",
                 "330",
                 ""
@@ -94,12 +264,40 @@
             },
             {
               "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "0.08"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::PauseAnimation"
+              },
+              "parameters": [
+                "plr_bombeta",
+                "Animation"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetZOrder"
               },
               "parameters": [
-                "plr_proyectil_provisional",
+                "plr_bombeta",
                 "=",
-                "1"
+                "20"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "plr_fallera",
+                "Animation",
+                "=",
+                "\"Attack\""
               ]
             }
           ]
@@ -123,7 +321,7 @@
                 "value": "AdvancedJump::HorizontalDash::SimulateDashKey"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "HorizontalDash",
                 ""
               ]
@@ -132,32 +330,6 @@
         }
       ],
       "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "PosX"
-          },
-          "parameters": [
-            "plr_proyectil_provisional",
-            ">=",
-            "1300"
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Delete"
-          },
-          "parameters": [
-            "plr_proyectil_provisional",
-            ""
-          ]
-        }
-      ]
     },
     {
       "colorB": 228,
@@ -176,7 +348,7 @@
                 "value": "Health::Health::IsDead"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "Health",
                 ""
               ]
@@ -188,7 +360,7 @@
                 "value": "PlatformBehavior::Acceleration"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "PlatformerObject",
                 "=",
                 "0"
@@ -199,7 +371,7 @@
                 "value": "PlatformBehavior::PlatformerObjectBehavior::SetCurrentSpeed"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "PlatformerObject",
                 "=",
                 "0"
@@ -210,7 +382,7 @@
                 "value": "PlatformBehavior::JumpSpeed"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "PlatformerObject",
                 "=",
                 "0"
@@ -221,7 +393,7 @@
                 "value": "FireBullet::FireBullet::SetUnlimitedAmmo"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "FireBullet",
                 "no",
                 ""
@@ -232,7 +404,7 @@
                 "value": "FireBullet::FireBullet::SetMaxAmmoOp"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "FireBullet",
                 "=",
                 "0",
@@ -244,7 +416,7 @@
                 "value": "OpacityCapability::OpacityBehavior::SetValue"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "Opacity",
                 "=",
                 "50"
@@ -270,8 +442,8 @@
                 "value": "CollisionNP"
               },
               "parameters": [
-                "Fallera",
-                "boss_provisional_alexis_",
+                "plr_fallera",
+                "boss_ninot1",
                 "",
                 "",
                 ""
@@ -284,7 +456,7 @@
                 "value": "Health::Health::Hit"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "Health",
                 "1",
                 "no",
@@ -294,32 +466,13 @@
             },
             {
               "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
+                "value": "Flash::Flash::Flash"
               },
               "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "50"
-              ]
-            },
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "1.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
-              },
-              "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "255"
+                "plr_fallera",
+                "Flash",
+                "1.5",
+                ""
               ]
             }
           ]
@@ -332,8 +485,8 @@
                 "value": "CollisionNP"
               },
               "parameters": [
-                "Fallera",
-                "boss_proyectil_provisional_jefe_alexis_",
+                "plr_fallera",
+                "boss_proyectil_rasante",
                 "",
                 "",
                 ""
@@ -346,7 +499,7 @@
                 "value": "Health::Health::Hit"
               },
               "parameters": [
-                "Fallera",
+                "plr_fallera",
                 "Health",
                 "1",
                 "no",
@@ -356,82 +509,62 @@
             },
             {
               "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
+                "value": "Flash::Flash::Flash"
               },
               "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "50"
+                "plr_fallera",
+                "Flash",
+                "1.5",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "plr_fallera",
+                "boss_proyectil_lluvia",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Health::Health::Hit"
+              },
+              "parameters": [
+                "plr_fallera",
+                "Health",
+                "1",
+                "no",
+                "no",
+                ""
               ]
             },
             {
               "type": {
-                "value": "Wait"
+                "value": "Flash::Flash::Flash"
               },
               "parameters": [
-                "1.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
-              },
-              "parameters": [
-                "Fallera",
-                "Opacity",
-                "=",
-                "255"
+                "plr_fallera",
+                "Flash",
+                "1.5",
+                ""
               ]
             }
           ]
         }
       ],
       "parameters": []
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "Health::Health::Health"
-          },
-          "parameters": [
-            "Fallera",
-            "Health",
-            ">",
-            "0",
-            ""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "FireBullet::FireBullet::Fire"
-          },
-          "parameters": [
-            "boss_provisional_alexis_",
-            "FireBullet",
-            "boss_provisional_alexis_.X()",
-            "boss_provisional_alexis_.Y() + 10",
-            "boss_proyectil_provisional_jefe_alexis_",
-            "180",
-            "250",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetZOrder"
-          },
-          "parameters": [
-            "boss_proyectil_provisional_jefe_alexis_",
-            "=",
-            "1"
-          ]
-        }
-      ]
     }
   ]
 }
