@@ -3369,16 +3369,19 @@
       "variables": [
         {
           "name": "Vida",
+          "persistentUuid": "8c7111a5-b0c3-4f75-ba89-30293841c8e0",
           "type": "number",
           "value": 250
         },
         {
           "name": "VidaMaxima",
+          "persistentUuid": "23e9c38a-9d27-43ff-82b3-48f724b42403",
           "type": "number",
           "value": 250
         },
         {
           "name": "Fase",
+          "persistentUuid": "e365a0f9-5815-43d2-ae87-92551ec2fbfb",
           "type": "number",
           "value": 1
         }

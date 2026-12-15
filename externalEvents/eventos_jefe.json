@@ -30,22 +30,21 @@
           "actions": [
             {
               "type": {
-                "value": "SetNumberObjectVariable"
-              },
-              "parameters": [
-                "boss_ninot1",
-                "Vida",
-                "-",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "Delete"
               },
               "parameters": [
                 "plr_bombeta",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "vidas_jefe",
+                "-",
+                "1"
               ]
             }
           ]
@@ -72,11 +71,10 @@
           "conditions": [
             {
               "type": {
-                "value": "NumberObjectVariable"
+                "value": "NumberVariable"
               },
               "parameters": [
-                "boss_ninot1",
-                "Vida",
+                "vidas_jefe",
                 "<=",
                 "0"
               ]
