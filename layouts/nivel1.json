@@ -442,7 +442,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/ui/ui_boceto_inicio.png",
+                  "image": "assets/ui/ui_boceto_hud.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -462,16 +462,16 @@
                         "y": 0
                       },
                       {
-                        "x": 1280,
+                        "x": 2720,
                         "y": 0
                       },
                       {
-                        "x": 1280,
-                        "y": 720
+                        "x": 2720,
+                        "y": 1530
                       },
                       {
                         "x": 0,
-                        "y": 720
+                        "y": 1530
                       }
                     ]
                   ]

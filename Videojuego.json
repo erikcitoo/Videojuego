@@ -1764,6 +1764,14 @@
         "name": "assets/ui/ui_barra_jefe_relleno_f1.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_hud.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_hud.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
