@@ -1734,18 +1734,10 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite29.png",
-        "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
-        "name": "NewSprite29.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/ui/ui_proyectil_lluvia.png",
+        "file": "assets/ui/ui_peineta_activa.png",
         "kind": "image",
         "metadata": "",
-        "name": "assets/ui/ui_proyectil_lluvia.png",
+        "name": "assets/ui/ui_peineta_activa.png",
         "smoothed": true,
         "userAdded": false
       }
