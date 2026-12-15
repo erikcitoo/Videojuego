@@ -107,6 +107,16 @@
                 "boss_proyectil_lluvia",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "s_estado_juego",
+                "=",
+                "\"victoria\""
+              ]
             }
           ]
         }
