@@ -1740,6 +1740,22 @@
         "name": "assets/ui/ui_peineta_activa.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_rasante(2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_rasante(2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_lluvia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_lluvia.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
