@@ -1742,6 +1742,22 @@
         "userAdded": false
       },
       {
+        "file": "assets/ui/ui_proyectil_rasante(2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_rasante(2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_lluvia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_lluvia.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
         "file": "assets/ui/ui_peineta_apagada.png",
         "kind": "image",
         "metadata": "",
@@ -1762,6 +1778,14 @@
         "kind": "image",
         "metadata": "",
         "name": "assets/ui/ui_barra_jefe_relleno_f1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_hud.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_hud.png",
         "smoothed": true,
         "userAdded": false
       }
