@@ -704,6 +704,1034 @@
         "name": "assets/ui/ui_boceto_victoria.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_volver_jugar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_volver_jugar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_reintentar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_reintentar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_cielo_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_cielo_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_edificios_abajo_fondo (2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_suave (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_suave (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/edificios_fondo_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/edificios_fondo_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_mascleta_fondo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_mascleta_fondo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/env_suelo_plataforma.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/env_suelo_plataforma.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_1.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/f294b0cd603cdc44f1e7487d58da75f183877798b5165561001224d60ccc7470_Explosion Smoke_Explode_1.png",
+          "name": "Explosion Smoke_Explode_1.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_2.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3cf817b2f56e0fd963f0fc6c3e07c7cc64e1357d308309c512db3bd614b279ee_Explosion Smoke_Explode_2.png",
+          "name": "Explosion Smoke_Explode_2.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_3.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/3409ba6f0a64f1fe32583279acd0ee4d900661529664d3758048e1f3abf38155_Explosion Smoke_Explode_3.png",
+          "name": "Explosion Smoke_Explode_3.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_4.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/dc26325e04f4c98e73a0bc0e51ba72b412dc31ced7d391517a7682d02f3fc460_Explosion Smoke_Explode_4.png",
+          "name": "Explosion Smoke_Explode_4.png"
+        }
+      },
+      {
+        "file": "assets/Explosion Smoke_Explode_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Explosion Smoke_Explode_5.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Top-down Tanks/Effects/b91967d9e8f222d933d09a71668ba28c0cf95a80074140a4f5bcd0fddff4d558_Explosion Smoke_Explode_5.png",
+          "name": "Explosion Smoke_Explode_5.png"
+        }
+      },
+      {
+        "file": "assets/escenarios/explosion_3_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_3_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_4_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_4_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_5_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_5_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_6_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_6_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_7_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_7_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_8_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_8_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_9___mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_9___mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_2_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_2_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera26.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera27.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera28.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera29.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera30.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera31.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera32.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_fallera33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_fallera33.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite16.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite17.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite18.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite19.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite21.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite22.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite23.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite24.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite25.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite26.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite27.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite28.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/personajes/boss_ninot1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack1.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/boss_ninot13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/boss_ninot13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot1.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boss_ninot12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boss_ninot12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/attack7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "attack7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Idle6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Idle6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack16.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack17.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack18.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/personajes/plr_bombeta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personajes/plr_bombeta12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/personajes/plr_bombeta12.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -715,6 +1743,7 @@
   "variables": [
     {
       "name": "s_estado_juego",
+      "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
       "type": "string",
       "value": "inicio"
     }
@@ -805,6 +1834,18 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/camerashake"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/flash"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/platformercharacteranimator"
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -830,6 +1871,15 @@
           },
           {
             "itemName": "PanelSpriteButton"
+          },
+          {
+            "itemName": "CameraShake"
+          },
+          {
+            "itemName": "Flash"
+          },
+          {
+            "itemName": "PlatformerCharacterAnimator"
           }
         ]
       }
