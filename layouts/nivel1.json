@@ -87,51 +87,8 @@
       ]
     }
   ],
-  "variables": [
-    {
-      "name": "vidas_jugador",
-      "persistentUuid": "fd139693-c2e5-438e-9e51-7b4415aa48fb",
-      "type": "number",
-      "value": 3
-    },
-    {
-      "name": "vidas_jefe",
-      "persistentUuid": "d8f966a4-9071-4041-94d5-f0c33cd17753",
-      "type": "number",
-      "value": 100
-    },
-    {
-      "name": "vidas_jefe_max",
-      "persistentUuid": "ea66e33d-4bbe-48d0-b604-06d91e4928e2",
-      "type": "number",
-      "value": 100
-    },
-    {
-      "name": "ancho_barra_max",
-      "persistentUuid": "b4ad04ab-cff5-40d4-8574-ea421f2169fc",
-      "type": "number",
-      "value": 512
-    }
-  ],
   "variables": [],
-  "instances": [
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "Boss_TextoVida",
-      "persistentUuid": "15f8eb87-5e38-470c-97ac-f762f0aefddb",
-      "width": 0,
-      "x": 780,
-      "y": 45,
-      "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    }
-  ],
+  "instances": [],
   "objects": [
     {
       "additive": true,
@@ -4851,9 +4808,6 @@
         "objectName": "plr_bombeta"
       },
       {
-        "objectName": "NewSprite"
-      },
-      {
         "objectName": "boss_proyectil_rasante"
       },
       {
@@ -4861,6 +4815,9 @@
       },
       {
         "objectName": "Boss_TextoVida"
+      },
+      {
+        "objectName": "ui_peineta"
       }
     ]
   },
