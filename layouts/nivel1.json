@@ -5584,7 +5584,7 @@
                        "followBaseLayerCamera":  false,
                        "isLightingLayer":  false,
                        "isLocked":  false,
-                       "name":  "",
+                       "name":  "fondo",
                        "renderingType":  "",
                        "visibility":  true,
                        "cameras":  [
@@ -5654,7 +5654,7 @@
                        "followBaseLayerCamera":  false,
                        "isLightingLayer":  false,
                        "isLocked":  false,
-                       "name":  "fondo",
+                       "name":  "",
                        "renderingType":  "",
                        "visibility":  true,
                        "cameras":  [
