@@ -108,7 +108,21 @@
                 "value": "Hide"
               },
               "parameters": [
-                "ui_grupo_inicio"
+                "ui_boton_jugar"
+              ]
+            },
+            {
+              "type": {
+                "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+              },
+              "parameters": [
+                "ui_velo_jugar",
+                "Tween",
+                "\"subir_inicio\"",
+                "-800",
+                "\"easeInQuad\"",
+                "0.6",
+                ""
               ]
             }
           ]
@@ -321,6 +335,41 @@
                 "ui_grupo_victoria"
               ]
             }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "Tween::HasFinished"
+          },
+          "parameters": [
+            "ui_velo_jugar",
+            "Tween",
+            "\"subir_inicio\""
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Hide"
+          },
+          "parameters": [
+            "ui_velo_jugar"
+          ]
+        },
+        {
+          "type": {
+            "value": "Tween::RemoveTween"
+          },
+          "parameters": [
+            "ui_velo_jugar",
+            "Tween",
+            "\"subir_inicio\""
           ]
         }
       ]
