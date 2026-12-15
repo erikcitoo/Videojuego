@@ -1732,6 +1732,38 @@
         "name": "assets/personajes/plr_bombeta12.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_peineta_activa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_peineta_activa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_peineta_apagada.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_peineta_apagada.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_barra_jefe_marco.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_barra_jefe_marco.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_barra_jefe_relleno_f1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_barra_jefe_relleno_f1.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
