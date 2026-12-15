@@ -1732,6 +1732,14 @@
         "name": "assets/personajes/plr_bombeta12.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_peineta_activa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_peineta_activa.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
