@@ -1,212 +1,216 @@
 {
-  "associatedLayout": "Nivel1",
-  "name": "Eventos_Interfaz",
-  "events": [
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "SceneJustBegins"
-          },
-          "parameters": [
-            ""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "ui_grupo_hud"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberVariable"
-          },
-          "parameters": [
-            "ancho_barra_max",
-            "=",
-            "ui_barra_jefe_relleno.Width()"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "s_estado_juego",
-            "=",
-            "\"jugando\""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Show"
-          },
-          "parameters": [
-            "ui_grupo_hud",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "StringVariable"
-          },
-          "parameters": [
-            "s_estado_juego",
-            "!=",
-            "\"jugando\""
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Hide"
-          },
-          "parameters": [
-            "ui_grupo_hud"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "NumberObjectVariable"
-          },
-          "parameters": [
-            "ui_peineta",
-            "num_vida",
-            "<=",
-            "vidas_jugador"
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "AnimatableCapability::AnimatableBehavior::SetName"
-          },
-          "parameters": [
-            "ui_peineta",
-            "Animation",
-            "=",
-            "\"activa\""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "NumberObjectVariable"
-          },
-          "parameters": [
-            "ui_peineta",
-            "num_vida",
-            ">",
-            "vidas_jugador"
-          ]
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "AnimatableCapability::AnimatableBehavior::SetName"
-          },
-          "parameters": [
-            "ui_peineta",
-            "Animation",
-            "=",
-            "\"apagada\""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [],
-      "actions": [
-        {
-          "type": {
-            "value": "ResizableCapability::ResizableBehavior::SetWidth"
-          },
-          "parameters": [
-            "ui_barra_jefe_relleno",
-            "Resizable",
-            "=",
-            "ancho_barra_max * max(0, vidas_jefe) / vidas_jefe_max"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "CollisionNP"
-          },
-          "parameters": [
-            "plr_bombeta",
-            "boss_ninot1",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Create"
-          },
-          "parameters": [
-            "",
-            "fx_chispas",
-            "plr_bombeta.CenterX()",
-            "plr_bombeta.CenterY()",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "SetZOrder"
-          },
-          "parameters": [
-            "fx_chispas",
-            "=",
-            "25"
-          ]
-        }
-      ]
-    }
-  ]
+    "associatedLayout":  "Nivel1",
+    "name":  "Eventos_Interfaz",
+    "events":  [
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "SceneJustBegins"
+                                                       },
+                                              "parameters":  [
+                                                                 ""
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "Hide"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_grupo_hud"
+                                                          ]
+                                       },
+                                       {
+                                           "type":  {
+                                                        "value":  "SetNumberVariable"
+                                                    },
+                                           "parameters":  [
+                                                              "ancho_barra_max",
+                                                              "=",
+                                                              "ui_barra_jefe_relleno.Width()"
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "StringVariable"
+                                                       },
+                                              "parameters":  [
+                                                                 "s_estado_juego",
+                                                                 "=",
+                                                                 "\"jugando\""
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "Show"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_grupo_hud",
+                                                              ""
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "StringVariable"
+                                                       },
+                                              "parameters":  [
+                                                                 "s_estado_juego",
+                                                                 "!=",
+                                                                 "\"jugando\""
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "Hide"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_grupo_hud"
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "NumberObjectVariable"
+                                                       },
+                                              "parameters":  [
+                                                                 "ui_peineta",
+                                                                 "num_vida",
+                                                                 "\u003c=",
+                                                                 "vidas_jugador"
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "AnimatableCapability::AnimatableBehavior::SetName"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_peineta",
+                                                              "Animation",
+                                                              "=",
+                                                              "\"activa\""
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "NumberObjectVariable"
+                                                       },
+                                              "parameters":  [
+                                                                 "ui_peineta",
+                                                                 "num_vida",
+                                                                 "\u003e",
+                                                                 "vidas_jugador"
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "AnimatableCapability::AnimatableBehavior::SetName"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_peineta",
+                                                              "Animation",
+                                                              "=",
+                                                              "\"apagada\""
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "ResizableCapability::ResizableBehavior::SetWidth"
+                                                    },
+                                           "parameters":  [
+                                                              "ui_barra_jefe_relleno",
+                                                              "Resizable",
+                                                              "=",
+                                                              "ancho_barra_max * max(0, vidas_jefe) / vidas_jefe_max"
+                                                          ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "type":  "BuiltinCommonInstructions::Standard",
+                       "conditions":  [
+                                          {
+                                              "type":  {
+                                                           "value":  "CollisionNP"
+                                                       },
+                                              "parameters":  [
+                                                                 "plr_bombeta",
+                                                                 "boss_ninot1",
+                                                                 "",
+                                                                 "",
+                                                                 ""
+                                                             ]
+                                          },
+                                          {
+                                              "type":  {
+                                                           "value":  "BuiltinCommonInstructions::Once"
+                                                       },
+                                              "parameters":  [
+
+                                                             ]
+                                          }
+                                      ],
+                       "actions":  [
+                                       {
+                                           "type":  {
+                                                        "value":  "Create"
+                                                    },
+                                           "parameters":  [
+                                                              "",
+                                                              "fx_chispas",
+                                                              "plr_bombeta.CenterX()",
+                                                              "plr_bombeta.CenterY()",
+                                                              ""
+                                                          ]
+                                       },
+                                       {
+                                           "type":  {
+                                                        "value":  "SetZOrder"
+                                                    },
+                                           "parameters":  [
+                                                              "fx_chispas",
+                                                              "=",
+                                                              "25"
+                                                          ]
+                                       }
+                                   ]
+                   }
+               ]
 }
