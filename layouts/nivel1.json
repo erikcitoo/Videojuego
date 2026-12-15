@@ -71,6 +71,46 @@
           "name": "ui_boton_reintentar"
         }
       ]
+    },
+    {
+      "name": "ui_grupo_hud",
+      "objects": [
+        {
+          "name": "ui_peineta"
+        },
+        {
+          "name": "ui_barra_jefe_marco"
+        },
+        {
+          "name": "ui_barra_jefe_relleno"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "vidas_jugador",
+      "persistentUuid": "fd139693-c2e5-438e-9e51-7b4415aa48fb",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "vidas_jefe",
+      "persistentUuid": "d8f966a4-9071-4041-94d5-f0c33cd17753",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "vidas_jefe_max",
+      "persistentUuid": "ea66e33d-4bbe-48d0-b604-06d91e4928e2",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "ancho_barra_max",
+      "persistentUuid": "b4ad04ab-cff5-40d4-8574-ea421f2169fc",
+      "type": "number",
+      "value": 512
     }
   ],
   "variables": [],
@@ -4461,16 +4501,23 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "NewSprite",
-      "persistentUuid": "4cf66505-fcf0-4a99-8b84-5273c4ce6a12",
+      "name": "ui_peineta",
+      "persistentUuid": "faa3b9ed-e9ac-4df0-8f0e-b6088d5886d2",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "950ff483-0300-4e22-9470-c1b17409fd71",
+          "type": "number",
+          "value": 1
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
         {
-          "name": "",
+          "name": "activa",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -4480,6 +4527,54 @@
                 {
                   "hasCustomCollisionMask": true,
                   "image": "assets/ui/ui_peineta_activa.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "apagada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_apagada.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
