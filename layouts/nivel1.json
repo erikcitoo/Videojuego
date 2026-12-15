@@ -71,9 +71,48 @@
           "name": "ui_boton_reintentar"
         }
       ]
+    },
+    {
+      "name": "ui_grupo_hud",
+      "objects": [
+        {
+          "name": "ui_peineta"
+        },
+        {
+          "name": "ui_barra_jefe_marco"
+        },
+        {
+          "name": "ui_barra_jefe_relleno"
+        }
+      ]
     }
   ],
-  "variables": [],
+  "variables": [
+    {
+      "name": "vidas_jugador",
+      "persistentUuid": "fd139693-c2e5-438e-9e51-7b4415aa48fb",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "vidas_jefe",
+      "persistentUuid": "d8f966a4-9071-4041-94d5-f0c33cd17753",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "vidas_jefe_max",
+      "persistentUuid": "ea66e33d-4bbe-48d0-b604-06d91e4928e2",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "ancho_barra_max",
+      "persistentUuid": "b4ad04ab-cff5-40d4-8574-ea421f2169fc",
+      "type": "number",
+      "value": 512
+    }
+  ],
   "instances": [],
   "objects": [
     {
@@ -4428,16 +4467,23 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "NewSprite",
-      "persistentUuid": "4cf66505-fcf0-4a99-8b84-5273c4ce6a12",
+      "name": "ui_peineta",
+      "persistentUuid": "faa3b9ed-e9ac-4df0-8f0e-b6088d5886d2",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "950ff483-0300-4e22-9470-c1b17409fd71",
+          "type": "number",
+          "value": 1
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
         {
-          "name": "",
+          "name": "activa",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -4483,8 +4529,240 @@
               ]
             }
           ]
+        },
+        {
+          "name": "apagada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_apagada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_marco",
+      "persistentUuid": "7fdd5c46-a86f-4f9a-8a97-42ad88866339",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "a8b368af-c9ac-4ebc-b25f-02388a86d705",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "marco",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_marco.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 120
+                      },
+                      {
+                        "x": 0,
+                        "y": 120
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_relleno",
+      "persistentUuid": "439bd44a-8023-4358-b3bf-abbae6ce4a39",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "21c30dee-6b99-44c3-81ce-77237f74ba08",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "relleno",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_relleno_f1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 9,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 86
+                      },
+                      {
+                        "x": 9,
+                        "y": 86
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "additive": false,
+      "assetStoreId": "",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 300,
+      "emitterForceMin": 150,
+      "flow": 200,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 300,
+      "name": "fx_chispas",
+      "particleAlpha1": 250,
+      "particleAlpha2": 0,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 80,
+      "particleBlue2": 0,
+      "particleColor1": "255;230;80",
+      "particleColor2": "255;90;0",
+      "particleGravityX": 0,
+      "particleGravityY": 350,
+      "particleGreen1": 230,
+      "particleGreen2": 90,
+      "particleLifeTimeMax": 0.35,
+      "particleLifeTimeMin": 0.15,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 100,
+      "particleSize2": 100,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "7d144c1f-3480-4b70-aeb4-351ae5b42f1a",
+      "rendererParam1": 10,
+      "rendererParam2": 2,
+      "rendererType": "Line",
+      "tank": 20,
+      "textureParticleName": "",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 3,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
     }
   ],
   "objectsFolderStructure": {
@@ -4557,7 +4835,16 @@
         "objectName": "plr_bombeta"
       },
       {
-        "objectName": "NewSprite"
+        "objectName": "ui_peineta"
+      },
+      {
+        "objectName": "ui_barra_jefe_marco"
+      },
+      {
+        "objectName": "ui_barra_jefe_relleno"
+      },
+      {
+        "objectName": "fx_chispas"
       }
     ]
   },
