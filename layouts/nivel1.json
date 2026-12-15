@@ -21,7 +21,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.7130377630690397,
+    "zoomFactor": 0.7619362677197599,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",
@@ -32,144 +32,226 @@
       "name": "Grupo_suelos",
       "objects": [
         {
+          "name": "env_suelo_plaza"
+        },
+        {
           "name": "env_suelo_plataforma"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_inicio",
+      "objects": [
+        {
+          "name": "ui_velo_jugar"
+        },
+        {
+          "name": "ui_boton_jugar"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_victoria",
+      "objects": [
+        {
+          "name": "ui_velo_victoria"
+        },
+        {
+          "name": "ui_boton_volverjugar"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_derrota",
+      "objects": [
+        {
+          "name": "ui_velo_derrota"
+        },
+        {
+          "name": "ui_boton_reintentar"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_hud",
+      "objects": [
+        {
+          "name": "ui_peineta"
+        },
+        {
+          "name": "ui_barra_jefe_marco"
+        },
+        {
+          "name": "ui_barra_jefe_relleno"
         }
       ]
     }
   ],
-  "variables": [],
+  "variables": [
+    {
+      "name": "vidas_jugador",
+      "persistentUuid": "fd139693-c2e5-438e-9e51-7b4415aa48fb",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "vidas_jefe",
+      "persistentUuid": "d8f966a4-9071-4041-94d5-f0c33cd17753",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "vidas_jefe_max",
+      "persistentUuid": "ea66e33d-4bbe-48d0-b604-06d91e4928e2",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "ancho_barra_max",
+      "persistentUuid": "b4ad04ab-cff5-40d4-8574-ea421f2169fc",
+      "type": "number",
+      "value": 512
+    }
+  ],
   "instances": [],
   "objects": [
     {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "Fallera",
-      "persistentUuid": "6cb45b1d-20a5-48de-a4bb-41d647a8e5c7",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
+      "additive": true,
+      "assetStoreId": "635bd2782e4f1d6c7d4664c19650c5c5347e6c81075e91fe8b4c5b5b4e0b000d",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 650,
+      "emitterForceMin": 300,
+      "flow": 4000,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 300,
+      "name": "env_hit_impact",
+      "particleAlpha1": 255,
+      "particleAlpha2": 190,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 255,
+      "particleBlue2": 60,
+      "particleColor1": "255;255;255",
+      "particleColor2": "255;200;60",
+      "particleGravityX": 0,
+      "particleGravityY": 1,
+      "particleGreen1": 255,
+      "particleGreen2": 200,
+      "particleLifeTimeMax": 0.25,
+      "particleLifeTimeMin": 0.12,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 65,
+      "particleSize2": 17,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "f92f8540-3281-4291-a4be-4c96770a622e",
+      "rendererParam1": 64,
+      "rendererParam2": 16,
+      "rendererType": "Quad",
+      "tank": 30,
+      "textureParticleName": "Streak.png",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 0,
       "variables": [],
       "effects": [],
-      "behaviors": [
+      "behaviors": []
+    },
+    {
+      "additive": false,
+      "assetStoreId": "2b50d7cce9b82bcb13ce8c058df37c85ddb3ffc6ce9ee91c2b8869d203ba470e",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 200,
+      "emitterForceMin": 200,
+      "flow": 100,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 1000,
+      "name": "env_explosion_2",
+      "particleAlpha1": 120,
+      "particleAlpha2": 80,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 33,
+      "particleBlue2": 192,
+      "particleColor1": "245;163;33",
+      "particleColor2": "240;221;192",
+      "particleGravityX": 0,
+      "particleGravityY": 0,
+      "particleGreen1": 163,
+      "particleGreen2": 221,
+      "particleLifeTimeMax": 0.5,
+      "particleLifeTimeMin": 0.5,
+      "particleRed1": 245,
+      "particleRed2": 240,
+      "particleSize1": 100,
+      "particleSize2": 0,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "1a10bd0d-98c0-4209-9734-45cf8bc22457",
+      "rendererParam1": 1,
+      "rendererParam2": 1,
+      "rendererType": "Quad",
+      "tank": 30,
+      "textureParticleName": "Explosion1.png",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 10,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "env_fondo_escena_1",
+      "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
         {
-          "isFolded": true,
-          "name": "FireBullet",
-          "type": "FireBullet::FireBullet",
-          "FireCooldown": 0.4,
-          "HasJustFired": false,
-          "RotateBullet": true,
-          "FiringArc": 45,
-          "BulletQuantity": 1,
-          "AngleVariance": 0,
-          "BulletSpeedVariance": 0,
-          "AmmoQuantity": 0,
-          "ShotsPerReload": 0,
-          "ReloadDuration": 1,
-          "MaxAmmo": 0,
-          "ShotsBeforeNextReload": 0,
-          "TotalShotsFired": 0,
-          "TotalBulletsCreated": 0,
-          "StartingAmmo": 0,
-          "TotalReloadsCompleted": 0,
-          "UnlimitedAmmo": true,
-          "ReloadInProgress": false,
-          "HeatIncreasePerShot": 0,
-          "HeatLevel": 0,
-          "AutomaticReloading": true,
-          "OverheatDuration": 0,
-          "LinearCoolingRate": 0.1,
-          "ExponentialCoolingRate": 0.3,
-          "BulletLayer": "",
-          "RandomizedAngle": 0
+          "name": "en_rafaga",
+          "persistentUuid": "6253e2e6-dd6e-4d9d-b295-bb6d7ad71f4d",
+          "type": "boolean",
+          "value": true
         },
         {
-          "isFolded": true,
-          "name": "Health",
-          "type": "Health::Health",
-          "Health": 3,
-          "CurrentHealth": 0,
-          "MaxHealth": 3,
-          "DamageCooldown": 1.5,
-          "AllowOverHealing": false,
-          "IsHealthJustDamaged": false,
-          "DamageToBeApplied": 0,
-          "HitAtLeastOnce": false,
-          "ChanceToDodge": 0,
-          "IsJustDodged": false,
-          "HealToBeApplied": 0,
-          "HealthRegenRate": 0,
-          "HealthRegenDelay": 0,
-          "IsJustHealed": false,
-          "CurrentShieldPoints": 0,
-          "MaxShieldPoints": 0,
-          "ShieldDuration": 5,
-          "ShieldRegenRate": 0,
-          "BlockExcessDamage": false,
-          "ShieldRegenDelay": 0,
-          "IsShieldJustDamaged": false,
-          "ShieldDamageTaken": 0,
-          "FlatDamageReduction": 0,
-          "PercentDamageReduction": 0
+          "name": "duracion_fase",
+          "persistentUuid": "5b576a8b-7660-44d9-83ba-a8ab1a02ed9d",
+          "type": "number",
+          "value": 0
         },
         {
-          "name": "HorizontalDash",
-          "type": "AdvancedJump::HorizontalDash",
-          "PlatformerCharacter": "PlatformerObject",
-          "PlatformerConfigurationStack": "PlatformerConfigurationStack",
-          "DashInitialSpeed": 500,
-          "DashSustainDurationMin": 0,
-          "DashSustainDurationMax": 0.25,
-          "DashSustainAcceleration": 1500,
-          "DashSustainSpeedMax": 750,
-          "DashSustainGravity": 0,
-          "DashDecceleration": 3000,
-          "DashGravity": 1000,
-          "CoolDownDuration": 0.25,
-          "LastDirectionIsLeft": false,
-          "DashKeyIsPressed": false,
-          "IsSustainning": false,
-          "CanDash": true
-        },
-        {
-          "name": "PlatformerConfigurationStack",
-          "type": "AdvancedJump::PlatformerConfigurationStack",
-          "PlatformerCharacter": "PlatformerObject"
-        },
-        {
-          "isFolded": true,
-          "name": "PlatformerObject",
-          "type": "PlatformBehavior::PlatformerObjectBehavior",
-          "acceleration": 1500,
-          "canGoDownFromJumpthru": true,
-          "canGrabPlatforms": false,
-          "canGrabWithoutMoving": true,
-          "deceleration": 1500,
-          "gravity": 1000,
-          "ignoreDefaultControls": false,
-          "jumpSpeed": 600,
-          "jumpSustainTime": 0.2,
-          "ladderClimbingSpeed": 150,
-          "maxFallingSpeed": 700,
-          "maxSpeed": 250,
-          "slopeMaxAngle": 60,
-          "useLegacyTrajectory": false,
-          "useRepeatedJump": false,
-          "xGrabTolerance": 10,
-          "yGrabOffset": 0
+          "name": "espera_petardo_1",
+          "persistentUuid": "e4aaf70b-4ed5-4dd1-af15-237d051e441a",
+          "type": "number",
+          "value": 0
         }
       ],
+      "effects": [],
+      "behaviors": [],
       "animations": [
         {
-          "name": "assets/personajes/plr_fallera",
+          "name": "",
           "useMultipleDirections": false,
           "directions": [
             {
-              "looping": true,
-              "metadata": "{\"pskl\":{}}",
-              "timeBetweenFrames": 0.09,
+              "looping": false,
+              "timeBetweenFrames": 0.08,
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera18.png",
+                  "image": "assets/escenarios/fondo 3d.webp",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -185,272 +267,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 27,
-                        "y": 201
+                        "x": 0,
+                        "y": 0
                       },
                       {
-                        "x": 159,
-                        "y": 201
+                        "x": 1376,
+                        "y": 0
                       },
                       {
-                        "x": 159,
-                        "y": 455
+                        "x": 1376,
+                        "y": 768
                       },
                       {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera19.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera20.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera21.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera22.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera23.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera24.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/personajes/plr_fallera25.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 27,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 201
-                      },
-                      {
-                        "x": 159,
-                        "y": 455
-                      },
-                      {
-                        "x": 27,
-                        "y": 455
+                        "x": 0,
+                        "y": 768
                       }
                     ]
                   ]
@@ -462,10 +292,10 @@
       ]
     },
     {
-      "adaptCollisionMaskAutomatically": true,
+      "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "env_pared",
-      "persistentUuid": "ca8cfa03-d3bc-4eae-801c-5dabd658457a",
+      "name": "env_suelo_plaza",
+      "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -490,7 +320,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/Temporal (alexis)/Pared.png",
+                  "image": "assets/escenarios/suelo.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -506,20 +336,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 16,
-                        "y": 15
+                        "x": 0,
+                        "y": 49
                       },
                       {
-                        "x": 23,
-                        "y": 15
+                        "x": 2752,
+                        "y": 49
                       },
                       {
-                        "x": 23,
-                        "y": 57
+                        "x": 2752,
+                        "y": 445
                       },
                       {
-                        "x": 16,
-                        "y": 57
+                        "x": 0,
+                        "y": 445
                       }
                     ]
                   ]
@@ -594,64 +424,16 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "boss_provisional_alexis_",
-      "persistentUuid": "8ea3772a-533b-44b6-b41c-8e8b221b76c9",
+      "name": "ui_velo_jugar",
+      "persistentUuid": "4c0b1948-7363-4a32-8b51-27950d6e7910",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
       "behaviors": [
         {
-          "name": "FireBullet",
-          "type": "FireBullet::FireBullet",
-          "FireCooldown": 0.5,
-          "HasJustFired": false,
-          "RotateBullet": true,
-          "FiringArc": 45,
-          "BulletQuantity": 1,
-          "AngleVariance": 0,
-          "BulletSpeedVariance": 0,
-          "AmmoQuantity": 0,
-          "ShotsPerReload": 0,
-          "ReloadDuration": 1,
-          "MaxAmmo": 0,
-          "ShotsBeforeNextReload": 0,
-          "TotalShotsFired": 0,
-          "TotalBulletsCreated": 0,
-          "StartingAmmo": 0,
-          "TotalReloadsCompleted": 0,
-          "UnlimitedAmmo": true,
-          "ReloadInProgress": false,
-          "HeatIncreasePerShot": 0,
-          "HeatLevel": 0,
-          "AutomaticReloading": true,
-          "OverheatDuration": 0,
-          "LinearCoolingRate": 0.1,
-          "ExponentialCoolingRate": 0.3,
-          "BulletLayer": "",
-          "RandomizedAngle": 0
-        },
-        {
-          "isFolded": true,
-          "name": "PlatformerObject",
-          "type": "PlatformBehavior::PlatformerObjectBehavior",
-          "acceleration": 1500,
-          "canGoDownFromJumpthru": true,
-          "canGrabPlatforms": false,
-          "canGrabWithoutMoving": true,
-          "deceleration": 1500,
-          "gravity": 1000,
-          "ignoreDefaultControls": true,
-          "jumpSpeed": 600,
-          "jumpSustainTime": 0.2,
-          "ladderClimbingSpeed": 150,
-          "maxFallingSpeed": 700,
-          "maxSpeed": 250,
-          "slopeMaxAngle": 60,
-          "useLegacyTrajectory": false,
-          "useRepeatedJump": false,
-          "xGrabTolerance": 10,
-          "yGrabOffset": 0
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
         }
       ],
       "animations": [
@@ -665,7 +447,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/Temporal (alexis)/jefe_provisional.png",
+                  "image": "assets/ui/ui_boceto_inicio.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -681,20 +463,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 16,
-                        "y": 9
+                        "x": 0,
+                        "y": 0
                       },
                       {
-                        "x": 47,
-                        "y": 9
+                        "x": 1280,
+                        "y": 0
                       },
                       {
-                        "x": 47,
-                        "y": 56
+                        "x": 1280,
+                        "y": 720
                       },
                       {
-                        "x": 16,
-                        "y": 56
+                        "x": 0,
+                        "y": 720
                       }
                     ]
                   ]
@@ -706,10 +488,54 @@
       ]
     },
     {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_controles_provisional",
+      "persistentUuid": "906c22db-ff5c-4af4-b2f3-83c7a52ced1a",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Controles: \nMoverse (A/D o ←/→)\nSaltar (Espacio / W / ↑)\nDisparar (Z / Clic izquierdo)",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Controles: \nMoverse (A/D o ←/→)\nSaltar (Espacio / W / ↑)\nDisparar (Z / Clic izquierdo)",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "boss_proyectil_provisional_jefe_alexis_",
-      "persistentUuid": "e6eac947-a2e3-4083-9806-e6cf10f282e6",
+      "name": "ui_velo_derrota",
+      "persistentUuid": "dd6eebfe-275d-4714-976e-61eb6dd10fcf",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -726,7 +552,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/Temporal (alexis)/Proyectil_provisional_jefe.png",
+                  "image": "assets/ui/ui_boceto_derrota.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -742,20 +568,718 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 10,
-                        "y": 10
+                        "x": 0,
+                        "y": 0
                       },
                       {
-                        "x": 19,
-                        "y": 10
+                        "x": 1280,
+                        "y": 0
                       },
                       {
-                        "x": 19,
-                        "y": 19
+                        "x": 1280,
+                        "y": 720
                       },
                       {
-                        "x": 10,
-                        "y": 19
+                        "x": 0,
+                        "y": 720
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_velo_victoria",
+      "persistentUuid": "6d778b46-0056-4488-a856-514643702571",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boceto_victoria.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 0
+                      },
+                      {
+                        "x": 1280,
+                        "y": 720
+                      },
+                      {
+                        "x": 0,
+                        "y": 720
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_jugar",
+      "persistentUuid": "c376c5c7-852d-4948-966a-011c77839438",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_jugar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 29,
+                        "y": 23
+                      },
+                      {
+                        "x": 481,
+                        "y": 23
+                      },
+                      {
+                        "x": 481,
+                        "y": 201
+                      },
+                      {
+                        "x": 29,
+                        "y": 201
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_volverjugar",
+      "persistentUuid": "7e6b388b-4e39-4470-9c56-efcdf78be48f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_volver_jugar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 2,
+                        "y": 11
+                      },
+                      {
+                        "x": 510,
+                        "y": 11
+                      },
+                      {
+                        "x": 510,
+                        "y": 213
+                      },
+                      {
+                        "x": 2,
+                        "y": 213
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_reintentar",
+      "persistentUuid": "1ff78047-89cc-45b1-ac59-aeee916177f6",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_reintentar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 48
+                      },
+                      {
+                        "x": 484,
+                        "y": 48
+                      },
+                      {
+                        "x": 484,
+                        "y": 179
+                      },
+                      {
+                        "x": 25,
+                        "y": 179
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "fx_explosion_mascleta",
+      "persistentUuid": "d1570a39-dbe2-4120-a9a9-cc9fd4bb5763",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_2_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_3_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_4_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_5_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_6_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_7_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_8_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_9___mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_9___mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_9___mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 26,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 46
+                      },
+                      {
+                        "x": 189,
+                        "y": 200
+                      },
+                      {
+                        "x": 26,
+                        "y": 200
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "env_pared",
+      "persistentUuid": "ca8cfa03-d3bc-4eae-801c-5dabd658457a",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "canBeGrabbed": true,
+          "platformType": "NormalPlatform",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/Temporal (alexis)/Pared.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 15
+                      },
+                      {
+                        "x": 23,
+                        "y": 15
+                      },
+                      {
+                        "x": 23,
+                        "y": 57
+                      },
+                      {
+                        "x": 16,
+                        "y": 57
                       }
                     ]
                   ]
@@ -1285,8 +1809,2806 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "fx_explosion_mascleta",
-      "persistentUuid": "d1570a39-dbe2-4120-a9a9-cc9fd4bb5763",
+      "name": "plr_fallera",
+      "persistentUuid": "52d29cc9-f549-481c-ba93-1ce49d95e6d3",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "isFolded": true,
+          "name": "FireBullet",
+          "type": "FireBullet::FireBullet",
+          "FireCooldown": 0.5,
+          "HasJustFired": false,
+          "RotateBullet": true,
+          "FiringArc": 45,
+          "BulletQuantity": 1,
+          "AngleVariance": 0,
+          "BulletSpeedVariance": 0,
+          "AmmoQuantity": 0,
+          "ShotsPerReload": 0,
+          "ReloadDuration": 1,
+          "MaxAmmo": 0,
+          "ShotsBeforeNextReload": 0,
+          "TotalShotsFired": 0,
+          "TotalBulletsCreated": 0,
+          "StartingAmmo": 0,
+          "TotalReloadsCompleted": 0,
+          "UnlimitedAmmo": true,
+          "ReloadInProgress": false,
+          "HeatIncreasePerShot": 0,
+          "HeatLevel": 0,
+          "AutomaticReloading": true,
+          "OverheatDuration": 0,
+          "LinearCoolingRate": 0.1,
+          "ExponentialCoolingRate": 0.3,
+          "BulletLayer": "",
+          "RandomizedAngle": 0
+        },
+        {
+          "isFolded": true,
+          "name": "Flash",
+          "type": "Flash::Flash",
+          "HalfPeriodTime": 0.1,
+          "IsFlashing": false,
+          "FlashDuration": 0
+        },
+        {
+          "isFolded": true,
+          "name": "Health",
+          "type": "Health::Health",
+          "Health": 3,
+          "CurrentHealth": 0,
+          "MaxHealth": 3,
+          "DamageCooldown": 1.5,
+          "AllowOverHealing": false,
+          "IsHealthJustDamaged": false,
+          "DamageToBeApplied": 0,
+          "HitAtLeastOnce": false,
+          "ChanceToDodge": 0,
+          "IsJustDodged": false,
+          "HealToBeApplied": 0,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 0,
+          "IsJustHealed": false,
+          "CurrentShieldPoints": 0,
+          "MaxShieldPoints": 0,
+          "ShieldDuration": 5,
+          "ShieldRegenRate": 0,
+          "BlockExcessDamage": false,
+          "ShieldRegenDelay": 0,
+          "IsShieldJustDamaged": false,
+          "ShieldDamageTaken": 0,
+          "FlatDamageReduction": 0,
+          "PercentDamageReduction": 0
+        },
+        {
+          "isFolded": true,
+          "name": "HorizontalDash",
+          "type": "AdvancedJump::HorizontalDash",
+          "PlatformerCharacter": "PlatformerObject",
+          "PlatformerConfigurationStack": "PlatformerConfigurationStack",
+          "DashInitialSpeed": 500,
+          "DashSustainDurationMin": 0,
+          "DashSustainDurationMax": 0.25,
+          "DashSustainAcceleration": 1500,
+          "DashSustainSpeedMax": 750,
+          "DashSustainGravity": 0,
+          "DashDecceleration": 3000,
+          "DashGravity": 1000,
+          "CoolDownDuration": 0.25,
+          "LastDirectionIsLeft": false,
+          "DashKeyIsPressed": false,
+          "IsSustainning": false,
+          "CanDash": true
+        },
+        {
+          "isFolded": true,
+          "name": "PlatformerCharacterAnimator",
+          "type": "PlatformerCharacterAnimator::PlatformerCharacterAnimator",
+          "EnableAnimationChanges": true,
+          "EnableHorizontalFlipping": true,
+          "IdleAnimationName": "Idle",
+          "RunAnimationName": "Walk",
+          "JumpAnimationName": "Jump",
+          "FallAnimationName": "Fall",
+          "ClimbAnimationName": "Climb",
+          "PlatformerBehavior": "PlatformerObject",
+          "Animation": "Animation",
+          "Flippable": "Flippable"
+        },
+        {
+          "isFolded": true,
+          "name": "PlatformerConfigurationStack",
+          "type": "AdvancedJump::PlatformerConfigurationStack",
+          "PlatformerCharacter": "PlatformerObject"
+        },
+        {
+          "isFolded": true,
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "acceleration": 1500,
+          "canGoDownFromJumpthru": true,
+          "canGrabPlatforms": false,
+          "canGrabWithoutMoving": true,
+          "deceleration": 1500,
+          "gravity": 1000,
+          "ignoreDefaultControls": false,
+          "jumpSpeed": 600,
+          "jumpSustainTime": 0.2,
+          "ladderClimbingSpeed": 150,
+          "maxFallingSpeed": 700,
+          "maxSpeed": 250,
+          "slopeMaxAngle": 60,
+          "useLegacyTrajectory": false,
+          "useRepeatedJump": false,
+          "xGrabTolerance": 10,
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera26.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera27.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera28.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera29.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera30.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera31.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera32.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_fallera33.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Walk",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite2.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite7.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite8.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite9.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite10.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite11.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite12.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Jump",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite13.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite14.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite15.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite16.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite17.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite18.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite19.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite20.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attack",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite21.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite22.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite23.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite24.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite25.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite26.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite27.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite28.png",
+                  "points": [
+                    {
+                      "name": "ataque",
+                      "x": 126,
+                      "y": 121
+                    }
+                  ],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 30
+                      },
+                      {
+                        "x": 115,
+                        "y": 212
+                      },
+                      {
+                        "x": 12,
+                        "y": 212
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "boss_ninot1",
+      "persistentUuid": "ff04689a-539b-432c-b461-b0dc3633087e",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "Vida",
+          "persistentUuid": "8c7111a5-b0c3-4f75-ba89-30293841c8e0",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "VidaMaxima",
+          "persistentUuid": "23e9c38a-9d27-43ff-82b3-48f724b42403",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "Fase",
+          "persistentUuid": "e365a0f9-5815-43d2-ae87-92551ec2fbfb",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Idle6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 15,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 20
+                      },
+                      {
+                        "x": 211,
+                        "y": 462
+                      },
+                      {
+                        "x": 15,
+                        "y": 462
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attack1",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack13.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack14.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack15.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack16.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack17.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Attack18.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 19
+                      },
+                      {
+                        "x": 211,
+                        "y": 388
+                      },
+                      {
+                        "x": 28,
+                        "y": 388
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attack2",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.15,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "attack7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 111
+                      },
+                      {
+                        "x": 423,
+                        "y": 896
+                      },
+                      {
+                        "x": 25,
+                        "y": 896
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "plr_bombeta",
+      "persistentUuid": "ffd18546-926e-45b5-8020-3f6b2a4f7e40",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Explosion",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/personajes/plr_bombeta12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 84,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 82
+                      },
+                      {
+                        "x": 116,
+                        "y": 98
+                      },
+                      {
+                        "x": 84,
+                        "y": 98
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_peineta",
+      "persistentUuid": "faa3b9ed-e9ac-4df0-8f0e-b6088d5886d2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "950ff483-0300-4e22-9470-c1b17409fd71",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "activa",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_activa.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "apagada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_apagada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "boss_proyectil_rasante",
+      "persistentUuid": "2d89f5bc-74cb-422e-a5a6-7c81a81a54e9",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -1299,16 +4621,16 @@
           "directions": [
             {
               "looping": false,
-              "timeBetweenFrames": 0.15,
+              "timeBetweenFrames": 0.08,
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_2_mascleta.png",
+                  "image": "assets/ui/ui_proyectil_rasante(2).png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 140,
-                    "y": 166.5
+                    "x": 0,
+                    "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
@@ -1319,344 +4641,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 321,
+                        "y": 307
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 933,
+                        "y": 307
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 933,
+                        "y": 938
                       },
                       {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_3_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_4_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_5_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_6_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_7_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_8_mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
+                        "x": 321,
+                        "y": 938
                       }
                     ]
                   ]
@@ -1666,13 +4664,375 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "boss_proyectil_lluvia",
+      "persistentUuid": "cdaacd1e-b1bc-40fd-aca8-08c6cdf91d26",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_proyectil_lluvia.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 181,
+                        "y": 35
+                      },
+                      {
+                        "x": 331,
+                        "y": 35
+                      },
+                      {
+                        "x": 331,
+                        "y": 466
+                      },
+                      {
+                        "x": 181,
+                        "y": 466
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Boss_TextoVida",
+      "persistentUuid": "a5e33563-3a4a-421a-af3d-d3395c9cc122",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Vida de Jefe: 200",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 40,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Vida de Jefe: 200",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 40,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "NewSprite",
+      "persistentUuid": "4cf66505-fcf0-4a99-8b84-5273c4ce6a12",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_activa.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_marco",
+      "persistentUuid": "7fdd5c46-a86f-4f9a-8a97-42ad88866339",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "a8b368af-c9ac-4ebc-b25f-02388a86d705",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "marco",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_marco.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 120
+                      },
+                      {
+                        "x": 0,
+                        "y": 120
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_relleno",
+      "persistentUuid": "439bd44a-8023-4358-b3bf-abbae6ce4a39",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "21c30dee-6b99-44c3-81ce-77237f74ba08",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "relleno",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_relleno_f1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 9,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 86
+                      },
+                      {
+                        "x": 9,
+                        "y": 86
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "additive": false,
+      "assetStoreId": "",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 300,
+      "emitterForceMin": 150,
+      "flow": 200,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 300,
+      "name": "fx_chispas",
+      "particleAlpha1": 250,
+      "particleAlpha2": 0,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 80,
+      "particleBlue2": 0,
+      "particleColor1": "255;230;80",
+      "particleColor2": "255;90;0",
+      "particleGravityX": 0,
+      "particleGravityY": 350,
+      "particleGreen1": 230,
+      "particleGreen2": 90,
+      "particleLifeTimeMax": 0.35,
+      "particleLifeTimeMin": 0.15,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 100,
+      "particleSize2": 100,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "7d144c1f-3480-4b70-aeb4-351ae5b42f1a",
+      "rendererParam1": 10,
+      "rendererParam2": 2,
+      "rendererType": "Line",
+      "tank": 20,
+      "textureParticleName": "",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 3,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
     }
   ],
   "objectsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
       {
-        "objectName": "Fallera"
+        "objectName": "env_fondo_escena_1"
+      },
+      {
+        "objectName": "env_hit_impact"
+      },
+      {
+        "objectName": "env_humo_mascleta"
+      },
+      {
+        "objectName": "env_explosion_2"
+      },
+      {
+        "objectName": "env_suelo_plaza"
       },
       {
         "objectName": "env_pared"
@@ -1681,10 +5041,31 @@
         "objectName": "plr_proyectil_provisional"
       },
       {
-        "objectName": "boss_proyectil_provisional_jefe_alexis_"
+        "objectName": "ui_velo_jugar"
       },
       {
-        "objectName": "boss_provisional_alexis_"
+        "objectName": "ui_texto_controles_provisional"
+      },
+      {
+        "objectName": "ui_velo_derrota"
+      },
+      {
+        "objectName": "ui_velo_victoria"
+      },
+      {
+        "objectName": "ui_boton_jugar"
+      },
+      {
+        "objectName": "ui_boton_volverjugar"
+      },
+      {
+        "objectName": "ui_boton_reintentar"
+      },
+      {
+        "objectName": "fx_explosion_mascleta"
+      },
+      {
+        "objectName": "env_suelo_plataforma"
       },
       {
         "objectName": "env_cielo_fondo"
@@ -1696,13 +5077,37 @@
         "objectName": "env_mascleta_fondo"
       },
       {
-        "objectName": "env_suelo_plataforma"
+        "objectName": "plr_fallera"
       },
       {
-        "objectName": "env_humo_mascleta"
+        "objectName": "boss_ninot1"
       },
       {
-        "objectName": "fx_explosion_mascleta"
+        "objectName": "plr_bombeta"
+      },
+      {
+        "objectName": "NewSprite"
+      },
+      {
+        "objectName": "boss_proyectil_rasante"
+      },
+      {
+        "objectName": "boss_proyectil_lluvia"
+      },
+      {
+        "objectName": "Boss_TextoVida"
+      },
+      {
+        "objectName": "ui_peineta"
+      },
+      {
+        "objectName": "ui_barra_jefe_marco"
+      },
+      {
+        "objectName": "ui_barra_jefe_relleno"
+      },
+      {
+        "objectName": "fx_chispas"
       }
     ]
   },
@@ -1862,7 +5267,7 @@
       "followBaseLayerCamera": false,
       "isLightingLayer": false,
       "isLocked": false,
-      "name": "",
+      "name": "fondo",
       "renderingType": "",
       "visibility": true,
       "cameras": [
@@ -1929,11 +5334,22 @@
       "cameraType": "",
       "followBaseLayerCamera": false,
       "isLightingLayer": false,
-      "isLocked": true,
-      "name": "fondo",
+      "isLocked": false,
+      "name": "",
       "renderingType": "",
       "visibility": true,
-      "cameras": [],
+      "cameras": [
+        {
+          "defaultSize": true,
+          "defaultViewport": true,
+          "height": 0,
+          "viewportBottom": 1,
+          "viewportLeft": 0,
+          "viewportRight": 1,
+          "viewportTop": 0,
+          "width": 0
+        }
+      ],
       "effects": [
         {
           "effectType": "Scene3D::HemisphereLight",
@@ -1990,6 +5406,10 @@
       "type": "FireBullet::FireBullet"
     },
     {
+      "name": "Flash",
+      "type": "Flash::Flash"
+    },
+    {
       "name": "Flippable",
       "type": "FlippableCapability::FlippableBehavior"
     },
@@ -2010,6 +5430,10 @@
       "type": "PlatformBehavior::PlatformBehavior"
     },
     {
+      "name": "PlatformerCharacterAnimator",
+      "type": "PlatformerCharacterAnimator::PlatformerCharacterAnimator"
+    },
+    {
       "name": "PlatformerConfigurationStack",
       "type": "AdvancedJump::PlatformerConfigurationStack"
     },
@@ -2024,6 +5448,14 @@
     {
       "name": "Scale",
       "type": "ScalableCapability::ScalableBehavior"
+    },
+    {
+      "name": "Text",
+      "type": "TextContainerCapability::TextContainerBehavior"
+    },
+    {
+      "name": "Tween",
+      "type": "Tween::TweenBehavior"
     }
   ]
 }
