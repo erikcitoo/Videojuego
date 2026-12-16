@@ -24,8 +24,7 @@
     "zoomFactor": 0.7619362677197599,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor",
-    "editorMode": "2d-editor"
+    "gameEditorMode": "instances-editor"
   },
   "objectsGroups": [
     {
@@ -4613,7 +4612,14 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "LinearMovement",
+          "type": "LinearMovement::LinearMovement",
+          "SpeedX": 300,
+          "SpeedY": 0
+        }
+      ],
       "animations": [
         {
           "name": "",
@@ -4674,7 +4680,14 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "LinearMovement",
+          "type": "LinearMovement::LinearMovement",
+          "SpeedX": 0,
+          "SpeedY": 300
+        }
+      ],
       "animations": [
         {
           "name": "",
@@ -5420,6 +5433,10 @@
     {
       "name": "HorizontalDash",
       "type": "AdvancedJump::HorizontalDash"
+    },
+    {
+      "name": "LinearMovement",
+      "type": "LinearMovement::LinearMovement"
     },
     {
       "name": "Opacity",
