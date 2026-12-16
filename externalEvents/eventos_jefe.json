@@ -128,7 +128,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Ataque Rasante",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -293,6 +292,17 @@
             },
             {
               "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetValue"
+              },
+              "parameters": [
+                "boss_proyectil_lluvia",
+                "Scale",
+                "=",
+                "0.3"
+              ]
+            },
+            {
+              "type": {
                 "value": "Create"
               },
               "parameters": [
@@ -305,6 +315,17 @@
             },
             {
               "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetValue"
+              },
+              "parameters": [
+                "boss_proyectil_lluvia",
+                "Scale",
+                "=",
+                "0.3"
+              ]
+            },
+            {
+              "type": {
                 "value": "Create"
               },
               "parameters": [
@@ -313,6 +334,17 @@
                 "boss_ninot1.X() - 200",
                 "boss_ninot1.Y() - 80",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetValue"
+              },
+              "parameters": [
+                "boss_proyectil_lluvia",
+                "Scale",
+                "=",
+                "0.3"
               ]
             },
             {
