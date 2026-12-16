@@ -60,12 +60,6 @@
       "name": "AdvancedJump",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "double jump",
-        "coyote time and jump buffering",
-        "jump again in the air for a platformer character",
-        "more forgiving jumps"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -1755,11 +1749,6 @@
       "name": "WallJump",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "wall jump and wall slide",
-        "climb between two walls by jumping",
-        "Mega Man X or Celeste style wall jumps"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -4680,11 +4669,6 @@
       "name": "DiveDash",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "dash down to the ground in a platformer",
-        "ground pound attack",
-        "fall fast to smash enemies below"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -5096,11 +5080,6 @@
       "name": "HorizontalDash",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "dash forward in a platformer",
-        "quick dodge to the side",
-        "air dash like Celeste"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -6352,11 +6331,6 @@
       "name": "PlatformerConfigurationStack",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "combine several changes of speed or gravity of a platformer character",
-        "temporary speed boost without conflicts",
-        "power-up that changes jump or speed for a while"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",

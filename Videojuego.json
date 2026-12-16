@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 289,
+    "build": 285,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -1810,14 +1810,6 @@
       "referenceTo": "/layouts/nivel1"
     }
   ],
-  "layoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Nivel1"
-      }
-    ]
-  },
   "externalEvents": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1844,32 +1836,6 @@
       "referenceTo": "/externalEvents/eventos_escenario"
     }
   ],
-  "externalEventsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Eventos_Protagonista"
-      },
-      {
-        "itemName": "Eventos_Jefe"
-      },
-      {
-        "itemName": "Eventos_Interfaz"
-      },
-      {
-        "itemName": "Eventos_Estados_Reinicio"
-      },
-      {
-        "itemName": "Eventos_Personajes"
-      },
-      {
-        "itemName": "Eventos_Escenario"
-      }
-    ]
-  },
-  "testsFolderStructure": {
-    "folderName": "__ROOT"
-  },
   "eventsFunctionsExtensions": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1908,46 +1874,6 @@
       "referenceTo": "/eventsFunctionsExtensions/linearmovement"
     }
   ],
-  "eventsFunctionsExtensionsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "folderName": "Custom"
-      },
-      {
-        "folderName": "GDevelop Store",
-        "children": [
-          {
-            "itemName": "Health"
-          },
-          {
-            "itemName": "AdvancedProjectile"
-          },
-          {
-            "itemName": "FireBullet"
-          },
-          {
-            "itemName": "AdvancedJump"
-          },
-          {
-            "itemName": "PanelSpriteButton"
-          },
-          {
-            "itemName": "CameraShake"
-          },
-          {
-            "itemName": "Flash"
-          },
-          {
-            "itemName": "PlatformerCharacterAnimator"
-          },
-          {
-            "itemName": "LinearMovement"
-          }
-        ]
-      }
-    ]
-  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1973,28 +1899,5 @@
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_estados_reinicio"
     }
-  ],
-  "externalLayoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Layout_Escenario"
-      },
-      {
-        "itemName": "Layout_Personajes"
-      },
-      {
-        "itemName": "Layout_Interfaz"
-      },
-      {
-        "itemName": "Layout_Protagonista"
-      },
-      {
-        "itemName": "Layout_Jefe"
-      },
-      {
-        "itemName": "Layout_Estados_Reinicio"
-      }
-    ]
-  }
+  ]
 }
