@@ -413,11 +413,6 @@
       "name": "Flash",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "blink after being hit",
-        "invincibility frames shown by blinking",
-        "flashing pickup about to disappear"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -998,11 +993,6 @@
       "name": "FlashColor",
       "objectType": "Sprite",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "flash red when damaged",
-        "tint flash on hit",
-        "color flash feedback"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -1628,11 +1618,6 @@
       "name": "FlashOpacity",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "fade in and out in a loop",
-        "pulsing transparency",
-        "ghost or blinking text effect"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -2347,11 +2332,6 @@
       "name": "FlashEffect",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "flash an effect like a glow when hit",
-        "temporary visual effect on an object",
-        "highlight a selected object briefly"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
