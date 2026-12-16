@@ -45,11 +45,6 @@
       "name": "LinearMovement",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "object moving in a straight line at constant speed",
-        "scrolling obstacles or clouds",
-        "conveyor or moving platform in one direction"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
@@ -314,11 +309,6 @@
       "name": "LinearMovementByAngle",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "bullet or object moving forward along its angle",
-        "asteroid drifting in its direction",
-        "projectile without physics"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
