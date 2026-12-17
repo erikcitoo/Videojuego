@@ -21,11 +21,10 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.7130377630690397,
+    "zoomFactor": 0.7619362677197599,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor",
-    "editorMode": "2d-editor"
+    "gameEditorMode": "instances-editor"
   },
   "objectsGroups": [
     {
@@ -71,9 +70,48 @@
           "name": "ui_boton_reintentar"
         }
       ]
+    },
+    {
+      "name": "ui_grupo_hud",
+      "objects": [
+        {
+          "name": "ui_peineta"
+        },
+        {
+          "name": "ui_barra_jefe_marco"
+        },
+        {
+          "name": "ui_barra_jefe_relleno"
+        }
+      ]
     }
   ],
-  "variables": [],
+  "variables": [
+    {
+      "name": "vidas_jugador",
+      "persistentUuid": "fd139693-c2e5-438e-9e51-7b4415aa48fb",
+      "type": "number",
+      "value": 3
+    },
+    {
+      "name": "vidas_jefe",
+      "persistentUuid": "d8f966a4-9071-4041-94d5-f0c33cd17753",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "vidas_jefe_max",
+      "persistentUuid": "ea66e33d-4bbe-48d0-b604-06d91e4928e2",
+      "type": "number",
+      "value": 100
+    },
+    {
+      "name": "ancho_barra_max",
+      "persistentUuid": "b4ad04ab-cff5-40d4-8574-ea421f2169fc",
+      "type": "number",
+      "value": 512
+    }
+  ],
   "instances": [],
   "objects": [
     {
@@ -391,7 +429,12 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ],
       "animations": [
         {
           "name": "",
@@ -2957,7 +3000,7 @@
           "useMultipleDirections": false,
           "directions": [
             {
-              "looping": true,
+              "looping": false,
               "metadata": "{\"pskl\":{}}",
               "timeBetweenFrames": 0.08,
               "sprites": [
@@ -3310,7 +3353,26 @@
       "persistentUuid": "ff04689a-539b-432c-b461-b0dc3633087e",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
+      "variables": [
+        {
+          "name": "Vida",
+          "persistentUuid": "8c7111a5-b0c3-4f75-ba89-30293841c8e0",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "VidaMaxima",
+          "persistentUuid": "23e9c38a-9d27-43ff-82b3-48f724b42403",
+          "type": "number",
+          "value": 250
+        },
+        {
+          "name": "Fase",
+          "persistentUuid": "e365a0f9-5815-43d2-ae87-92551ec2fbfb",
+          "type": "number",
+          "value": 1
+        }
+      ],
       "effects": [],
       "behaviors": [],
       "animations": [
@@ -4424,6 +4486,615 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_peineta",
+      "persistentUuid": "faa3b9ed-e9ac-4df0-8f0e-b6088d5886d2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "950ff483-0300-4e22-9470-c1b17409fd71",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "activa",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_activa.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "apagada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_apagada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "boss_proyectil_rasante",
+      "persistentUuid": "2d89f5bc-74cb-422e-a5a6-7c81a81a54e9",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "LinearMovement",
+          "type": "LinearMovement::LinearMovement",
+          "SpeedX": -300,
+          "SpeedY": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_proyectil_rasante(2).png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 330,
+                        "y": 502
+                      },
+                      {
+                        "x": 444.5,
+                        "y": 367.5
+                      },
+                      {
+                        "x": 582.5,
+                        "y": 335
+                      },
+                      {
+                        "x": 614,
+                        "y": 307
+                      },
+                      {
+                        "x": 737,
+                        "y": 344.5
+                      },
+                      {
+                        "x": 835.5,
+                        "y": 361
+                      },
+                      {
+                        "x": 862,
+                        "y": 417
+                      },
+                      {
+                        "x": 934,
+                        "y": 584.5
+                      },
+                      {
+                        "x": 934,
+                        "y": 717.5
+                      },
+                      {
+                        "x": 927.5,
+                        "y": 770
+                      },
+                      {
+                        "x": 837,
+                        "y": 876.5
+                      },
+                      {
+                        "x": 702.5,
+                        "y": 952
+                      },
+                      {
+                        "x": 482.5,
+                        "y": 929
+                      },
+                      {
+                        "x": 346,
+                        "y": 827.5
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "boss_proyectil_lluvia",
+      "persistentUuid": "cdaacd1e-b1bc-40fd-aca8-08c6cdf91d26",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "LinearMovement",
+          "type": "LinearMovement::LinearMovement",
+          "SpeedX": 0,
+          "SpeedY": 300
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_proyectil_lluvia.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 182,
+                        "y": 373
+                      },
+                      {
+                        "x": 193,
+                        "y": 254
+                      },
+                      {
+                        "x": 225,
+                        "y": 30
+                      },
+                      {
+                        "x": 278,
+                        "y": 32
+                      },
+                      {
+                        "x": 297,
+                        "y": 98
+                      },
+                      {
+                        "x": 321,
+                        "y": 191
+                      },
+                      {
+                        "x": 331,
+                        "y": 293
+                      },
+                      {
+                        "x": 335,
+                        "y": 365
+                      },
+                      {
+                        "x": 309,
+                        "y": 438
+                      },
+                      {
+                        "x": 254,
+                        "y": 464
+                      },
+                      {
+                        "x": 208,
+                        "y": 446
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Boss_TextoVida",
+      "persistentUuid": "a5e33563-3a4a-421a-af3d-d3395c9cc122",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Vida de Jefe: 200",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 40,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Vida de Jefe: 200",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 40,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "NewSprite",
+      "persistentUuid": "4cf66505-fcf0-4a99-8b84-5273c4ce6a12",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_peineta_activa.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 83,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 35
+                      },
+                      {
+                        "x": 429,
+                        "y": 477
+                      },
+                      {
+                        "x": 83,
+                        "y": 477
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_marco",
+      "persistentUuid": "7fdd5c46-a86f-4f9a-8a97-42ad88866339",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "a8b368af-c9ac-4ebc-b25f-02388a86d705",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "marco",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_marco.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 19
+                      },
+                      {
+                        "x": 504,
+                        "y": 120
+                      },
+                      {
+                        "x": 0,
+                        "y": 120
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_barra_jefe_relleno",
+      "persistentUuid": "439bd44a-8023-4358-b3bf-abbae6ce4a39",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "num_vida",
+          "persistentUuid": "21c30dee-6b99-44c3-81ce-77237f74ba08",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "relleno",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_relleno_f1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 9,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 86
+                      },
+                      {
+                        "x": 9,
+                        "y": 86
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "additive": false,
+      "assetStoreId": "",
+      "destroyWhenNoParticles": true,
+      "emitterAngleA": 0,
+      "emitterAngleB": 360,
+      "emitterForceMax": 300,
+      "emitterForceMin": 150,
+      "flow": 200,
+      "jumpForwardInTimeOnCreation": 0,
+      "maxParticleNb": 300,
+      "name": "fx_chispas",
+      "particleAlpha1": 250,
+      "particleAlpha2": 0,
+      "particleAlphaRandomness1": 0,
+      "particleAlphaRandomness2": 0,
+      "particleAngle1": 0,
+      "particleAngle2": 0,
+      "particleAngleRandomness1": 0,
+      "particleAngleRandomness2": 0,
+      "particleBlue1": 80,
+      "particleBlue2": 0,
+      "particleColor1": "255;230;80",
+      "particleColor2": "255;90;0",
+      "particleGravityX": 0,
+      "particleGravityY": 350,
+      "particleGreen1": 230,
+      "particleGreen2": 90,
+      "particleLifeTimeMax": 0.35,
+      "particleLifeTimeMin": 0.15,
+      "particleRed1": 255,
+      "particleRed2": 255,
+      "particleSize1": 100,
+      "particleSize2": 100,
+      "particleSizeRandomness1": 0,
+      "particleSizeRandomness2": 0,
+      "persistentUuid": "7d144c1f-3480-4b70-aeb4-351ae5b42f1a",
+      "rendererParam1": 10,
+      "rendererParam2": 2,
+      "rendererType": "Line",
+      "tank": 20,
+      "textureParticleName": "",
+      "type": "ParticleSystem::ParticleEmitter",
+      "zoneRadius": 3,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
     }
   ],
   "objectsFolderStructure": {
@@ -4494,6 +5165,30 @@
       },
       {
         "objectName": "plr_bombeta"
+      },
+      {
+        "objectName": "NewSprite"
+      },
+      {
+        "objectName": "boss_proyectil_rasante"
+      },
+      {
+        "objectName": "boss_proyectil_lluvia"
+      },
+      {
+        "objectName": "Boss_TextoVida"
+      },
+      {
+        "objectName": "ui_peineta"
+      },
+      {
+        "objectName": "ui_barra_jefe_marco"
+      },
+      {
+        "objectName": "ui_barra_jefe_relleno"
+      },
+      {
+        "objectName": "fx_chispas"
       }
     ]
   },
@@ -4653,6 +5348,74 @@
       "followBaseLayerCamera": false,
       "isLightingLayer": false,
       "isLocked": false,
+      "name": "fondo",
+      "renderingType": "",
+      "visibility": true,
+      "cameras": [
+        {
+          "defaultSize": true,
+          "defaultViewport": true,
+          "height": 0,
+          "viewportBottom": 1,
+          "viewportLeft": 0,
+          "viewportRight": 1,
+          "viewportTop": 0,
+          "width": 0
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "Scene3D::HemisphereLight",
+          "name": "3D Ambient Hemisphere Light",
+          "doubleParameters": {
+            "elevation": 40,
+            "intensity": 0.33,
+            "rotation": 300
+          },
+          "stringParameters": {
+            "groundColor": "127;127;127",
+            "skyColor": "255;255;255",
+            "top": "Z+"
+          },
+          "booleanParameters": {}
+        },
+        {
+          "effectType": "Scene3D::DirectionalLight",
+          "name": "3D Sun Light",
+          "doubleParameters": {
+            "distanceFromCamera": 1500,
+            "elevation": 40,
+            "frustumSize": 4000,
+            "intensity": 0.75,
+            "minimumShadowBias": 0,
+            "rotation": 300,
+            "shadowDistance": 2000,
+            "shadowNormalBias": 1
+          },
+          "stringParameters": {
+            "color": "255;255;255",
+            "shadowQuality": "medium",
+            "shadowRenderingMode": "fittedToCameraView",
+            "top": "Z+"
+          },
+          "booleanParameters": {
+            "isCastingShadow": true
+          }
+        }
+      ]
+    },
+    {
+      "ambientLightColorB": 200,
+      "ambientLightColorG": 200,
+      "ambientLightColorR": 200,
+      "camera2DPlaneMaxDrawingDistance": 5000,
+      "camera3DFarPlaneDistance": 10000,
+      "camera3DFieldOfView": 45,
+      "camera3DNearPlaneDistance": 3,
+      "cameraType": "",
+      "followBaseLayerCamera": false,
+      "isLightingLayer": false,
+      "isLocked": false,
       "name": "",
       "renderingType": "",
       "visibility": true,
@@ -4740,6 +5503,10 @@
       "type": "AdvancedJump::HorizontalDash"
     },
     {
+      "name": "LinearMovement",
+      "type": "LinearMovement::LinearMovement"
+    },
+    {
       "name": "Opacity",
       "type": "OpacityCapability::OpacityBehavior"
     },
@@ -4770,6 +5537,10 @@
     {
       "name": "Text",
       "type": "TextContainerCapability::TextContainerBehavior"
+    },
+    {
+      "name": "Tween",
+      "type": "Tween::TweenBehavior"
     }
   ]
 }

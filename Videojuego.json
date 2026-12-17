@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 289,
+    "build": 285,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -1732,6 +1732,62 @@
         "name": "assets/personajes/plr_bombeta12.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_peineta_activa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_peineta_activa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_rasante(2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_rasante(2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_lluvia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_lluvia.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_peineta_apagada.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_peineta_apagada.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_barra_jefe_marco.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_barra_jefe_marco.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_barra_jefe_relleno_f1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_barra_jefe_relleno_f1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boceto_hud.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boceto_hud.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1754,14 +1810,6 @@
       "referenceTo": "/layouts/nivel1"
     }
   ],
-  "layoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Nivel1"
-      }
-    ]
-  },
   "externalEvents": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1788,32 +1836,6 @@
       "referenceTo": "/externalEvents/eventos_escenario"
     }
   ],
-  "externalEventsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Eventos_Protagonista"
-      },
-      {
-        "itemName": "Eventos_Jefe"
-      },
-      {
-        "itemName": "Eventos_Interfaz"
-      },
-      {
-        "itemName": "Eventos_Estados_Reinicio"
-      },
-      {
-        "itemName": "Eventos_Personajes"
-      },
-      {
-        "itemName": "Eventos_Escenario"
-      }
-    ]
-  },
-  "testsFolderStructure": {
-    "folderName": "__ROOT"
-  },
   "eventsFunctionsExtensions": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1846,45 +1868,12 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/platformercharacteranimator"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/linearmovement"
     }
   ],
-  "eventsFunctionsExtensionsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "folderName": "Custom"
-      },
-      {
-        "folderName": "GDevelop Store",
-        "children": [
-          {
-            "itemName": "Health"
-          },
-          {
-            "itemName": "AdvancedProjectile"
-          },
-          {
-            "itemName": "FireBullet"
-          },
-          {
-            "itemName": "AdvancedJump"
-          },
-          {
-            "itemName": "PanelSpriteButton"
-          },
-          {
-            "itemName": "CameraShake"
-          },
-          {
-            "itemName": "Flash"
-          },
-          {
-            "itemName": "PlatformerCharacterAnimator"
-          }
-        ]
-      }
-    ]
-  },
   "externalLayouts": [
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
@@ -1910,28 +1899,5 @@
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_estados_reinicio"
     }
-  ],
-  "externalLayoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Layout_Escenario"
-      },
-      {
-        "itemName": "Layout_Personajes"
-      },
-      {
-        "itemName": "Layout_Interfaz"
-      },
-      {
-        "itemName": "Layout_Protagonista"
-      },
-      {
-        "itemName": "Layout_Jefe"
-      },
-      {
-        "itemName": "Layout_Estados_Reinicio"
-      }
-    ]
-  }
+  ]
 }
