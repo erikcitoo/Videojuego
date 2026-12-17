@@ -45,11 +45,6 @@
       "name": "PlatformerCharacterAnimator",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "platformer character plays idle, run, jump and fall animations automatically",
-        "flip the character when it turns",
-        "animate the player from its movement"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",

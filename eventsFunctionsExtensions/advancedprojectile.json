@@ -51,11 +51,6 @@
       "name": "AdvancedProjectile",
       "objectType": "",
       "previewIconUrl": "",
-      "searchPhrases": [
-        "bullet with limited range or lifetime",
-        "projectile that accelerates or slows down",
-        "arrow or missile movement"
-      ],
       "eventsFunctions": [
         {
           "fullName": "",
