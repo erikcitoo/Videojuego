@@ -25,18 +25,15 @@
                 "",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
             }
           ],
           "actions": [
-            {
-              "type": {
-                "value": "Delete"
-              },
-              "parameters": [
-                "plr_bombeta",
-                ""
-              ]
-            },
             {
               "type": {
                 "value": "SetNumberVariable"
