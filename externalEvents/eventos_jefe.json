@@ -200,8 +200,19 @@
                 "",
                 "boss_proyectil_rasante",
                 "boss_ninot1.X() - 50",
-                "boss_ninot1.Y() + 100",
+                "boss_ninot1.Y() + 350",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetValue"
+              },
+              "parameters": [
+                "boss_proyectil_rasante",
+                "Scale",
+                "=",
+                "0.1"
               ]
             },
             {
@@ -286,7 +297,7 @@
                 "",
                 "boss_proyectil_lluvia",
                 "boss_ninot1.X() - 1000",
-                "boss_ninot1.Y() - 60",
+                "boss_ninot1.Y() - 100",
                 ""
               ]
             },
@@ -309,7 +320,7 @@
                 "",
                 "boss_proyectil_lluvia",
                 "boss_ninot1.X() - 600",
-                "boss_ninot1.Y() - 50",
+                "boss_ninot1.Y() - 100",
                 ""
               ]
             },
@@ -332,7 +343,7 @@
                 "",
                 "boss_proyectil_lluvia",
                 "boss_ninot1.X() - 200",
-                "boss_ninot1.Y() - 80",
+                "boss_ninot1.Y() - 100",
                 ""
               ]
             },
