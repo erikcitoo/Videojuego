@@ -3000,7 +3000,7 @@
           "useMultipleDirections": false,
           "directions": [
             {
-              "looping": true,
+              "looping": false,
               "metadata": "{\"pskl\":{}}",
               "timeBetweenFrames": 0.08,
               "sprites": [
@@ -4604,7 +4604,7 @@
       ]
     },
     {
-      "adaptCollisionMaskAutomatically": true,
+      "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
       "name": "boss_proyectil_rasante",
       "persistentUuid": "2d89f5bc-74cb-422e-a5a6-7c81a81a54e9",
@@ -4616,7 +4616,7 @@
         {
           "name": "LinearMovement",
           "type": "LinearMovement::LinearMovement",
-          "SpeedX": 300,
+          "SpeedX": -300,
           "SpeedY": 0
         }
       ],
@@ -4647,20 +4647,60 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 321,
+                        "x": 330,
+                        "y": 502
+                      },
+                      {
+                        "x": 444.5,
+                        "y": 367.5
+                      },
+                      {
+                        "x": 582.5,
+                        "y": 335
+                      },
+                      {
+                        "x": 614,
                         "y": 307
                       },
                       {
-                        "x": 933,
-                        "y": 307
+                        "x": 737,
+                        "y": 344.5
                       },
                       {
-                        "x": 933,
-                        "y": 938
+                        "x": 835.5,
+                        "y": 361
                       },
                       {
-                        "x": 321,
-                        "y": 938
+                        "x": 862,
+                        "y": 417
+                      },
+                      {
+                        "x": 934,
+                        "y": 584.5
+                      },
+                      {
+                        "x": 934,
+                        "y": 717.5
+                      },
+                      {
+                        "x": 927.5,
+                        "y": 770
+                      },
+                      {
+                        "x": 837,
+                        "y": 876.5
+                      },
+                      {
+                        "x": 702.5,
+                        "y": 952
+                      },
+                      {
+                        "x": 482.5,
+                        "y": 929
+                      },
+                      {
+                        "x": 346,
+                        "y": 827.5
                       }
                     ]
                   ]
@@ -4672,7 +4712,7 @@
       ]
     },
     {
-      "adaptCollisionMaskAutomatically": true,
+      "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
       "name": "boss_proyectil_lluvia",
       "persistentUuid": "cdaacd1e-b1bc-40fd-aca8-08c6cdf91d26",
@@ -4715,20 +4755,48 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 181,
-                        "y": 35
+                        "x": 182,
+                        "y": 373
+                      },
+                      {
+                        "x": 193,
+                        "y": 254
+                      },
+                      {
+                        "x": 225,
+                        "y": 30
+                      },
+                      {
+                        "x": 278,
+                        "y": 32
+                      },
+                      {
+                        "x": 297,
+                        "y": 98
+                      },
+                      {
+                        "x": 321,
+                        "y": 191
                       },
                       {
                         "x": 331,
-                        "y": 35
+                        "y": 293
                       },
                       {
-                        "x": 331,
-                        "y": 466
+                        "x": 335,
+                        "y": 365
                       },
                       {
-                        "x": 181,
-                        "y": 466
+                        "x": 309,
+                        "y": 438
+                      },
+                      {
+                        "x": 254,
+                        "y": 464
+                      },
+                      {
+                        "x": 208,
+                        "y": 446
                       }
                     ]
                   ]
