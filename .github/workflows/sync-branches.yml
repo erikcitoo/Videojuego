@@ -1,0 +1,44 @@
+name: Sincronizar ramas del equipo con main
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  sync-team-branches:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Igualar ramas activas con main sin reescribir historial
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for remote_branch in $(git for-each-ref --format="%(refname:short)" refs/remotes/origin); do
+            case "$remote_branch" in
+              origin|origin/main|origin/HEAD|origin/fix/*|origin/pr-*)
+                continue
+                ;;
+            esac
+
+            local_name="${remote_branch#origin/}"
+            if git merge-base --is-ancestor origin/main "$remote_branch"; then
+              echo "[AL DIA] $local_name"
+              continue
+            fi
+
+            git checkout -B "$local_name" "$remote_branch"
+            git merge --no-ff --no-commit -s ours origin/main
+            git read-tree --reset -u origin/main
+            git commit -m "Sincronizar rama con main [skip ci]"
+            git push origin "$local_name"
+            echo "[ACTUALIZADA] $local_name"
+          done
