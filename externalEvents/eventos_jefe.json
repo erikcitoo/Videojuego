@@ -261,6 +261,11 @@
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
               "type": {
@@ -412,6 +417,15 @@
               "parameters": [
                 "boss_ninot1",
                 "\"CambioFase\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetObjectTimer"
+              },
+              "parameters": [
+                "boss_ninot1",
+                "\"AtaqueLLuvia\""
               ]
             }
           ]

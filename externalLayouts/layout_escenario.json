@@ -286,6 +286,39 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 62,
+      "keepRatio": true,
+      "layer": "",
+      "name": "boss_petardo_base",
+      "persistentUuid": "47440334-c00e-407b-83de-a2f5fa1f34ff",
+      "width": 90,
+      "x": 780,
+      "y": 444,
+      "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "boss_petardo_subida",
+      "persistentUuid": "6dc2c498-6ba3-4c2b-a949-2cc5a9b39700",
+      "width": 0,
+      "x": 837,
+      "y": 468,
+      "zOrder": 20,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "editionSettings": {
