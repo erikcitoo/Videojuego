@@ -319,6 +319,38 @@
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "boss_petardo_subida",
+      "persistentUuid": "ce3ed6b2-d290-49b8-acba-e7eef0148b92",
+      "width": 0,
+      "x": 823,
+      "y": 470,
+      "zOrder": 21,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "boss_petardo_subida",
+      "persistentUuid": "ef30410e-3668-4130-bb8e-65cd9abdfde6",
+      "width": 0,
+      "x": 815,
+      "y": 470,
+      "zOrder": 22,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
     }
   ],
   "editionSettings": {
@@ -333,7 +365,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.6455105703311479,
+    "zoomFactor": 1.2952916551235911,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",

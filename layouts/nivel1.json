@@ -3350,8 +3350,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3386,8 +3386,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3422,8 +3422,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3458,8 +3458,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3494,8 +3494,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3530,8 +3530,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3569,18 +3569,18 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack13.png",
+                  "image": "Attack31.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3605,18 +3605,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack14.png",
+                  "image": "Attack32.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3641,18 +3641,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack15.png",
+                  "image": "Attack33.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3677,18 +3677,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack16.png",
+                  "image": "Attack34.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3713,18 +3713,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack17.png",
+                  "image": "Attack35.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3749,18 +3749,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack18.png",
+                  "image": "Attack36.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3798,7 +3798,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack2.png",
+                  "image": "Attack19.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -3808,8 +3808,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3834,18 +3834,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack3.png",
+                  "image": "Attack20.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 12,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3870,18 +3870,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack4.png",
+                  "image": "Attack21.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 10,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3906,18 +3906,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack5.png",
+                  "image": "Attack22.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 10,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3942,18 +3942,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack6.png",
+                  "image": "Attack23.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 12,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3978,18 +3978,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack7.png",
+                  "image": "Attack24.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": -8,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [

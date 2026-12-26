@@ -1544,7 +1544,7 @@
       {
         "file": "assets/Idle.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle.png\"}",
         "name": "Idle.png",
         "smoothed": true,
         "userAdded": false
@@ -1552,7 +1552,7 @@
       {
         "file": "assets/Idle2.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle2.png\"}",
         "name": "Idle2.png",
         "smoothed": true,
         "userAdded": false
@@ -1560,7 +1560,7 @@
       {
         "file": "assets/Idle3.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle3.png\"}",
         "name": "Idle3.png",
         "smoothed": true,
         "userAdded": false
@@ -1568,7 +1568,7 @@
       {
         "file": "assets/Idle4.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle4.png\"}",
         "name": "Idle4.png",
         "smoothed": true,
         "userAdded": false
@@ -1576,7 +1576,7 @@
       {
         "file": "assets/Idle5.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle5.png\"}",
         "name": "Idle5.png",
         "smoothed": true,
         "userAdded": false
@@ -1584,7 +1584,7 @@
       {
         "file": "assets/Idle6.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Idle6.png\"}",
         "name": "Idle6.png",
         "smoothed": true,
         "userAdded": false
@@ -2048,6 +2048,150 @@
           "identifier": "https://asset-resources.gdevelop.io/public-resources/3D Particles/c17e2d500015e598624b763f4942b26e3aac96efca094cd20257a61e15b27fcb_LightGlow.png",
           "name": "LightGlow.png"
         }
+      },
+      {
+        "file": "assets/Attack19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack19.png\"}",
+        "name": "Attack19.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack20.png\"}",
+        "name": "Attack20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack21.png\"}",
+        "name": "Attack21.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack22.png\"}",
+        "name": "Attack22.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack23.png\"}",
+        "name": "Attack23.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Attack24.png\"}",
+        "name": "Attack24.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack25.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack26.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack27.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack28.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack29.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack30.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack31.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack32.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack33.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack34.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack34.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack35.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack35.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Attack36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Attack36.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
