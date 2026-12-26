@@ -1,9 +1,9 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 289,
+    "build": 290,
     "major": 5,
-    "minor": 6,
+    "minor": 7,
     "revision": 0
   },
   "initialGDVersion": "5.6.288",
@@ -2190,6 +2190,110 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Attack36.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_9_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_9_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/explosion_1_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/explosion_1_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f9.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenarios/f12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/escenarios/f12.png",
         "smoothed": true,
         "userAdded": false
       }
