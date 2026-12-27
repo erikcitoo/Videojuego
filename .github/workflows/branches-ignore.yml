@@ -1,9 +1,0 @@
-on:
-  push:
-    branches-ignore:
-      - 'fix/vd-collab-locks'
-      - 'fix/fallera-soporte'
-  pull_request:
-    branches-ignore:
-      - 'fix/vd-collab-locks'
-      - 'fix/fallera-soporte'
