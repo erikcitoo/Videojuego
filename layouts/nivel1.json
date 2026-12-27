@@ -24,15 +24,13 @@
     "zoomFactor": 0.7619362677197599,
     "windowMask": false,
     "selectedLayer": "",
-    "gameEditorMode": "instances-editor"
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
   },
   "objectsGroups": [
     {
       "name": "Grupo_suelos",
       "objects": [
-        {
-          "name": "env_suelo_plaza"
-        },
         {
           "name": "env_suelo_plataforma"
         }
@@ -115,54 +113,6 @@
   "instances": [],
   "objects": [
     {
-      "additive": true,
-      "assetStoreId": "635bd2782e4f1d6c7d4664c19650c5c5347e6c81075e91fe8b4c5b5b4e0b000d",
-      "destroyWhenNoParticles": true,
-      "emitterAngleA": 0,
-      "emitterAngleB": 360,
-      "emitterForceMax": 650,
-      "emitterForceMin": 300,
-      "flow": 4000,
-      "jumpForwardInTimeOnCreation": 0,
-      "maxParticleNb": 300,
-      "name": "env_hit_impact",
-      "particleAlpha1": 255,
-      "particleAlpha2": 190,
-      "particleAlphaRandomness1": 0,
-      "particleAlphaRandomness2": 0,
-      "particleAngle1": 0,
-      "particleAngle2": 0,
-      "particleAngleRandomness1": 0,
-      "particleAngleRandomness2": 0,
-      "particleBlue1": 255,
-      "particleBlue2": 60,
-      "particleColor1": "255;255;255",
-      "particleColor2": "255;200;60",
-      "particleGravityX": 0,
-      "particleGravityY": 1,
-      "particleGreen1": 255,
-      "particleGreen2": 200,
-      "particleLifeTimeMax": 0.25,
-      "particleLifeTimeMin": 0.12,
-      "particleRed1": 255,
-      "particleRed2": 255,
-      "particleSize1": 65,
-      "particleSize2": 17,
-      "particleSizeRandomness1": 0,
-      "particleSizeRandomness2": 0,
-      "persistentUuid": "f92f8540-3281-4291-a4be-4c96770a622e",
-      "rendererParam1": 64,
-      "rendererParam2": 16,
-      "rendererType": "Quad",
-      "tank": 30,
-      "textureParticleName": "Streak.png",
-      "type": "ParticleSystem::ParticleEmitter",
-      "zoneRadius": 0,
-      "variables": [],
-      "effects": [],
-      "behaviors": []
-    },
-    {
       "additive": false,
       "assetStoreId": "2b50d7cce9b82bcb13ce8c058df37c85ddb3ffc6ce9ee91c2b8869d203ba470e",
       "destroyWhenNoParticles": true,
@@ -209,155 +159,6 @@
       "variables": [],
       "effects": [],
       "behaviors": []
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "env_fondo_escena_1",
-      "persistentUuid": "fd023bd4-a714-446a-983d-e99813b7c9b2",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "en_rafaga",
-          "persistentUuid": "6253e2e6-dd6e-4d9d-b295-bb6d7ad71f4d",
-          "type": "boolean",
-          "value": true
-        },
-        {
-          "name": "duracion_fase",
-          "persistentUuid": "5b576a8b-7660-44d9-83ba-a8ab1a02ed9d",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "espera_petardo_1",
-          "persistentUuid": "e4aaf70b-4ed5-4dd1-af15-237d051e441a",
-          "type": "number",
-          "value": 0
-        }
-      ],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/fondo 3d.webp",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 1376,
-                        "y": 0
-                      },
-                      {
-                        "x": 1376,
-                        "y": 768
-                      },
-                      {
-                        "x": 0,
-                        "y": 768
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": false,
-      "assetStoreId": "",
-      "name": "env_suelo_plaza",
-      "persistentUuid": "e7c51d0a-d4ed-4031-8d7d-06eb3fe72362",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [
-        {
-          "name": "Platform",
-          "type": "PlatformBehavior::PlatformBehavior",
-          "canBeGrabbed": true,
-          "platformType": "NormalPlatform",
-          "yGrabOffset": 0
-        }
-      ],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/suelo.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 49
-                      },
-                      {
-                        "x": 2752,
-                        "y": 49
-                      },
-                      {
-                        "x": 2752,
-                        "y": 445
-                      },
-                      {
-                        "x": 0,
-                        "y": 445
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
     },
     {
       "adaptCollisionMaskAutomatically": true,
@@ -856,6 +657,42 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/explosion_1_mascleta.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 140,
+                    "y": 166.5
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 68,
+                        "y": 60
+                      },
+                      {
+                        "x": 191,
+                        "y": 60
+                      },
+                      {
+                        "x": 191,
+                        "y": 181
+                      },
+                      {
+                        "x": 68,
+                        "y": 181
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
                   "image": "assets/escenarios/explosion_2_mascleta.png",
                   "points": [],
                   "originPoint": {
@@ -872,20 +709,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -908,20 +745,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -944,20 +781,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -980,20 +817,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -1016,20 +853,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -1052,20 +889,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -1088,27 +925,27 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
+                  "image": "assets/escenarios/explosion_8_mascleta.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -1124,27 +961,27 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
+                  "image": "assets/escenarios/explosion_9_mascleta.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -1160,56 +997,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 26,
-                        "y": 46
+                        "x": 68,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 46
+                        "x": 191,
+                        "y": 60
                       },
                       {
-                        "x": 189,
-                        "y": 200
+                        "x": 191,
+                        "y": 181
                       },
                       {
-                        "x": 26,
-                        "y": 200
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/explosion_9___mascleta.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 140,
-                    "y": 166.5
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 26,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 46
-                      },
-                      {
-                        "x": 189,
-                        "y": 200
-                      },
-                      {
-                        "x": 26,
-                        "y": 200
+                        "x": 68,
+                        "y": 181
                       }
                     ]
                   ]
@@ -1332,413 +1133,6 @@
                       {
                         "x": 2720,
                         "y": 0
-                      },
-                      {
-                        "x": 2720,
-                        "y": 1530
-                      },
-                      {
-                        "x": 0,
-                        "y": 1530
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "env_edificios_fondo",
-      "persistentUuid": "b6481796-e790-43dd-bb7c-209dd3bcc490",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": true,
-              "timeBetweenFrames": 0.13,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_1.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_1.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_5.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/edificios_fondo_6.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 33,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 98
-                      },
-                      {
-                        "x": 2588,
-                        "y": 1057
-                      },
-                      {
-                        "x": 33,
-                        "y": 1057
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "env_mascleta_fondo",
-      "persistentUuid": "3e47bec8-6ffc-459a-9ad8-0f22657b57b8",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/env_mascleta_fondo.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 627
-                      },
-                      {
-                        "x": 2720,
-                        "y": 627
-                      },
-                      {
-                        "x": 2720,
-                        "y": 1530
-                      },
-                      {
-                        "x": 0,
-                        "y": 1530
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": false,
-      "assetStoreId": "",
-      "name": "env_suelo_plataforma",
-      "persistentUuid": "4d535e3f-dde8-42d1-8b67-8d01cb05990a",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [
-        {
-          "name": "Platform",
-          "type": "PlatformBehavior::PlatformBehavior",
-          "canBeGrabbed": true,
-          "platformType": "NormalPlatform",
-          "yGrabOffset": 0
-        }
-      ],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/escenarios/env_suelo_plataforma.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 2,
-                        "y": 1350
-                      },
-                      {
-                        "x": 2720,
-                        "y": 1350
                       },
                       {
                         "x": 2720,
@@ -3397,8 +2791,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3433,8 +2827,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3469,8 +2863,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3505,8 +2899,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3541,8 +2935,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3577,8 +2971,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3616,18 +3010,18 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack13.png",
+                  "image": "Attack31.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3652,18 +3046,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack14.png",
+                  "image": "Attack32.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3688,18 +3082,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack15.png",
+                  "image": "Attack33.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3724,18 +3118,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack16.png",
+                  "image": "Attack34.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3760,18 +3154,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack17.png",
+                  "image": "Attack35.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3796,18 +3190,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Attack18.png",
+                  "image": "Attack36.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 69,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3845,7 +3239,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack2.png",
+                  "image": "Attack19.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -3855,8 +3249,8 @@
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3881,18 +3275,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack3.png",
+                  "image": "Attack20.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 12,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3917,18 +3311,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack4.png",
+                  "image": "Attack21.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 10,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3953,18 +3347,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack5.png",
+                  "image": "Attack22.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 10,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -3989,18 +3383,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack6.png",
+                  "image": "Attack23.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": 12,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -4025,18 +3419,18 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "attack7.png",
+                  "image": "Attack24.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
-                    "x": 0,
+                    "x": -8,
                     "y": 0
                   },
                   "centerPoint": {
                     "automatic": true,
                     "name": "centre",
-                    "x": 0,
-                    "y": 0
+                    "x": 224,
+                    "y": 465
                   },
                   "customCollisionMask": [
                     [
@@ -5095,25 +4489,1850 @@
       "variables": [],
       "effects": [],
       "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "boss_petardo_base",
+      "persistentUuid": "e0af0714-0d7f-48c6-b695-460efa3d7b76",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "encendido",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.25,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm0,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm1,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm2,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm3,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm4,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm5,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm6,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm7,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm8,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm9,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm10,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm11,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm12,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm13,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm14,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm15,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm16,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm17,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm18,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm19,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm20,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm21,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm22,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm23,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm24,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm25,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm26,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm27,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm28,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/boss_petardo_suelo/_a_frm29,100.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 154,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 74
+                      },
+                      {
+                        "x": 515,
+                        "y": 354
+                      },
+                      {
+                        "x": 154,
+                        "y": 354
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "006ad43a3a8f827822d626827c0a6be675aa9631363c9b6217c989dea6f1c816",
+      "name": "boss_petardo_subida",
+      "persistentUuid": "b86c2888-c17f-44b9-85a9-05190ae93f41",
+      "type": "ParticleEmitter3D::ParticleEmitter3D",
+      "variant": "",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "Duration": 0,
+        "ShouldAutodestruct": false,
+        "AreParticlesRelative": false,
+        "GravityTop": "Z+",
+        "Gravity": 0,
+        "ZoneRadius": 0,
+        "EndScale": 0.1,
+        "RenderMode": "Billboard",
+        "Blending": "Additive",
+        "StartColor": "170;210;255",
+        "EndColor": "255;110;30",
+        "StartOpacity": 255,
+        "EndOpacity": 0,
+        "StartSizeMin": 30,
+        "StartSizeMax": 40,
+        "Flow": 300,
+        "LifespanMin": 0.3,
+        "LifespanMax": 0.5,
+        "StartSpeedMin": 500,
+        "StartSpeedMax": 700,
+        "SpayConeAngle": 6
+      },
+      "childrenContent": {
+        "Particle": {
+          "adaptCollisionMaskAutomatically": true,
+          "updateIfNotVisible": false,
+          "animations": [
+            {
+              "name": "Image",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "LightGlow.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "env_edificios_fondo",
+      "persistentUuid": "cd2dd92c-bd0b-4c0b-ada4-ccf1e8dea260",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/edificios_fondo_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/f10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 16,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 48
+                      },
+                      {
+                        "x": 1274,
+                        "y": 521
+                      },
+                      {
+                        "x": 16,
+                        "y": 521
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "env_mascleta_fondo",
+      "persistentUuid": "e5629f1e-e75c-4fdc-afb9-1376895c8bcd",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/env_mascleta_fondo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 168,
+                        "y": 443
+                      },
+                      {
+                        "x": 1762,
+                        "y": 443
+                      },
+                      {
+                        "x": 1762,
+                        "y": 840
+                      },
+                      {
+                        "x": 168,
+                        "y": 840
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "env_suelo_plataforma",
+      "persistentUuid": "0702ba56-33d6-4f8a-a996-6d20e82c681b",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "canBeGrabbed": true,
+          "name": "Platform",
+          "platformType": "NormalPlatform",
+          "type": "PlatformBehavior::PlatformBehavior",
+          "yGrabOffset": 0
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/escenarios/env_suelo_plataforma.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 145
+                      },
+                      {
+                        "x": 1920,
+                        "y": 145
+                      },
+                      {
+                        "x": 1920,
+                        "y": 260
+                      },
+                      {
+                        "x": 0,
+                        "y": 260
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
       {
-        "objectName": "env_fondo_escena_1"
-      },
-      {
-        "objectName": "env_hit_impact"
-      },
-      {
         "objectName": "env_humo_mascleta"
       },
       {
         "objectName": "env_explosion_2"
-      },
-      {
-        "objectName": "env_suelo_plaza"
       },
       {
         "objectName": "env_pared"
@@ -5146,9 +6365,6 @@
         "objectName": "fx_explosion_mascleta"
       },
       {
-        "objectName": "env_suelo_plataforma"
-      },
-      {
         "objectName": "env_cielo_fondo"
       },
       {
@@ -5158,6 +6374,9 @@
         "objectName": "env_mascleta_fondo"
       },
       {
+        "objectName": "env_suelo_plataforma"
+      },
+      {
         "objectName": "plr_fallera"
       },
       {
@@ -5165,6 +6384,9 @@
       },
       {
         "objectName": "plr_bombeta"
+      },
+      {
+        "objectName": "NewSprite"
       },
       {
         "objectName": "boss_proyectil_rasante"
@@ -5186,6 +6408,12 @@
       },
       {
         "objectName": "fx_chispas"
+      },
+      {
+        "objectName": "boss_petardo_base"
+      },
+      {
+        "objectName": "boss_petardo_subida"
       }
     ]
   },
@@ -5502,6 +6730,10 @@
     {
       "name": "LinearMovement",
       "type": "LinearMovement::LinearMovement"
+    },
+    {
+      "name": "Object3D",
+      "type": "Scene3D::Base3DBehavior"
     },
     {
       "name": "Opacity",
