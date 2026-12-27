@@ -130,10 +130,10 @@ Los activos deben integrarse optimizados desde su creación para mantener el pes
 
 ## 6. Lista de Verificación Rápida antes de Subir Cambios (Checklist QA)
 
-Cada uno de los 7 integrantes debe verificar rigurosamente estos 5 puntos antes de ejecutar el acceso directo **`2 - Subir Cambios`**:
+Cada uno de los 7 integrantes debe verificar rigurosamente estos 5 puntos antes de publicar desde **Mis cambios** en Fallera Studio.
 
 - [ ] **1. Ubicación y sintaxis de recursos:** Cada archivo nuevo se encuentra en su subcarpeta correspondiente dentro de `assets/` y su nombre respeta la norma `snake_case` (únicamente minúsculas, guiones bajos, sin tildes ni espacios).
 - [ ] **2. Nombres y prefijos validados:** Todos los objetos, animaciones y variables nuevas contienen su identificador obligatorio (`plr_`, `boss_`, `ene_`, `env_`, `ui_`, `g_`, `s_`).
 - [ ] **3. Asignación correcta de capas:** Ningún objeto dinámico se encuentra en `Fondo` ni ningún elemento del HUD se encuentra en `Capa base`. Todos están en su *layer* correspondiente.
 - [ ] **4. Comprobación en Vista Previa:** Se ha corrido la vista previa local sin errores de consola, texturas faltantes o comportamientos anómalos, y se ha cerrado la ventana de prueba.
-- [ ] **5. Guardado e integridad de sesión:** Se ha guardado el proyecto con **`Ctrl + S`** y se ha cerrado GDevelop 5 por completo antes de ejecutar **`2 - Subir Cambios`**.
+- [ ] **5. Guardado e integridad de sesión:** Se ha guardado el proyecto con **`Ctrl + S`** y se ha cerrado GDevelop 5 por completo antes de confirmar **Subir cambios** en Fallera Studio.

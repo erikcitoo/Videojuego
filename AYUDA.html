@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Ayuda del equipo · Fallera Studio</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0e1020;--card:#1a1e35;--edge:#303651;--text:#f7f7ff;--dim:#c0c6df;--purple:#c3b4ff;--mint:#59ecc2;--radius:17px}
+body{margin:0;background:radial-gradient(ellipse at 32% 0%,#1d1b3c,transparent 58%),var(--bg);color:var(--text);min-height:100vh;font:16px/1.55 "Segoe UI",Inter,system-ui,sans-serif}
+a{color:var(--purple);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+header{background:#101224e8;border-bottom:1px solid var(--edge)}
+.bar,.shell{max-width:1180px;margin:auto;padding:0 32px}
+.bar,.brand,.status,.item,.prompt,.foot,.next,.check-title{display:flex;align-items:center}
+.bar{min-height:79px;justify-content:space-between;gap:12px}
+.brand{font-size:21px;letter-spacing:-.7px;font-weight:770;gap:12px}
+.brand svg{height:48px;width:55px}
+.brand small{border-left:1px solid #444865;padding-left:17px;margin-left:6px;color:var(--dim);font-size:15px;letter-spacing:0;font-weight:500}
+.status{color:var(--mint);font-size:13px;font-weight:650;gap:8px}
+.status svg{width:17px}
+.shell{display:grid;grid-template-columns:244px minmax(0,1fr);gap:54px;padding-top:40px;padding-bottom:50px}
+aside{align-self:start;position:sticky;top:24px}
+.group,.overline{text-transform:uppercase;letter-spacing:1.7px;font-size:12px;font-weight:750;color:#a6acca}
+.group{margin:8px 0 12px 14px}
+nav .group:not(:first-child){margin-top:27px}
+nav a,.next,.prompt{text-decoration:none}
+.item{border:1px solid transparent;color:#ccd1ec;font-size:15px;font-weight:550;gap:12px;padding:12px 13px;border-radius:12px;margin:3px 0}
+.item:hover{background:#242840;color:white}
+.item[aria-current]{background:linear-gradient(104deg,#47328a,#33265f);border-color:#7055c7;color:white}
+.item[aria-current] svg{color:#d9ccff}
+.tip{border-top:1px solid var(--edge);padding:19px 12px 0;margin-top:24px;font-size:13px;color:var(--dim)}
+.tip b{display:block;color:white;margin-bottom:6px}
+main{min-width:0;overflow-wrap:anywhere}
+section{margin-bottom:35px}
+.overline{color:var(--mint);margin:7px 0}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(29px,3vw,40px);line-height:1.2;font-weight:730;letter-spacing:-1.35px;outline:none}
+.lead{font-size:17px;color:var(--dim);margin:12px 0 24px}
+h2{font-size:21px;line-height:1.3;letter-spacing:-.45px;margin:26px 0 10px}
+h3{font-size:17px;line-height:1.45;margin:0 0 5px}
+p,li{color:var(--dim)}
+p+p{margin-top:10px}
+b,strong{color:var(--text);font-weight:655}
+code,kbd{font: .91em/1.45 Consolas,"Liberation Mono",monospace;color:#e3ddff;background:#272943;border-radius:5px;padding:1px 5px}
+kbd{border:1px solid #525775;box-shadow:0 1px #525775;font-size:13px;white-space:nowrap;color:#fff}
+.prompt{gap:16px;padding:17px 20px;margin:20px 0;background:linear-gradient(105deg,#163439,#172b36);border:1px solid #276057;color:var(--mint);border-radius:var(--radius)}
+.prompt span{flex:1}
+.prompt b{display:block;color:var(--mint)}
+.prompt small{display:block;font-size:14px;color:#d0ede8;margin-top:2px}
+.prompt:hover{border-color:var(--mint)}
+.prompt>svg:first-child{width:26px;height:26px}
+.steps,.panel,details,.members{border:1px solid var(--edge);border-radius:var(--radius);background:var(--card);margin:18px 0}
+.steps{padding:0 23px;list-style:none;counter-reset:step}
+.steps li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:17px;padding:20px 0;counter-increment:step}
+.steps li+li,.members div+div,.choices>div+div{border-top:1px solid var(--edge)}
+.steps li:before{content:counter(step);color:#e1d8ff;background:#382e65;border:1px solid #544593;border-radius:50%;width:35px;height:35px;display:grid;place-items:center;font-size:16px;font-weight:750;margin:2px 0}
+.steps li:last-child:before{color:var(--mint);background:#123d3c;border-color:#276057}
+.steps h3{color:white}
+.steps p,.panel,details{font-size:15px}
+.panel{padding:21px 23px}
+.panel h2:first-child,.panel p:first-child{margin-top:0}
+.choices>div{padding:17px 0}
+.choices>div:first-child{padding-top:0}.choices>div:last-child{padding-bottom:0}
+.caution{border-color:#746037;background:#302a28}
+.caution h3{color:#ffda8f}
+.members{margin-bottom:14px}
+.members div{padding:14px 19px;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:4px 16px}
+.members small{font-size:14px;color:var(--dim);display:block}
+.members span:last-child{font-size:14px}
+.members code{font-size:13px;color:var(--purple);white-space:normal;background:none;padding:0}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:650;color:white;padding:16px 21px}
+summary::marker{color:var(--purple)}
+details p{padding:0 21px 18px}
+details[open] summary{color:var(--purple);padding-bottom:10px}
+label{display:flex;gap:12px;margin:14px 0;color:var(--dim);cursor:pointer}
+input{width:18px;height:18px;accent-color:var(--mint);flex:none;margin:3px 0 0}
+input:checked+span{color:var(--mint)}
+.check-title{justify-content:space-between;gap:10px}
+.check-title h2{margin:0}
+output{font-weight:700;color:var(--mint);font-size:14px;white-space:nowrap}
+.mini{font-size:13px}
+.foot{justify-content:space-between;border-top:1px solid var(--edge);padding-top:19px;gap:14px}
+.next{gap:7px;font-size:15px;font-weight:650}
+.next:hover{text-decoration:underline}
+.foot small{color:#acb3d2}
+@media(max-width:940px){.shell{gap:24px;grid-template-columns:215px minmax(0,1fr)}.bar,.shell{padding-left:20px;padding-right:20px}.item{font-size:14px;gap:9px;padding:11px 9px}}
+@media(max-width:760px){.bar{min-height:66px}.brand{font-size:18px;gap:7px}.brand svg{width:44px}.brand small,.tip,.group{display:none}.shell{display:block;padding-top:15px}.item{margin:0;padding:9px 10px;line-height:1.25}.item svg{width:17px}nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}aside{position:static;margin-bottom:24px}.bar,.shell{padding-left:16px;padding-right:16px}.steps,.panel{padding-left:16px;padding-right:16px}.steps li{gap:9px;grid-template-columns:33px minmax(0,1fr)}.steps li:before{width:28px;height:28px;font-size:14px}.lead{font-size:16px;margin-bottom:16px}.prompt{padding:15px;gap:10px}.prompt>svg:first-child{display:none}.members div{grid-template-columns:1fr}.foot{flex-wrap:wrap}.check-title{flex-wrap:wrap}}
+@media(max-width:480px){.status{font-size:12px}.status svg{display:none}.item{font-size:13px;padding:8px 5px;gap:6px}.shell,.bar{padding-left:12px;padding-right:12px}.members div{padding:13px}.steps li{padding:16px 0}.steps p{font-size:14px}}
+@media(max-width:360px){.status{display:none}.item svg{display:none}}
+@media print{body{background:white;color:black;font-size:11pt}header,aside,.foot,svg{display:none}section[hidden],.shell,section{display:block!important}section{break-before:page}section:first-child{break-before:auto}section *{color:black!important;background:white!important;box-shadow:none!important;border-color:#ddd!important}.steps li,details,.panel{break-inside:avoid}h1{font-size:24pt}a{text-decoration:none}}
+@media print{
+  :root{color-scheme:light}
+  section .overline,section h2,section h3{color:#3a3272!important}
+  section .overline:before{content:"Fallera Studio    /    "}
+  section .overline{font-size:9pt;letter-spacing:1px}
+  section p,section li,section summary,section .steps p,section .members small,section .members span:last-child{font-size:10.5pt;line-height:1.45}
+  section h3,section summary{font-size:11.5pt}
+  section .steps li{padding:11px 0}
+  .members div{grid-template-columns:1fr 1.5fr;padding:8px 14px}
+  details{margin:8px 0}
+  details[open] summary{padding:9px 13px 4px;list-style:none}
+  details p{padding:0 13px 10px}
+  .panel,.prompt{padding:14px 16px}
+  .lead,.members,.steps{margin:10px 0}
+  #count{display:none}
+}
+aside{max-height:calc(100vh - 44px);overflow:auto;padding-right:4px;scrollbar-width:thin}
+.picklist{border:1px solid var(--edge);background:var(--card);border-radius:16px;margin:17px 0}
+.pick{display:flex;align-items:center;padding:15px 20px;gap:15px;color:var(--dim);text-decoration:none}
+.pick:hover,.pick:focus-visible{background:#28274a;border-radius:12px}
+.pick+.pick{border-top:1px solid var(--edge)}
+.pick>span,.phase strong{color:var(--purple);background:#342f60;display:grid;place-items:center;min-width:42px;height:42px;border-radius:50%;font-weight:700;font-size:14px}
+.pick div{flex:1}
+.pick small,.node span{display:block;color:var(--dim);font-size:14px}
+.pick em{font-size:13px;font-weight:650;font-style:normal;white-space:nowrap;color:var(--mint)}
+.switcher{display:flex;align-items:center;justify-content:space-between;margin-bottom:21px;font-size:14px;gap:8px;flex-wrap:wrap}
+.switcher a{text-decoration:none}
+.switcher a:hover{text-decoration:underline}
+.start{border-left:3px solid var(--mint);padding:13px 18px;background:#142e32;border-radius:0 12px 12px 0;font-size:15px;margin-top:18px}
+.start b{color:var(--mint)}
+.start p{margin:4px 0 0;color:#d4ede8}
+.who{font-size:15px;margin:8px 0 0}
+.todo h2{font-size:19px;margin:0}
+.todo label{margin:0;padding:12px 0;align-items:flex-start}
+.todo label+label{border-top:1px solid var(--edge)}
+.todo label:last-child{padding-bottom:0}
+progress{width:100%;height:8px;accent-color:var(--mint);display:block;margin:11px 0 4px}
+.reserve label{padding:0 21px 2px}
+.note{font-size:14px;margin:16px 0 10px}
+.local{color:#abaed0}
+.phases{padding-left:4px}
+.phase{display:flex;gap:16px;margin:21px 0;position:relative}
+.phase:not(:last-child):before{content:"";position:absolute;top:42px;left:20px;height:calc(100% - 21px);border-left:2px solid #494377}
+.phase p{font-size:15px;margin:3px 0}
+.phase a,.node a{text-decoration:none}
+.phase a:hover,.node a:hover{text-decoration:underline}
+.route,.labels{display:grid;grid-template-columns:1fr 32px 1fr 32px 1fr;align-items:stretch;gap:5px;margin:12px 0}
+.route i{align-self:center;text-align:center;color:#aaa4ce;font-size:24px;font-style:normal}
+.labels b{text-align:center;font-size:14px}
+.labels b:nth-child(2){grid-column:3;color:var(--purple)}
+.labels b:last-child{grid-column:5;color:var(--mint)}
+.node{background:#1b2038;border:1px solid var(--edge);line-height:1.4;border-radius:12px;padding:14px 15px;display:flex;flex-direction:column;justify-content:center;gap:5px;font-size:14px;min-height:96px}
+.node b a{color:var(--text)}
+.mid{background:#30275a;border-color:#594499;text-align:center;text-decoration:none}
+.mid:hover{border-color:var(--purple);background:#392e68}
+.mid small{font-weight:bold;letter-spacing:1px;text-transform:uppercase;font-size:11px}
+.mid small.checked{color:var(--mint)}
+.out{background:#142f34;border-color:#265555}
+.out b a,.out b{color:var(--mint)}
+@media(max-width:940px){.node{padding:11px}.route,.labels{grid-template-columns:1fr 18px 1fr 18px 1fr}.route i{font-size:18px}}
+@media(max-width:760px){aside{max-height:none;overflow:visible}.pick{padding:11px;gap:10px}.pick>span{display:none}.pick small,.pick em{font-size:13px}}
+@media(max-width:590px){.route{display:flex;flex-direction:column;margin:18px 0 32px;gap:1px}.route i{transform:rotate(90deg)}.node{min-height:0;text-align:center}.labels{display:none}.node:first-child:before,.node:last-child:before{content:"Qué necesitas";font-size:12px;font-weight:600;color:var(--dim)}.node:last-child:before{content:"Qué compartes"}.pick svg{display:none}.who code{display:block;width:fit-content;margin-top:7px}}
+@media print{
+  .index,.switcher,.local,progress,.sheet output{display:none!important}
+  section#tareas,section#dependencias{break-before:auto;margin:0}
+  .sheet,.sheet[hidden]{display:block!important;break-before:page}
+  .sheet h1{font-size:19pt}
+  .sheet .who,.sheet .start,.sheet .note{font-size:10pt;margin:6px 0}
+  .sheet .start,.sheet .todo,.sheet .panel{padding:7px 11px;margin:7px 0}
+  .sheet .todo h2{font-size:12pt}
+  .sheet label,.sheet .todo label,.sheet details p,.sheet .start p{font-size:9.6pt;line-height:1.35;padding:5px 0;margin:0}
+  .sheet input{width:13px;height:13px;margin:2px 0 0}
+  .sheet details summary{font-size:11pt;padding:3px 0}
+  .sheet details{padding:4px 11px}
+  .sheet .route,.sheet .labels{grid-template-columns:1fr 22px 1fr 22px 1fr;gap:4px;display:grid;break-inside:avoid}
+  .sheet .node,.sheet .node span{font-size:9.7pt}
+  .sheet .node{padding:10px;min-height:107px;border:1px solid #999!important}
+  .sheet .mid{border:2px solid #6b5ba3!important}
+  .sheet .route i{font-size:17px}
+}
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="nodes" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="16" width="7" height="5" rx="1"/><rect x="15" y="16" width="7" height="5" rx="1"/><path d="M12 7v5m-6.5 4v-4h13v4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="sync" viewBox="0 0 24 24"><path d="M21 10a9 9 0 00-15-5L3 8m0-5v5h5M3 14a9 9 0 0015 5l3-3m0 5v-5h-5"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M6 18a5 5 0 01-.7-9.9A7 7 0 0119 10a4 4 0 01-.5 8M9 15l3-3 3 3m-3-3v9"/></symbol>
+<symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0114 0v1M16 5a3.5 3.5 0 010 6.5m2 3a6 6 0 014 5.5"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+<symbol id="icon-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L21 21M7 10h6"/></symbol>
+<symbol id="support" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.5 5.5L9 9m6 6l3.5 3.5m0-13L15 9m-6 6l-3.5 3.5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 20V5a2 2 0 012-2h12v18H7a2 2 0 010-4h12M9 8h6M9 12h3"/></symbol>
+</defs></svg>
+<header><div class="bar">
+<div class="brand">
+<svg viewBox="0 0 64 54" aria-hidden="true">
+<defs><linearGradient id="pad"><stop stop-color="#20e9b5"/><stop offset="1" stop-color="#b35aff"/></linearGradient></defs>
+<path stroke="url(#pad)" stroke-width="4" d="M4 39C5 26 12 12 22 15Q32 20 42 15C53 13 59 29 60 41Q59 55 46 45Q32 32 18 45Q3 56 4 39Z"/>
+<path stroke="#39edc3" stroke-width="3.5" d="M16 28h10m-5-5v10"/><path stroke="#b57aff" stroke-width="4.3" d="M41 30h.1m6-6h.1"/>
+<g fill="#ff639f" stroke="none"><circle cx="46" cy="6" r="5"/><circle cx="52" cy="11" r="5"/><circle cx="49" cy="17" r="5"/><circle cx="42" cy="17" r="5"/><circle cx="40" cy="10" r="5"/><circle cx="46" cy="12" r="3.4" fill="#ffdc68"/></g>
+</svg>Fallera Studio<small>Ayuda del equipo</small></div>
+<span class="status"><svg aria-hidden="true"><use href="#book"/></svg>Guía sin conexión</span>
+</div></header>
+<div class="shell">
+<aside>
+<nav aria-label="Temas de ayuda">
+<div class="group">Mi sesión</div>
+<a class="item" href="#inicio"><svg aria-hidden="true"><use href="#play"/></svg>Guía rápida</a>
+<a class="item" href="#tarea"><svg aria-hidden="true"><use href="#layers"/></svg>Mi parte del juego</a>
+<a class="item" href="#cambios"><svg aria-hidden="true"><use href="#sync"/></svg>Recibir cambios</a>
+<a class="item" href="#publicar"><svg aria-hidden="true"><use href="#cloud"/></svg>Publicar mi trabajo</a>
+<a class="item" href="#equipo"><svg aria-hidden="true"><use href="#people"/></svg>Equipo y avisos</a>
+<div class="group">Plan de Navidad</div>
+<a class="item" href="#tareas"><svg aria-hidden="true"><use href="#book"/></svg>Mis tareas</a>
+<a class="item" href="#dependencias"><svg aria-hidden="true"><use href="#nodes"/></svg>Dependencias</a>
+<div class="group">Configuración</div>
+<a class="item" href="#primeros"><svg aria-hidden="true"><use href="#sliders"/></svg>Primer acceso</a>
+<a class="item" href="#zoom"><svg aria-hidden="true"><use href="#icon-zoom"/></svg>Zoom de eventos</a>
+<a class="item" href="#problemas"><svg aria-hidden="true"><use href="#support"/></svg>Resolver errores</a>
+</nav>
+<div class="tip"><b>El botón ? abre esta guía.</b>Puedes consultarla mientras editas. Publica desde Fallera Studio cuando cierres GDevelop.</div>
+</aside>
+<main>
+<section id="inicio">
+<div class="overline">GDevelop 5 · Videojuego</div>
+<h1 tabindex="-1">De editar a publicar</h1>
+<p class="lead">Guarda el juego en GDevelop. Usa Fallera Studio para recibir cambios y compartir tu trabajo con el equipo.</p>
+<a class="prompt" href="#cambios"><svg aria-hidden="true"><use href="#sync"/></svg><span><b>¿Te ha llegado un aviso mientras editabas?</b><small>Guarda, cierra GDevelop y revisa qué va a cambiar antes de volver a abrir.</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<ol class="steps">
+<li><div><h3>Abre tu rama en Fallera Studio</h3><p>Comprueba tu nombre y tu rama en <b>Inicio</b>. Si hay cambios pendientes, revísalos. Pulsa <b>Abrir GDevelop</b>. Si es tu primera vez, empieza por <a href="#primeros">configurar tu cuenta</a>.</p></div></li>
+<li><div><h3>Edita tu parte y prueba el nivel</h3><p>Consulta <a href="#tareas">tus tareas</a> y busca <a href="#tarea">tu hoja o diseño</a> en GDevelop. Si necesitas cambiar una escena compartida, avisa antes al equipo. Usa la vista previa para probar el resultado.</p></div></li>
+<li><div><h3>Guarda y cierra GDevelop</h3><p>Pulsa <kbd>Ctrl</kbd> + <kbd>S</kbd> y espera a que desaparezca el asterisco. Cierra la vista previa y el editor. Deja Fallera abierto.</p></div></li>
+<li><div><h3>Revisa y sube a tu rama</h3><p>En Fallera, abre <b>Mis cambios</b>, selecciona los archivos, escribe un resumen y pulsa <b>Subir cambios</b>. Comprueba el destino antes de confirmar. <a href="#publicar">Ver la lista de revisión</a>.</p></div></li>
+</ol>
+</section>
+<section id="tarea">
+<div class="overline">Proyecto · Áreas del equipo</div>
+<h1 tabindex="-1">¿Dónde trabajo?</h1>
+<p class="lead">En <b>Proyecto</b>, despliega la escena y busca tu área. Al abrir GDevelop verás el juego completo. Las tareas se reparten por acuerdo del equipo.</p>
+<div class="members">
+<div><span><a href="#tareas-adrian"><b>Adrián</b></a><small>Audio y sonido</small></span><span>assets/audio/ y sonido de la escena<br><code>audio/sonido-adrian</code></span></div>
+<div><span><a href="#tareas-marta"><b>Marta</b></a><small>Personajes</small></span><span>Layout_Personajes · Eventos_Personajes<br><code>art/personajes-marta</code></span></div>
+<div><span><a href="#tareas-laura"><b>Laura</b></a><small>Escenarios</small></span><span>Layout_Escenario · Eventos_Escenario<br><code>art/escenarios-laura</code></span></div>
+<div><span><a href="#tareas-jaume"><b>Jaume</b></a><small>Interfaz</small></span><span>Eventos_Interfaz · Layout_Interfaz<br><code>ui/interfaz-jaume</code></span></div>
+<div><span><a href="#tareas-alexis"><b>Alexis</b></a><small>Protagonista</small></span><span>Eventos_Protagonista<br><code>feat/protagonista-alexis</code></span></div>
+<div><span><a href="#tareas-pablo"><b>Pablo</b></a><small>Jefe</small></span><span>Eventos_Jefe<br><code>feat/jefe-pablo</code></span></div>
+<div><span><a href="#tareas-erik"><b>Erik</b></a><small>Integración y pruebas</small></span><span>Eventos_Estados_Reinicio<br><code>qa/integracion-erik</code></span></div>
+</div>
+<details><summary>¿Qué hago si trabajamos en otro nivel?</summary><p>Elige la escena correcta. Para Nivel1, Pablo usa <code>Eventos_Jefe</code>. Para Nivel2, la hoja puede llamarse <code>Eventos_Jefe_Nivel2</code>. Al crear una hoja externa, asóciala a su escena en GDevelop y enlázala donde se tenga que ejecutar. Fallera lee esa asociación al actualizar el proyecto. El sufijo ayuda cuando falta la asociación. Prueba el nivel y revisa también los nuevos archivos en <b>Mis cambios</b>.</p></details>
+<details><summary>¿Dónde pongo imágenes, fuentes y sonidos?</summary><p>En Fallera pulsa <b>Assets</b>. Usa la carpeta que corresponda dentro de <code>assets/</code>, como <code>personajes/</code>, <code>escenarios/</code>, <code>ui/</code> o <code>audio/</code>. Usa minúsculas y guiones bajos, por ejemplo <code>ui_boton_jugar.png</code>. Añade el recurso desde GDevelop, revisa su ruta y publica juntos el archivo y su registro. Respeta las mayúsculas de los recursos que ya existen.</p></details>
+<details><summary>¿Qué archivos compartimos?</summary><p><code>Videojuego.json</code> incluye el catálogo y las referencias a los módulos. Las escenas están en <code>layouts/</code>, las hojas en <code>externalEvents/</code> y los diseños en <code>externalLayouts/</code>. GDevelop puede guardar varios archivos a la vez. Compara los cambios antes de seleccionarlos. Evita editar los JSON a mano.</p></details>
+</section>
+<section id="cambios">
+<div class="overline">Sincronizar · Antes de combinar</div>
+<h1 tabindex="-1">Han llegado cambios</h1>
+<p class="lead">Si tienes GDevelop abierto, guarda tu trabajo antes de recibir la nueva versión. El editor necesita volver a leer el proyecto desde el disco.</p>
+<ol class="steps">
+<li><div><h3>Guarda tu borrador</h3><p>Pulsa <kbd>Ctrl</kbd> + <kbd>S</kbd>. Espera a que termine el guardado y cierra las vistas previas y GDevelop por completo. Mantén Fallera abierto.</p></div></li>
+<li><div><h3>Comprueba de dónde viene el aviso</h3><p>Para <b>main o tu rama</b>, usa <b>Sincronizar</b>. Para <b>otra persona</b>, elige su publicación y pulsa <b>Ver cambios</b>. Puedes dejar una publicación opcional para más tarde y esperar a que llegue a main.</p></div></li>
+<li><div><h3>Lee «Antes de combinar»</h3><p>Revisa los archivos que llegan, los que se eliminan y los borradores que conservarás. Si se ha modificado el mismo evento, compara las versiones. Si dudas sobre una eliminación o un conflicto, pulsa <b>Cancelar</b> y habla con la otra persona.</p></div></li>
+<li><div><h3>Combina y vuelve a abrir</h3><p>Si todo encaja, pulsa <b>Respaldar y combinar</b>. Fallera crea una copia de seguridad local. Pulsa <b>Continuar</b> o abre GDevelop desde <b>Inicio</b>. Comprueba ambas aportaciones en la vista previa antes de publicar.</p></div></li>
+</ol>
+<div class="panel"><h3>Ejemplo con Laura y Pablo</h3><p>Laura publica un cambio del escenario. Pablo está editando los ataques del jefe. Si Pablo acepta el cambio de Laura, puede seguir con su hoja guardada y probar el escenario actualizado. Su borrador sigue en su PC hasta que lo publique.</p><p>Si acepta una rama opcional, el próximo envío de Pablo también incluirá los commits que haya incorporado de Laura.</p></div>
+<details><summary>¿Y si alguien borra algo que yo he editado?</summary><p>Comprueba el nombre del archivo y qué versión elimina el contenido. Si se detiene la combinación, conserva tu copia y pide ayuda a Erik. No borres el archivo ni fuerces el envío. Un archivo nuevo de nombre diferente puede seguir en una carpeta aunque el resto del contenido se haya eliminado.</p></details>
+</section>
+<section id="publicar">
+<div class="overline">Mi rama · Mis cambios</div>
+<h1 tabindex="-1">Publicar mi trabajo</h1>
+<p class="lead">Guardar deja los cambios en tu ordenador. Al publicarlos, tus compañeros pueden verlos en tu rama de GitHub.</p>
+<div class="panel">
+<div class="check-title"><h2>Antes de enviarlo</h2><output id="count" aria-live="polite"></output></div>
+<label><input type="checkbox"><span>He probado el nivel, guardado y cerrado GDevelop.</span></label>
+<label><input type="checkbox"><span>He revisado <b>Proyecto → Pendientes</b> y las actualizaciones de mi rama y de main.</span></label>
+<label><input type="checkbox"><span>He marcado en <b>Mis cambios</b> los archivos necesarios, incluidos los recursos nuevos y sus referencias.</span></label>
+<label><input type="checkbox"><span>He comprobado las eliminaciones, los archivos compartidos y los commits pendientes de envío.</span></label>
+<label><input type="checkbox"><span>He escrito un resumen concreto, por ejemplo «Corregir el salto del jefe en el segundo ataque».</span></label>
+<p class="mini">Estas casillas son un recordatorio personal. La guía no revisa tu carpeta ni envía archivos.</p>
+</div>
+<h2>Confirma el destino</h2>
+<p>Pulsa <b>Subir cambios</b> en Fallera. Comprueba <code>erikcitoo/Videojuego</code> y <a href="#tarea">tu rama personal</a>. Si ves otra rama, <code>main</code> o un aviso de sincronización antigua, cancela y avisa a Erik.</p>
+<h2>Después del envío</h2>
+<p>Comprueba tu publicación en <b>Equipo</b>. Una solicitud de incorporación, o PR, permite revisar tus cambios antes de integrarlos en <code>main</code>. Si el flujo automático está activo, busca la PR en GitHub. Si falta, coordina con Erik la apertura de una PR desde tu rama hacia main.</p>
+<details><summary>¿Por qué aparecen cambios que no esperaba?</summary><p>GDevelop también guarda ajustes del editor. Revisa las diferencias de cada archivo. Si hay contenido y ajustes mezclados, se envía el archivo completo. Los commits pendientes también viajan completos. Si ya hay un commit y ha fallado la red, espera, pulsa <b>Actualizar</b> y revisa el envío pendiente antes de repetirlo.</p></details>
+</section>
+<section id="equipo">
+<div class="overline">Colaboración · Equipo</div>
+<h1 tabindex="-1">¿Quién está trabajando?</h1>
+<p class="lead">Abre <b>Equipo</b> en Fallera Studio. Con conexión, la aplicación consulta GitHub aproximadamente cada 15 segundos. Pulsa <b>Actualizar</b> si necesitas volver a comprobarlo.</p>
+<div class="panel choices">
+<div><h3>Editando</h3><p>Ese perfil tiene una sesión abierta desde Fallera. La presencia orienta al equipo y permite coordinarse. Puedes editar otra hoja del mismo proyecto. Nadie ve lo que estás escribiendo.</p></div>
+<div><h3>Sin sesión</h3><p>Fallera no recibe una señal activa de esa persona. Puede tener el editor abierto por separado, estar sin conexión o usar el modo local.</p></div>
+<div><h3>Última publicación</h3><p>Corresponde a la rama de esa fila. El autor del commit puede ser otra persona. Si se cambió directamente <code>main</code>, mira el apartado de main o el historial de Proyecto. Un borrador guardado en un PC sigue siendo privado.</p></div>
+<div><h3>Avisar</h3><p>Selecciona al compañero y confirma la petición para que comparta sus cambios. Puede recibirla al conectarse durante las siguientes 24 horas. La petición no sube su trabajo. Acordad quién va a modificar una escena compartida antes de empezar.</p></div>
+</div>
+<a class="prompt" href="#cambios"><svg aria-hidden="true"><use href="#sync"/></svg><span><b>Ya han publicado lo que esperaba</b><small>Ver cómo recibirlo y mantener mi borrador.</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</section>
+<section id="tareas"><article class="index" id="lista-tareas"><div class="overline">Equipo · Navidad</div><h1 tabindex="-1">Tareas de Navidad</h1><p class="lead">Elige una ficha. Las cinco tareas principales conservan el orden del documento de cada persona.</p>
+<div class="picklist"><a class="pick" href="#tareas-adrian"><span>AD</span><div><b>Adrián</b><small>Diseño de combates, narrativa y sonido</small></div><em data-for="adrian">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-marta"><span>MA</span><div><b>Marta</b><small>Diseño y animación de los dos jefes</small></div><em data-for="marta">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-laura"><span>LA</span><div><b>Laura</b><small>Escenarios, menús e ilustraciones</small></div><em data-for="laura">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-jaume"><span>JA</span><div><b>Jaume</b><small>Interfaz, menús y efectos de combate</small></div><em data-for="jaume">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-alexis"><span>AL</span><div><b>Alexis</b><small>Protagonista reutilizable y jefe 2</small></div><em data-for="alexis">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-pablo"><span>PA</span><div><b>Pablo</b><small>Jefe 3 y sistemas comunes de enemigos</small></div><em data-for="pablo">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#tareas-erik"><span>ER</span><div><b>Erik</b><small>Arquitectura, seguridad y progresión</small></div><em data-for="erik">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<p class="local mini">Estas marcas son personales. El progreso de tus compañeros no se consulta.</p>
+<noscript><p>Con JavaScript desactivado se muestran todas las fichas y los diagramas seguidos. Las marcas no se guardan.</p></noscript></article><article class="sheet work" id="tareas-adrian">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-adrian">Diagrama de Adrián →</a></div>
+<div class="overline">Navidad · Adrián</div>
+<h1 tabindex="-1">Diseño de combates, narrativa y sonido</h1>
+<p class="who"><b>Adrián</b> · Diseño, programación y sonido &nbsp; <code>audio/sonido-adrian</code></p>
+<div class="start"><b>Primera entrega</b><p>Comparte las dos fichas de diseño con Alexis, Pablo, Marta y Laura. Acordad valores provisionales para empezar.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="adrian" aria-live="polite"></output></div><progress max="5" value="0" data-progress="adrian" aria-label="Obligatorias de Adrián"></progress>
+<label><input type="checkbox" data-mark="adrian-o1" autocomplete="off"><span><b>1. </b>Define para cada jefe la salud, fases, transiciones, patrones, avisos, daño, frecuencia, sprites, sonido y criterios de aceptación.</span></label><label><input type="checkbox" data-mark="adrian-o2" autocomplete="off"><span><b>2. </b>Escribe la introducción, el contexto cultural de los tres combates y el desenlace. Envía los textos a Laura y Jaume.</span></label><label><input type="checkbox" data-mark="adrian-o3" autocomplete="off"><span><b>3. </b>Inventaría el audio existente. Comprueba las licencias y elige las pistas y los efectos que faltan.</span></label><label><input type="checkbox" data-mark="adrian-o4" autocomplete="off"><span><b>4. </b>Acuerda con Erik cómo integrar el sonido común. Comprueba que se oyen música, avisos, impactos, victoria y derrota.</span></label><label><input type="checkbox" data-mark="adrian-o5" autocomplete="off"><span><b>5. </b>Prueba la dificultad progresiva de los tres niveles. Ajusta parámetros con los programadores y registra las observaciones.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="adrian-c1" autocomplete="off"><span>Las dos fichas están compartidas, los textos listos y las fuentes culturales identificadas.</span></label><label><input type="checkbox" data-mark="adrian-c2" autocomplete="off"><span>El sonido se reproduce en el juego, las licencias están registradas y la dificultad se ajustó tras las pruebas.</span></label></div>
+<details class="contract"><summary>Acuerdo adicional · Contrato de eventos</summary><p>La segunda página de la ficha de Adrián pide acordar con Alexis, Pablo y Jaume una tabla en <code>docs/CONTRATO_EVENTOS.md</code>. Coordinadla con Erik. Incluid variables globales, de escena y objeto, grupos, objetos, estados, funciones y eventos reutilizables. Indicad responsables, quién lee o escribe, valores iniciales y condiciones de reinicio. Es un acuerdo pendiente.</p></details>
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="adrian-r1" autocomplete="off"><span>Prepara con Laura el contenido y las ilustraciones de fichas culturales desbloqueables.</span></label><label><input type="checkbox" data-mark="adrian-r2" autocomplete="off"><span>Diseña la puntuación en papel. Espera la aprobación antes de añadirla al juego.</span></label><label><input type="checkbox" data-mark="adrian-r3" autocomplete="off"><span>Documenta propuestas para futuros jefes sin implementarlas todavía.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-marta">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-marta">Diagrama de Marta →</a></div>
+<div class="overline">Navidad · Marta</div>
+<h1 tabindex="-1">Diseño y animación de los dos jefes</h1>
+<p class="who"><b>Marta</b> · Arte y diseño &nbsp; <code>art/personajes-marta</code></p>
+<div class="start"><b>Primera entrega</b><p>Entrega dos conceptos visuales. Acuerda tamaño, origen, poses y máscaras de colisión con Alexis y Pablo.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="marta" aria-live="polite"></output></div><progress max="5" value="0" data-progress="marta" aria-label="Obligatorias de Marta"></progress>
+<label><input type="checkbox" data-mark="marta-o1" autocomplete="off"><span><b>1. </b>Define la apariencia original de los dos jefes según el estilo de Laura y entrega sprites estáticos provisionales.</span></label><label><input type="checkbox" data-mark="marta-o2" autocomplete="off"><span><b>2. </b>Especifica poses de preparación, ataque y transición de fase a partir de las fichas de Adrián.</span></label><label><input type="checkbox" data-mark="marta-o3" autocomplete="off"><span><b>3. </b>Crea sprites y animaciones de reposo, preparación, ataque, daño o cambio de fase y derrota.</span></label><label><input type="checkbox" data-mark="marta-o4" autocomplete="off"><span><b>4. </b>Entrega los recursos a escala, con origen coherente en todos los fotogramas y las rutas y nombres acordados. Ayuda a integrarlos.</span></label><label><input type="checkbox" data-mark="marta-o5" autocomplete="off"><span><b>5. </b>Revisa las animaciones en combate y corrige problemas de silueta, avisos y colisiones.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="marta-c1" autocomplete="off"><span>Los jefes se distinguen. Los sprites y animaciones funcionan y los avisos y cambios de fase son visibles.</span></label><label><input type="checkbox" data-mark="marta-c2" autocomplete="off"><span>Los archivos están ordenados y es posible sustituir los provisionales sin rehacer colisiones.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="marta-r1" autocomplete="off"><span>Mejora las animaciones del primer jefe o de la protagonista donde haya fallos.</span></label><label><input type="checkbox" data-mark="marta-r2" autocomplete="off"><span>Acuerda con Laura qué recursos ambientales o fotogramas puede preparar manteniendo el estilo.</span></label><label><input type="checkbox" data-mark="marta-r3" autocomplete="off"><span>Haz bocetos de otros jefes únicamente después de validar las dos entregas.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-laura">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-laura">Diagrama de Laura →</a></div>
+<div class="overline">Navidad · Laura</div>
+<h1 tabindex="-1">Escenarios, menús e ilustraciones</h1>
+<p class="who"><b>Laura</b> · Arte y pruebas visuales &nbsp; <code>art/escenarios-laura</code></p>
+<div class="start"><b>Primera entrega</b><p>Inventaría los recursos y prepara los bocetos de los dos escenarios. Aprovecha primero los fondos de Mascletà existentes.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="laura" aria-live="polite"></output></div><progress max="5" value="0" data-progress="laura" aria-label="Obligatorias de Laura"></progress>
+<label><input type="checkbox" data-mark="laura-o1" autocomplete="off"><span><b>1. </b>Revisa assets/escenarios. Define los fondos, capas, suelo y decoración de ambos combates. Entrega los bocetos y la paleta.</span></label><label><input type="checkbox" data-mark="laura-o2" autocomplete="off"><span><b>2. </b>Diseña el fondo del menú y las tarjetas de selección. Acuerda dimensiones y estados con Jaume.</span></label><label><input type="checkbox" data-mark="laura-o3" autocomplete="off"><span><b>3. </b>Entrega el escenario de Mascletà adaptado y el de Fase 3 completo. Exporta las capas e identifica cada recurso.</span></label><label><input type="checkbox" data-mark="laura-o4" autocomplete="off"><span><b>4. </b>Crea las ilustraciones de introducción, desenlace y contenido cultural a partir de los textos de Adrián.</span></label><label><input type="checkbox" data-mark="laura-o5" autocomplete="off"><span><b>5. </b>Revisa la legibilidad de los proyectiles, el contraste, la coherencia, las colisiones visuales y la optimización. Registra las incidencias.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="laura-c1" autocomplete="off"><span>Los dos escenarios se diferencian y son legibles. Las capas, la paleta, los nombres y las rutas están acordados.</span></label><label><input type="checkbox" data-mark="laura-c2" autocomplete="off"><span>Jaume y Adrián han recibido menús e ilustraciones. Has registrado las incidencias de la revisión visual.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="laura-r1" autocomplete="off"><span>Anima banderas, humo o luces sin interferir con los ataques.</span></label><label><input type="checkbox" data-mark="laura-r2" autocomplete="off"><span>Apoya a Marta con sprites acordados y optimiza recursos con Jaume y Marta sin romper referencias.</span></label><label><input type="checkbox" data-mark="laura-r3" autocomplete="off"><span>Tras la validación, crea un boceto del mapa de Valencia o una biblioteca gráfica reutilizable. Deja el mapa sin implementar.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-jaume">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-jaume">Diagrama de Jaume →</a></div>
+<div class="overline">Navidad · Jaume</div>
+<h1 tabindex="-1">Interfaz, menús y efectos de combate</h1>
+<p class="who"><b>Jaume</b> · Arte y programación &nbsp; <code>ui/interfaz-jaume</code></p>
+<div class="start"><b>Primera entrega</b><p>Acuerda con Alexis y Pablo de dónde se lee la salud. Prepara con Laura un boceto del menú y de la selección de nivel.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="jaume" aria-live="polite"></output></div><progress max="5" value="0" data-progress="jaume" aria-label="Obligatorias de Jaume"></progress>
+<label><input type="checkbox" data-mark="jaume-o1" autocomplete="off"><span><b>1. </b>Revisa Eventos_Interfaz. Desvincula la barra de salud y los efectos comunes de cualquier jefe concreto.</span></label><label><input type="checkbox" data-mark="jaume-o2" autocomplete="off"><span><b>2. </b>Acuerda con Laura el menú, el formato de las tarjetas y sus estados de bloqueo y desbloqueo.</span></label><label><input type="checkbox" data-mark="jaume-o3" autocomplete="off"><span><b>3. </b>Implementa el menú, la selección y la interfaz común. Coordina con Erik la navegación, las escenas y la progresión.</span></label><label><input type="checkbox" data-mark="jaume-o4" autocomplete="off"><span><b>4. </b>Crea recursos de proyectiles, efectos y avisos de ataque visibles, y las pantallas de introducción y final.</span></label><label><input type="checkbox" data-mark="jaume-o5" autocomplete="off"><span><b>5. </b>Prueba el HUD con los tres jefes. Comprueba que se actualiza la salud y que los botones y las transiciones funcionan.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="jaume-c1" autocomplete="off"><span>La interfaz muestra la salud real en los tres niveles y se puede navegar sin que los efectos oculten peligros.</span></label><label><input type="checkbox" data-mark="jaume-c2" autocomplete="off"><span>Has probado botones y pantallas. Los recursos gráficos y la PR están listos para integración.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="jaume-r1" autocomplete="off"><span>Prepara una pausa si la navegación funciona y Erik lo aprueba.</span></label><label><input type="checkbox" data-mark="jaume-r2" autocomplete="off"><span>Pule partículas y transiciones. Revisa su legibilidad con Laura.</span></label><label><input type="checkbox" data-mark="jaume-r3" autocomplete="off"><span>Añade volumen u opciones de accesibilidad sencillas con aprobación previa.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-alexis">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-alexis">Diagrama de Alexis →</a></div>
+<div class="overline">Navidad · Alexis</div>
+<h1 tabindex="-1">Protagonista reutilizable y jefe 2</h1>
+<p class="who"><b>Alexis</b> · Programación y pruebas &nbsp; <code>feat/protagonista-alexis</code></p>
+<div class="start"><b>Primera entrega</b><p>Demuestra que la protagonista funciona en una segunda escena de prueba con grupos de enemigos y daño, sin depender del primer jefe.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="alexis" aria-live="polite"></output></div><progress max="5" value="0" data-progress="alexis" aria-label="Obligatorias de Alexis"></progress>
+<label><input type="checkbox" data-mark="alexis-o1" autocomplete="off"><span><b>1. </b>Revisa Eventos_Protagonista. Acuerda los grupos y el daño con Pablo. Conserva movimiento, salto, disparo y dash.</span></label><label><input type="checkbox" data-mark="alexis-o2" autocomplete="off"><span><b>2. </b>Unifica la salud del jugador con Jaume. Verifica la invulnerabilidad, los controles y las colisiones en una segunda escena.</span></label><label><input type="checkbox" data-mark="alexis-o3" autocomplete="off"><span><b>3. </b>Crea un prototipo separado de Mascletà que reciba daño y lance un ataque con aviso.</span></label><label><input type="checkbox" data-mark="alexis-o4" autocomplete="off"><span><b>4. </b>Implementa las 2 fases y los 3 ataques acordados. Integra los sprites de Marta.</span></label><label><input type="checkbox" data-mark="alexis-o5" autocomplete="off"><span><b>5. </b>Ajusta la dificultad con Adrián, prueba los ataques de Pablo y corrige tus propios fallos.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="alexis-c1" autocomplete="off"><span>La misma lógica de la protagonista funciona en los tres niveles y el HUD muestra la salud real.</span></label><label><input type="checkbox" data-mark="alexis-c2" autocomplete="off"><span>Se puede ganar y perder contra Mascletà. Los ataques se anticipan, la fase cambia y el reinicio funciona.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="alexis-r1" autocomplete="off"><span>Pule los controles y el dash sin añadir mecánicas que afecten a todos los niveles.</span></label><label><input type="checkbox" data-mark="alexis-r2" autocomplete="off"><span>Prueba los tres combates y registra errores reproducibles.</span></label><label><input type="checkbox" data-mark="alexis-r3" autocomplete="off"><span>Propón mejoras de accesibilidad o movimiento solo con autorización.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-pablo">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-pablo">Diagrama de Pablo →</a></div>
+<div class="overline">Navidad · Pablo</div>
+<h1 tabindex="-1">Jefe 3 y sistemas comunes de enemigos</h1>
+<p class="who"><b>Pablo</b> · Programación y diseño &nbsp; <code>feat/jefe-pablo</code></p>
+<div class="start"><b>Primera entrega</b><p>Identifica la lógica reutilizable en Eventos_Jefe y acuerda con Alexis el modelo de salud y los grupos comunes.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="pablo" aria-live="polite"></output></div><progress max="5" value="0" data-progress="pablo" aria-label="Obligatorias de Pablo"></progress>
+<label><input type="checkbox" data-mark="pablo-o1" autocomplete="off"><span><b>1. </b>Unifica la salud del jefe para evitar contradicciones entre variables de escena y de objeto. Revisa impacto, daño y eliminación de proyectiles.</span></label><label><input type="checkbox" data-mark="pablo-o2" autocomplete="off"><span><b>2. </b>Acuerda grupos de enemigos y proyectiles con Alexis y valores con Jaume. Mantén funcional el primer jefe.</span></label><label><input type="checkbox" data-mark="pablo-o3" autocomplete="off"><span><b>3. </b>Crea en una hoja específica un prototipo del jefe Fase 3 con salud y un ataque anunciado.</span></label><label><input type="checkbox" data-mark="pablo-o4" autocomplete="off"><span><b>4. </b>Implementa de 2 a 3 fases y de 3 a 4 patrones acordados. Reutiliza los que funcionen, integra las animaciones de Marta y la derrota.</span></label><label><input type="checkbox" data-mark="pablo-o5" autocomplete="off"><span><b>5. </b>Prueba el equilibrio con Adrián, revisa el jefe 2 de Alexis y corrige tus propios fallos.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="pablo-c1" autocomplete="off"><span>La salud es coherente, el primer jefe sigue funcionando y los patrones reutilizables están documentados.</span></label><label><input type="checkbox" data-mark="pablo-c2" autocomplete="off"><span>El jefe Fase 3 se puede vencer y perder. Las fases y los avisos se distinguen, y no quedan proyectiles al reiniciar.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="pablo-r1" autocomplete="off"><span>Parametriza la frecuencia, la velocidad y el daño de los patrones para otros jefes.</span></label><label><input type="checkbox" data-mark="pablo-r2" autocomplete="off"><span>Comprueba que se detienen los ataques fuera del estado de juego activo.</span></label><label><input type="checkbox" data-mark="pablo-r3" autocomplete="off"><span>Crea una biblioteca de patrones solo si ya funcionan los tres combates.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article><article class="sheet work" id="tareas-erik">
+<div class="switcher"><a href="#tareas">‹ Todas las fichas</a><a href="#dependencias-erik">Diagrama de Erik →</a></div>
+<div class="overline">Navidad · Erik</div>
+<h1 tabindex="-1">Arquitectura, seguridad y progresión</h1>
+<p class="who"><b>Erik</b> · Integración, QA y programación &nbsp; <code>qa/integracion-erik</code></p>
+<div class="start"><b>Primera entrega</b><p>Conserva el piloto y revisa las ramas y PR pendientes. Demuestra que se sincroniza sin perder trabajo antes de editar en paralelo.</p></div>
+<div class="panel todo"><div class="check-title"><h2>Tareas en orden</h2><output data-for="erik" aria-live="polite"></output></div><progress max="5" value="0" data-progress="erik" aria-label="Obligatorias de Erik"></progress>
+<label><input type="checkbox" data-mark="erik-o1" autocomplete="off"><span><b>1. </b>Revisa sync-branches.yml y las órdenes de Abrir_Proyecto de Windows y Linux. Identifica las que puedan sustituir o descartar trabajo.</span></label><label><input type="checkbox" data-mark="erik-o2" autocomplete="off"><span><b>2. </b>Prepara un respaldo o etiqueta recuperable del piloto. Prueba dos ramas con cambios propios, conflicto y recuperación. Documenta el procedimiento.</span></label><label><input type="checkbox" data-mark="erik-o3" autocomplete="off"><span><b>3. </b>Prepara las escenas de los niveles 2 y 3 y los menús. Registra hojas y diseños externos. Acordad variables, grupos y responsables de archivos compartidos.</span></label><label><input type="checkbox" data-mark="erik-o4" autocomplete="off"><span><b>4. </b>Implementa progresión, desbloqueos y navegación. Revisa el inicio, la victoria, la derrota y el reinicio completo.</span></label><label><input type="checkbox" data-mark="erik-o5" autocomplete="off"><span><b>5. </b>Revisa las PR, integra las versiones y coordina las pruebas. Comprueba la exportación y tres combates consecutivos.</span></label></div>
+<div class="panel todo done"><h2>¿Está terminado?</h2><label><input type="checkbox" data-mark="erik-c1" autocomplete="off"><span>La prueba Git conserva commits y contenido pendiente. Existe una versión recuperable del piloto.</span></label><label><input type="checkbox" data-mark="erik-c2" autocomplete="off"><span>Los tres niveles están conectados, el reinicio restaura vidas, jefe y temporizadores, la exportación funciona y hay un registro de pruebas.</span></label></div>
+
+<details class="reserve"><summary>Si terminas antes · 3 tareas de reserva</summary><label><input type="checkbox" data-mark="erik-r1" autocomplete="off"><span>Si hay tiempo, guarda el progreso y comprueba el arranque en equipos distintos.</span></label><label><input type="checkbox" data-mark="erik-r2" autocomplete="off"><span>Prepara una plantilla de nivel reutilizable y automatiza comprobaciones no destructivas.</span></label><label><input type="checkbox" data-mark="erik-r3" autocomplete="off"><span>Asigna cada error a su responsable para que pueda corregirlo.</span></label></details>
+<p class="note">Informa por WhatsApp. Registra la PR o el recurso entregado y las incidencias. Si te bloqueas, avisa y adelanta una tarea independiente.</p>
+<p class="local mini">Las marcas son personales. No se envían a GitHub ni al equipo.</p></article></section>
+<section id="dependencias"><article class="index" id="lista-dependencias"><div class="overline">Equipo · Navidad</div><h1 tabindex="-1">Cómo se conectan las entregas</h1><p class="lead">Este recorrido es una propuesta de coordinación. El diseño, el arte y los prototipos pueden avanzar en paralelo.</p><div class="phases"><div class="phase"><strong>1</strong><div><b>Conservar el piloto</b><p>Verificar Git, el respaldo y la recuperación antes de editar en paralelo.</p><small><a href="#tareas-erik">Erik</a></small></div></div><div class="phase"><strong>2</strong><div><b>Acordar cómo encajan las piezas</b><p>Cruzar las fichas de combate con las escenas, la salud, el daño y los grupos comunes.</p><small><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-erik">Erik</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-jaume">Jaume</a></small></div></div><div class="phase"><strong>3</strong><div><b>Preparar y conectar los dos combates</b><p>Probar con imágenes provisionales. Incorporar jefes, escenarios, menús, efectos y sonido.</p><small><a href="#tareas-marta">Marta</a>, <a href="#tareas-laura">Laura</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-jaume">Jaume</a>, <a href="#tareas-adrian">Adrián</a></small></div></div><div class="phase"><strong>4</strong><div><b>Probar los tres niveles</b><p>Revisar la progresión, el reinicio y la legibilidad. Integrar las PR y probar la exportación.</p><small><a href="#tareas-erik">Erik</a>, <a href="#tareas-adrian">Adrián</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-laura">Laura</a>, <a href="#tareas-marta">Marta</a>, <a href="#tareas-jaume">Jaume</a></small></div></div></div><h2>Diagrama por persona</h2>
+<div class="picklist"><a class="pick" href="#dependencias-adrian"><span>AD</span><div><b>Adrián</b><small>Diseño de combates, narrativa y sonido</small></div><em data-for="adrian">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-marta"><span>MA</span><div><b>Marta</b><small>Diseño y animación de los dos jefes</small></div><em data-for="marta">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-laura"><span>LA</span><div><b>Laura</b><small>Escenarios, menús e ilustraciones</small></div><em data-for="laura">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-jaume"><span>JA</span><div><b>Jaume</b><small>Interfaz, menús y efectos de combate</small></div><em data-for="jaume">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-alexis"><span>AL</span><div><b>Alexis</b><small>Protagonista reutilizable y jefe 2</small></div><em data-for="alexis">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-pablo"><span>PA</span><div><b>Pablo</b><small>Jefe 3 y sistemas comunes de enemigos</small></div><em data-for="pablo">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="pick" href="#dependencias-erik"><span>ER</span><div><b>Erik</b><small>Arquitectura, seguridad y progresión</small></div><em data-for="erik">Ver</em><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<p class="local mini">Estas marcas son personales. El progreso de tus compañeros no se consulta.</p>
+<noscript><p>Con JavaScript desactivado se muestran todas las fichas y los diagramas seguidos. Las marcas no se guardan.</p></noscript></article><article class="sheet chart" id="dependencias-adrian">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-adrian">Ficha de Adrián →</a></div>
+<div class="overline">Navidad · Adrián</div>
+<h1 tabindex="-1">Dependencias de Adrián</h1>
+<p class="lead">Diseño de combates, narrativa y sonido. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Estado de los combates</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-adrian" title="Abrir la ficha de Adrián"><small data-step="adrian-o1">Tarea 1</small><b>Fichas de los dos jefes</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-marta">Marta</a>, <a href="#tareas-laura">Laura</a></b><span>Valores y avisos acordados</span></div></div><div class="route"><div class="node"><b><a href="#tareas-laura">Laura</a>, <a href="#tareas-jaume">Jaume</a></b><span>Formato de ilustraciones y pantallas</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-adrian" title="Abrir la ficha de Adrián"><small data-step="adrian-o2">Tarea 2</small><b>Narrativa</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-laura">Laura</a>, <a href="#tareas-jaume">Jaume</a></b><span>Introducción, contexto y final</span></div></div><div class="route"><div class="node"><b>Inventario</b><span>Archivos de audio y licencias</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-adrian" title="Abrir la ficha de Adrián"><small data-step="adrian-o3">Tarea 3</small><b>Selección de audio</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-erik">Erik</a></b><span>Lista de pistas y permisos</span></div></div><div class="route"><div class="node"><b><a href="#tareas-erik">Erik</a></b><span>Acuerdo de integración</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-adrian" title="Abrir la ficha de Adrián"><small data-step="adrian-o4">Tarea 4</small><b>Sonido común</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Señales y efectos en el juego</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Tres combates jugables</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-adrian" title="Abrir la ficha de Adrián"><small data-step="adrian-o5">Tarea 5</small><b>Equilibrio</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Ajustes y resultados de pruebas</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-marta">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-marta">Ficha de Marta →</a></div>
+<div class="overline">Navidad · Marta</div>
+<h1 tabindex="-1">Dependencias de Marta</h1>
+<p class="lead">Diseño y animación de los dos jefes. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-laura">Laura</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Estilo, tamaño y colisiones</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-marta" title="Abrir la ficha de Marta"><small data-step="marta-o1">Tarea 1</small><b>Conceptos visuales</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Sprites provisionales</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a></b><span>Fichas y tiempos de ataques</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-marta" title="Abrir la ficha de Marta"><small data-step="marta-o2">Tarea 2</small><b>Poses y señales</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Preparación y transición</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Ritmos y máscaras acordados</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-marta" title="Abrir la ficha de Marta"><small data-step="marta-o3">Tarea 3</small><b>Animaciones</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a></b><span>Estilo y tiempos de efectos</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Origen y rutas de cada jefe</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-marta" title="Abrir la ficha de Marta"><small data-step="marta-o4">Tarea 4</small><b>Entrega de sprites</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Recursos para ambos combates</span></div></div><div class="route"><div class="node"><b><a href="#tareas-laura">Laura</a>, <a href="#tareas-jaume">Jaume</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Pruebas visuales en combate</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-marta" title="Abrir la ficha de Marta"><small data-step="marta-o5">Tarea 5</small><b>Revisión final</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Correcciones e incidencias</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-laura">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-laura">Ficha de Laura →</a></div>
+<div class="overline">Navidad · Laura</div>
+<h1 tabindex="-1">Dependencias de Laura</h1>
+<p class="lead">Escenarios, menús e ilustraciones. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-marta">Marta</a></b><span>Ambientación y escala de jefes</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-laura" title="Abrir la ficha de Laura"><small data-step="laura-o1">Tarea 1</small><b>Bocetos y paleta</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-marta">Marta</a>, <a href="#tareas-erik">Erik</a></b><span>Estilo y capas acordadas</span></div></div><div class="route"><div class="node"><b><a href="#tareas-jaume">Jaume</a></b><span>Formatos y estados de selección</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-laura" title="Abrir la ficha de Laura"><small data-step="laura-o2">Tarea 2</small><b>Fondo y tarjetas</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a></b><span>Menú y tarjetas de nivel</span></div></div><div class="route"><div class="node"><b><a href="#tareas-erik">Erik</a>, <a href="#tareas-marta">Marta</a></b><span>Escenas y tamaños</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-laura" title="Abrir la ficha de Laura"><small data-step="laura-o3">Tarea 3</small><b>Dos escenarios</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Capas de Mascletà y Fase 3</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a></b><span>Textos y contexto cultural</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-laura" title="Abrir la ficha de Laura"><small data-step="laura-o4">Tarea 4</small><b>Ilustraciones</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-jaume">Jaume</a></b><span>Introducción y desenlace</span></div></div><div class="route"><div class="node"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-marta">Marta</a></b><span>Efectos y sprites en combate</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-laura" title="Abrir la ficha de Laura"><small data-step="laura-o5">Tarea 5</small><b>Pruebas visuales</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-erik">Erik</a>, <a href="#tareas-jaume">Jaume</a>, <a href="#tareas-marta">Marta</a></b><span>Incidencias de legibilidad</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-jaume">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-jaume">Ficha de Jaume →</a></div>
+<div class="overline">Navidad · Jaume</div>
+<h1 tabindex="-1">Dependencias de Jaume</h1>
+<p class="lead">Interfaz, menús y efectos de combate. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>Salud de protagonista y jefes</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-jaume" title="Abrir la ficha de Jaume"><small data-step="jaume-o1">Tarea 1</small><b>Barra de salud común</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a></b><span>HUD para probar en combate</span></div></div><div class="route"><div class="node"><b><a href="#tareas-laura">Laura</a></b><span>Fondos, tarjetas y formatos</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-jaume" title="Abrir la ficha de Jaume"><small data-step="jaume-o2">Tarea 2</small><b>Diseño de selección</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-laura">Laura</a>, <a href="#tareas-erik">Erik</a></b><span>Estados visuales de los niveles</span></div></div><div class="route"><div class="node"><b><a href="#tareas-erik">Erik</a></b><span>Estados, escenas y desbloqueos</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-jaume" title="Abrir la ficha de Jaume"><small data-step="jaume-o3">Tarea 3</small><b>Menú y navegación</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-erik">Erik</a></b><span>Pantallas y botones conectados</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-laura">Laura</a>, <a href="#tareas-marta">Marta</a></b><span>Textos, ilustraciones y poses</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-jaume" title="Abrir la ficha de Jaume"><small data-step="jaume-o4">Tarea 4</small><b>Avisos y pantallas</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Proyectiles, efectos y final</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Tres combates jugables</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-jaume" title="Abrir la ficha de Jaume"><small data-step="jaume-o5">Tarea 5</small><b>Prueba de interfaz</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-erik">Erik</a>, <a href="#tareas-laura">Laura</a></b><span>PR y revisión de legibilidad</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-alexis">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-alexis">Ficha de Alexis →</a></div>
+<div class="overline">Navidad · Alexis</div>
+<h1 tabindex="-1">Dependencias de Alexis</h1>
+<p class="lead">Protagonista reutilizable y jefe 2. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-erik">Erik</a>, <a href="#tareas-pablo">Pablo</a></b><span>Escena base, contrato y grupos</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-alexis" title="Abrir la ficha de Alexis"><small data-step="alexis-o1">Tarea 1</small><b>Protagonista común</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Daño por grupos y controles</span></div></div><div class="route"><div class="node"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-erik">Erik</a></b><span>Fuente de salud y escena de prueba</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-alexis" title="Abrir la ficha de Alexis"><small data-step="alexis-o2">Tarea 2</small><b>Salud y colisiones</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a></b><span>Datos para el HUD</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-marta">Marta</a></b><span>Ficha de Mascletà, sprite y máscara</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-alexis" title="Abrir la ficha de Alexis"><small data-step="alexis-o3">Tarea 3</small><b>Prototipo del jefe 2</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-marta">Marta</a></b><span>Prueba de aviso y daño</span></div></div><div class="route"><div class="node"><b><a href="#tareas-marta">Marta</a>, <a href="#tareas-adrian">Adrián</a></b><span>Animaciones y ataques acordados</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-alexis" title="Abrir la ficha de Alexis"><small data-step="alexis-o4">Tarea 4</small><b>2 fases y 3 ataques</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-pablo">Pablo</a>, <a href="#tareas-erik">Erik</a></b><span>Combate listo para revisión</span></div></div><div class="route"><div class="node"><b><a href="#tareas-pablo">Pablo</a>, <a href="#tareas-adrian">Adrián</a></b><span>Jefe 3 y criterios de dificultad</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-alexis" title="Abrir la ficha de Alexis"><small data-step="alexis-o5">Tarea 5</small><b>Pruebas cruzadas</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-pablo">Pablo</a>, <a href="#tareas-adrian">Adrián</a>, <a href="#tareas-erik">Erik</a></b><span>Incidencias y correcciones</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-pablo">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-pablo">Ficha de Pablo →</a></div>
+<div class="overline">Navidad · Pablo</div>
+<h1 tabindex="-1">Dependencias de Pablo</h1>
+<p class="lead">Jefe 3 y sistemas comunes de enemigos. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-erik">Erik</a></b><span>Contrato de daño y estados</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-pablo" title="Abrir la ficha de Pablo"><small data-step="pablo-o1">Tarea 1</small><b>Salud del jefe</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-alexis">Alexis</a></b><span>Una fuente de salud</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-jaume">Jaume</a></b><span>Grupos, proyectiles y valores</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-pablo" title="Abrir la ficha de Pablo"><small data-step="pablo-o2">Tarea 2</small><b>Reglas comunes</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-jaume">Jaume</a></b><span>Grupos y eliminación de disparos</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-erik">Erik</a></b><span>Ficha y escena de Fase 3</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-pablo" title="Abrir la ficha de Pablo"><small data-step="pablo-o3">Tarea 3</small><b>Prototipo del jefe 3</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-marta">Marta</a>, <a href="#tareas-jaume">Jaume</a></b><span>Prueba de ataque y aviso</span></div></div><div class="route"><div class="node"><b><a href="#tareas-marta">Marta</a>, <a href="#tareas-jaume">Jaume</a></b><span>Sprites, avisos y efectos</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-pablo" title="Abrir la ficha de Pablo"><small data-step="pablo-o4">Tarea 4</small><b>Fases y patrones</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-erik">Erik</a></b><span>Combate y derrota integrados</span></div></div><div class="route"><div class="node"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-alexis">Alexis</a></b><span>Dificultad y jefe 2</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-pablo" title="Abrir la ficha de Pablo"><small data-step="pablo-o5">Tarea 5</small><b>Pruebas cruzadas</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-adrian">Adrián</a>, <a href="#tareas-alexis">Alexis</a>, <a href="#tareas-erik">Erik</a></b><span>Balance e incidencias</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article><article class="sheet chart" id="dependencias-erik">
+<div class="switcher"><a href="#dependencias">‹ Mapa del equipo</a><a href="#tareas-erik">Ficha de Erik →</a></div>
+<div class="overline">Navidad · Erik</div>
+<h1 tabindex="-1">Dependencias de Erik</h1>
+<p class="lead">Arquitectura, seguridad y progresión. Pulsa un nombre para abrir su ficha.</p>
+<div class="labels"><b>Qué necesitas</b><b>Tu tarea</b><b>Qué compartes</b></div>
+<div class="route"><div class="node"><b>Piloto</b><span>Ramas, PR, scripts y workflow</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-erik" title="Abrir la ficha de Erik"><small data-step="erik-o1">Tarea 1</small><b>Revisión de Git</b></a><i aria-hidden="true">→</i><div class="node out"><b>Todo el equipo</b><span>Riesgos y flujo acordado</span></div></div><div class="route"><div class="node"><b>Prueba local</b><span>Dos ramas con trabajo propio</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-erik" title="Abrir la ficha de Erik"><small data-step="erik-o2">Tarea 2</small><b>Respaldo y recuperación</b></a><i aria-hidden="true">→</i><div class="node out"><b>Todo el equipo</b><span>Procedimiento probado</span></div></div><div class="route"><div class="node"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-jaume">Jaume</a></b><span>Salud, grupos y estados</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-erik" title="Abrir la ficha de Erik"><small data-step="erik-o3">Tarea 3</small><b>Escenas y contrato</b></a><i aria-hidden="true">→</i><div class="node out"><b>Todo el equipo</b><span>Base de niveles y responsables</span></div></div><div class="route"><div class="node"><b><a href="#tareas-jaume">Jaume</a>, <a href="#tareas-adrian">Adrián</a></b><span>Menús, audio, progresión y final</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-erik" title="Abrir la ficha de Erik"><small data-step="erik-o4">Tarea 4</small><b>Navegación</b></a><i aria-hidden="true">→</i><div class="node out"><b><a href="#tareas-alexis">Alexis</a>, <a href="#tareas-pablo">Pablo</a>, <a href="#tareas-jaume">Jaume</a></b><span>Desbloqueos y reinicio</span></div></div><div class="route"><div class="node"><b>Todo el equipo</b><span>PR, recursos e incidencias</span></div><i aria-hidden="true">→</i><a class="node mid" href="#tareas-erik" title="Abrir la ficha de Erik"><small data-step="erik-o5">Tarea 5</small><b>Integración y QA</b></a><i aria-hidden="true">→</i><div class="node out"><b>Todo el equipo</b><span>Exportación y registro de pruebas</span></div></div>
+<div class="panel note"><b>Cómo leer las flechas</b><p>Cada fila relaciona un acuerdo o recurso con una tarea y su entrega. El reparto por tarea es una propuesta basada en las fichas. Confirmadlo entre vosotros. Podéis avanzar con recursos provisionales y tareas independientes.</p></div></article></section>
+<section id="primeros">
+<div class="overline">Configuración · Windows y Ubuntu</div>
+<h1 tabindex="-1">Primer acceso</h1>
+<p class="lead">Usa Fallera Studio Oficial y tu propia cuenta de GitHub. Conserva aparte cualquier copia del repositorio de pruebas.</p>
+<ol class="steps">
+<li><div><h3>Prepara el equipo</h3><p>Abre <b>Configuración</b> en Fallera. Comprueba Git y GDevelop 5. En Windows se usa Git Credential Manager y en Ubuntu, GitHub CLI. Si ya tienes GDevelop, elige el ejecutable correcto.</p></div></li>
+<li><div><h3>Inicia sesión con GitHub</h3><p>Autoriza la cuenta que tiene acceso a <code>erikcitoo/Videojuego</code>. Elige <a href="#tarea">tu nombre y rama</a> en Fallera. El correo de tus commits y la cuenta con permiso de escritura son datos distintos.</p></div></li>
+<li><div><h3>Selecciona tu carpeta</h3><p>Elige una carpeta nueva para clonar o tu copia oficial existente. Confirma la rama, la cuenta y la ubicación. Si ya hay trabajo en otra copia, guárdalo y consulta con Erik antes de trasladarlo.</p></div></li>
+<li><div><h3>Abre el proyecto desde Fallera</h3><p>Entra en <b>Inicio</b> y pulsa <b>Abrir GDevelop</b>. Mantén Fallera abierto durante la sesión. Deja de usar los accesos antiguos «Abrir Videojuego» y «Subir Cambios» en esa misma carpeta.</p></div></li>
+</ol>
+<details><summary>¿Cómo recibo las próximas versiones de Fallera?</summary><p>Con el equipo vinculado, revisa el permiso de actualizaciones en Configuración. Cuando la aplicación indique que está preparada la actualización, guarda y cierra GDevelop y vuelve a abrir Fallera. Las actualizaciones del programa y los cambios del videojuego se revisan por separado.</p></details>
+</section>
+<section id="zoom">
+<div class="overline">GDevelop 5 · Lectura</div>
+<h1 tabindex="-1">Zoom de la hoja de eventos</h1>
+<p class="lead">La configuración nueva del proyecto deja de imponer un tamaño al iniciar el editor. Si tu equipo ya tenía el texto muy grande, ajústalo una vez en GDevelop.</p>
+<ol class="steps">
+<li><div><h3>Abre una hoja de eventos</h3><p>Por ejemplo, abre <b>Eventos_Jefe</b>. Coloca el puntero sobre la lista de condiciones y acciones. En la escena, la rueda cambia la vista del escenario.</p></div></li>
+<li><div><h3>Ajusta el tamaño</h3><p>Mantén pulsado <kbd>Ctrl</kbd> y mueve la rueda hacia abajo para reducir o hacia arriba para ampliar. También puedes buscar el tamaño del texto de eventos en las preferencias de GDevelop si tu versión lo ofrece.</p></div></li>
+<li><div><h3>Comprueba la próxima apertura</h3><p>Guarda tu trabajo, cierra GDevelop y vuelve a abrirlo desde Fallera. Si se vuelve a ampliar, comprueba que ves el botón <b>?</b> en la copia correcta. Comunica a Erik la versión del editor y si ocurre también en otro proyecto.</p></div></li>
+</ol>
+<div class="panel"><h3>¿Ha cambiado el juego?</h3><p>La vista de los eventos es un ajuste del editor. Para corregirla, deja como están la cámara del juego, el zoom de la escena y los archivos de los diseños externos.</p></div>
+</section>
+<section id="problemas">
+<div class="overline">Ayuda · Recuperación</div>
+<h1 tabindex="-1">Resolver errores</h1>
+<p class="lead">Guarda tu trabajo antes de cerrar. Anota el archivo, la rama y el último paso que diste. Si el mismo aviso se repite, conserva tu copia y pide ayuda.</p>
+<details open><summary>La combinación se detiene o aparece «JSON inválido»</summary><p>Cancela la revisión. Si la ruta contiene <code>fallera-preview</code>, corresponde a una copia temporal. Evita modificarla o copiarla sobre tu carpeta. Revisa junto a Erik el archivo señalado, ambas versiones y <b>Proyecto → Respaldos</b>. Conserva el borrador original.</p></details>
+<details><summary>GitHub rechaza el envío</summary><p>Comprueba la red, la invitación, tu cuenta y la rama seleccionada. Revisa si quedó algún commit pendiente. Si es necesario, vuelve a iniciar sesión desde Configuración y actualiza antes de reintentar. No compartas códigos, contraseñas ni tokens.</p></details>
+<details><summary>GDevelop se cerró o la sesión sigue marcada como abierta</summary><p>Comprueba que el editor y las vistas previas estén cerrados. En Fallera utiliza <b>Ayuda → Recuperar sesión</b>. En Ubuntu, si el AppImage informa de un fallo de sandbox, revisa la reparación de GDevelop en Configuración con Erik. Mantén activas las protecciones del sistema.</p></details>
+<details><summary>El botón de ayuda no abre la guía</summary><p>En Fallera pulsa <b>Carpeta del juego</b> y abre <b>AYUDA.html</b> en tu navegador. Si aún ves la flecha, evita pulsarla. Guarda, cierra el editor y comprueba la sincronización de tu rama. El acceso desde la barra usa los scripts npm de GDevelop y requiere que el editor pueda ejecutar Node.js y npm.</p></details>
+<details><summary>¿Por qué no veo la actualización de otra persona?</summary><p>Comprueba la red y desactiva el modo local cuando quieras volver a colaborar. Pulsa <b>Actualizar</b>. Revisa la rama donde se publicó, su historial y las publicaciones opcionales. Un archivo guardado en otro PC llegará cuando se publique.</p></details>
+<div class="panel caution"><h3>Si necesitas que Erik lo revise</h3><p>Con la asistencia vinculada y los informes activos, usa <b>Ayuda → Pedir ayuda a Erik</b> en Fallera. Para consultar el registro, pulsa tres veces <b>Configuración</b>. Mantén tus respaldos y la carpeta <code>.git</code>. Si la conexión falla, contacta con Erik directamente.</p></div>
+</section>
+<div class="foot"><small>Fallera Studio · Videojuego</small><a class="next" href="#inicio"><span>Volver a la guía</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</main></div>
+<script>
+'use strict';
+const links = Array.from(document.querySelectorAll('nav a'));
+const topics = Array.from(document.querySelectorAll('main section'));
+const next = document.querySelector('.next');
+function showTopic(move) {
+  const sheet = Array.from(document.querySelectorAll('.sheet')).find(s=>'#'+s.id===location.hash);
+  const target = sheet ? '#'+sheet.parentElement.id : location.hash;
+  const idx = Math.max(0, links.findIndex(link => link.hash === target));
+  document.querySelectorAll('.sheet').forEach(s=>s.hidden=s!==sheet);
+  document.querySelectorAll('.index').forEach(s=>s.hidden=!!sheet);
+  topics.forEach((topic,i) => {
+    topic.hidden = i !== idx;
+    if (i === idx) links[i].setAttribute('aria-current', 'page');
+    else links[i].removeAttribute('aria-current');
+  });
+  const upcoming = links[(idx + 1) % links.length];
+  next.href = upcoming.hash;
+  next.querySelector('span').textContent = upcoming.textContent;
+  const heading = (sheet||topics[idx]).querySelector('h1');
+  document.title = heading.textContent + ' · Ayuda de Fallera Studio';
+  if (move) heading.focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', () => showTopic(true));
+showTopic(false);
+const checks = Array.from(document.querySelectorAll('#publicar input[type=checkbox]'));
+function checkCount() {
+  document.getElementById('count').textContent = checks.filter(c => c.checked).length + ' de ' + checks.length;
+}
+checks.forEach(c => c.addEventListener('change',checkCount));
+checkCount();
+const opened = new Set();
+window.addEventListener('beforeprint', () => document.querySelectorAll('details:not([open])').forEach(el => {opened.add(el);el.open=true;}));
+window.addEventListener('afterprint', () => {opened.forEach(el => el.open=false);opened.clear();});
+const boxes = Array.from(document.querySelectorAll('input[data-mark]'));
+const storePrefix = 'fallera.videojuego.navidad.v1.';
+let persist = true;
+function localHint(ok) {
+  persist = ok;
+  document.querySelectorAll('.local').forEach(el => {
+    el.textContent = ok
+      ? 'Progreso personal de este navegador. Las marcas no se comparten ni cambian el proyecto. El contador solo incluye las cinco tareas obligatorias.'
+      : 'Este navegador no permite guardar las marcas. El progreso solo se conserva en esta pestaña hasta recargarla.';
+  });
+}
+function refreshPlan() {
+  document.querySelectorAll('[data-progress]').forEach(bar => {
+    const key = bar.dataset.progress;
+    const total = boxes.filter(box=>box.dataset.mark.startsWith(key+'-o') && box.checked).length;
+    bar.value = total;
+    document.querySelectorAll('[data-for="'+key+'"]').forEach(label=>label.textContent=total+' de 5');
+  });
+  document.querySelectorAll('[data-step]').forEach(label => {
+    const key=label.dataset.step;
+    const checked=boxes.find(box=>box.dataset.mark===key).checked;
+    label.textContent='Tarea '+key.slice(-1)+(checked?' · ✓':'');
+    label.classList.toggle('checked',checked);
+  });
+}
+function readPlan() {
+  try {
+    boxes.forEach(box=>box.checked=localStorage.getItem(storePrefix+box.dataset.mark)==='1');
+    localHint(true);
+  } catch {localHint(false)}
+  refreshPlan();
+}
+boxes.forEach(box=>box.addEventListener('change',()=>{
+  try {
+    if(persist) {
+      if(box.checked) localStorage.setItem(storePrefix+box.dataset.mark,'1');
+      else localStorage.removeItem(storePrefix+box.dataset.mark);
+    }
+  } catch {localHint(false)}
+  refreshPlan();
+}));
+window.addEventListener('storage',e=>{if(persist && (!e.key||e.key.startsWith(storePrefix))) readPlan()});
+readPlan();
+</script>
+</body></html>
