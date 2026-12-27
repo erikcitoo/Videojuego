@@ -1,14 +1,15 @@
 # Manual del equipo · Fallera Studio Oficial
 
-Para trabajar con [erikcitoo/Videojuego](https://github.com/erikcitoo/Videojuego), instala Fallera Studio Oficial 4.0.0 para tu sistema. Las instrucciones anteriores del piloto y los PDF de instalación de la carpeta documentos quedan como referencia histórica. Los antiguos accesos de abrir y subir dejan de usarse.
+Para trabajar con [erikcitoo/Videojuego](https://github.com/erikcitoo/Videojuego), instala **Fallera Studio Oficial 4.0.2** para tu sistema. Las instrucciones anteriores del piloto y los PDF de instalación de la carpeta documentos quedan como referencia histórica. Los antiguos accesos de abrir y subir dejan de usarse.
 
 ## Primera vez
 
 1. Guarda el trabajo, cierra GDevelop y conserva aparte la carpeta de pruebas, los borradores y los respaldos. Usa una carpeta nueva para la copia oficial.
-2. En Windows abre el instalador x64 y comprueba Git, Git Credential Manager y GDevelop. En Ubuntu 24.04 amd64 extrae el ZIP, abre una terminal donde estén juntos Instalar.sh y el paquete .deb y ejecuta `bash Instalar.sh`. Abre la aplicación como usuario normal. En Ubuntu se usa GitHub CLI.
+2. En Windows abre `FalleraStudio-4.0.2-Instalador.exe` y comprueba Git, Git Credential Manager y GDevelop. En Ubuntu 24.04 amd64 extrae `FalleraStudio-Instalar-Ubuntu-4.0.2-1.zip`, abre una terminal donde estén juntos Instalar.sh y el paquete .deb y ejecuta `bash Instalar.sh`. Abre la aplicación como usuario normal. En Ubuntu se usa GitHub CLI.
 3. En **Configuración** inicia sesión con la cuenta de GitHub que tiene acceso al proyecto. Selecciona tu rama según la [tabla del equipo](../README.md) y elige una carpeta y la ruta del editor. Confirma los datos en **Preparar mi rama y entrar**. Si falta acceso, revisa la invitación y la cuenta con Erik.
 4. Si quieres el enlace automático con Erik, revisa los permisos para los avisos, las reparaciones y las actualizaciones. Puedes cambiarlos en Configuración. El panel de coordinación corresponde a Erik en Windows.
-5. Pulsa **Inicio → Abrir GDevelop**. En la barra del proyecto pulsa **?** para abrir la ayuda local. El editor necesita acceso a Node.js y npm para ejecutar el botón. También puedes pulsar **Carpeta del juego** en Fallera y abrir **AYUDA.html** directamente en tu navegador.
+5. Si aparece **Revisar actualización**, confirma tu rama y revisa los cambios de main con GDevelop cerrado. Si reconoces las modificaciones y las bajas, pulsa **Respaldar y combinar**. Si falta un recurso o ves una eliminación inesperada, cancela y avisa a Erik. Esta sincronización solo se aplica en tu PC.
+6. Pulsa **Inicio → Abrir GDevelop**. En la barra del proyecto pulsa **?** para abrir la ayuda local. El editor necesita acceso a Node.js y npm para ejecutar el botón. También puedes pulsar **Carpeta del juego** en Fallera y abrir **AYUDA.html** directamente en tu navegador.
 
 ## Cada sesión
 
