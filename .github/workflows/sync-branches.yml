@@ -1,44 +1,50 @@
-name: Sincronizar ramas del equipo con main
-
+name: Informar del estado de las ramas
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: informe-ramas
+  cancel-in-progress: true
 
 jobs:
-  sync-team-branches:
+  informe:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Descargar repositorio completo
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Igualar ramas activas con main sin reescribir historial
+      - name: Comparar sin modificar las ramas
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          for remote_branch in $(git for-each-ref --format="%(refname:short)" refs/remotes/origin); do
-            case "$remote_branch" in
-              origin|origin/main|origin/HEAD|origin/fix/*|origin/pr-*)
-                continue
-                ;;
-            esac
-
-            local_name="${remote_branch#origin/}"
-            if git merge-base --is-ancestor origin/main "$remote_branch"; then
-              echo "[AL DIA] $local_name"
-              continue
-            fi
-
-            git checkout -B "$local_name" "$remote_branch"
-            git merge --no-ff --no-commit -s ours origin/main
-            git read-tree --reset -u origin/main
-            git commit -m "Sincronizar rama con main [skip ci]"
-            git push origin "$local_name"
-            echo "[ACTUALIZADA] $local_name"
-          done
+          import json, os, subprocess
+          def read(endpoint):
+              url = "repos/" + os.environ["GITHUB_REPOSITORY"] + "/" + endpoint
+              return json.loads(subprocess.check_output(["gh", "api", url]))
+          refs = {r["ref"].removeprefix("refs/heads/"): r["object"]["sha"]
+                  for r in read("git/matching-refs/heads/")}
+          main = refs["main"]
+          team = [
+              "audio/sonido-adrian",
+              "art/personajes-marta",
+              "art/escenarios-laura",
+              "ui/interfaz-jaume",
+              "feat/protagonista-alexis",
+              "feat/jefe-pablo",
+              "qa/integracion-erik",
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
+              print("### Comparación con main · " + main[:10], file=out)
+              print("| Rama | Commits propios | Por recibir de main |\n|---|---:|---:|", file=out)
+              for branch in team:
+                  if branch not in refs:
+                      print(f"| {branch} | Rama ausente | — |", file=out)
+                      continue
+                  diff = read("compare/" + main + "..." + refs[branch])
+                  print(f"| {branch} | {diff['ahead_by']} | {diff['behind_by']} |", file=out)
+              print("\nSe cuentan commits, incluidas las fusiones. Cada persona revisa e incorpora los cambios en su copia.", file=out)

@@ -1,26 +1,68 @@
-name: Crear Pull Request Automaticamente
-
+name: Abrir PR de una rama del equipo
 on:
   push:
-    branches-ignore:
-      - main
+    branches:
+      - audio/sonido-adrian
+      - art/personajes-marta
+      - art/escenarios-laura
+      - ui/interfaz-jaume
+      - feat/protagonista-alexis
+      - feat/jefe-pablo
+      - qa/integracion-erik
 
+# Para evitar un 403, activa en Settings → Actions → General → Workflow permissions
+# la opción «Allow GitHub Actions to create and approve pull requests».
 permissions:
   contents: read
   pull-requests: write
 
-jobs:
-  crear-pr:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+concurrency:
+  group: pr-${{ github.ref }}
+  cancel-in-progress: false
 
-      - name: Abrir Pull Request hacia main si no existe
+jobs:
+  abrir:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Abrir solo si quedan diferencias y no existe otra PR
+        shell: python
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          PR_ABIERTA=$(gh pr list -R "${{ github.repository }}" --head "${{ github.ref_name }}" --base main --state open --json number --jq 'length')
-          if [ "$PR_ABIERTA" -eq "0" ]; then
-            gh pr create -R "${{ github.repository }}" --base main --head "${{ github.ref_name }}" --title "Cambios de ${{ github.ref_name }}" --body "Pull Request generada automaticamente al subir cambios desde ${{ github.ref_name }}." --assignee erikcitoo
-          fi
+          import json, os, subprocess, sys
+          repo = os.environ["GITHUB_REPOSITORY"]
+          owner = repo.split("/")[0]
+          branch = os.environ["GITHUB_REF_NAME"]
+          commit = os.environ["GITHUB_SHA"]
+          def api(path, data=None):
+              args = ["gh", "api", f"repos/{repo}/{path}"]
+              if data is not None:
+                  args += ["--method", "POST", "--input", "-"]
+              return json.loads(subprocess.check_output(args, text=True, input=json.dumps(data) if data else None))
+          def exists():
+              return bool(api(f"pulls?state=open&base=main&head={owner}:{branch}"))
+          def current():
+              return api("git/ref/heads/" + branch)["object"]["sha"] == commit
+          if not current() or exists():
+              print("Hay un envío posterior o una PR abierta.")
+              sys.exit(0)
+          base = api("git/ref/heads/main")["object"]["sha"]
+          diff = api(f"compare/{base}...{commit}")
+          if not diff["ahead_by"] or not diff["files"] or not current():
+              print("Sin cambios nuevos para incorporar.")
+              sys.exit(0)
+          try:
+              pr = api("pulls", {"head": branch, "base": "main", "title": f"Cambios de {branch}",
+                                "body": "Revisa las diferencias, las referencias de recursos y las pruebas del nivel antes de integrar."})
+              print(pr["html_url"])
+              if repo.casefold()=="erikcitoo/videojuego":
+                  try:
+                      api(f"issues/{int(pr['number'])}/assignees", {"assignees":["erikcitoo"]})
+                  except subprocess.CalledProcessError:
+                      print("::warning::PR creada. Comprueba en GitHub si Erik figura como responsable.")
+          except subprocess.CalledProcessError:
+              if not exists():
+                  raise
+              print("Otra ejecución abrió la PR.")

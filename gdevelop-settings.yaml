@@ -1,8 +1,7 @@
 preferences:
   autosaveOnPreview: true
   showDeprecatedInstructionWarning: true
-  eventsSheetZoomLevel: 100
 toolbarButtons:
-  - name: Subir mi rama (pulsa Ctrl+S antes)
-    icon: "⬆️"
-    npmScript: git-sync
+  - name: "Ayuda de Fallera Studio · AYUDA.html"
+    icon: "?"
+    npmScript: ayuda-fallera

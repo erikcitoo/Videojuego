@@ -2,9 +2,15 @@
 
 Repositorio oficial del equipo de desarrollo del videojuego en **GDevelop 5**.
 
+## Trabajar con Fallera Studio Oficial
+
+Abre el proyecto desde **Fallera Studio → Inicio → Abrir GDevelop**. Guarda en GDevelop y cierra el editor antes de sincronizar o publicar en tu rama mediante Fallera. Los antiguos accesos del piloto quedan retirados.
+
+En la barra del proyecto, **?** abre la guía del equipo. Puedes abrir **AYUDA.html** directamente en un navegador desde la carpeta del juego. En GitHub consulta el [plan de Navidad con tareas y dependencias](docs/PLAN_NAVIDAD.md).
+
 ## Documentación y Registro de Errores
 
-* **[Manual del Equipo (Instalación, GDevelop 5 y GitHub)](docs/MANUAL_EQUIPO.md)** — Guía paso a paso para configurar el ordenador, usar los accesos directos del Escritorio y entender cómo funciona Git por dentro.
+* **[Manual del Equipo (Instalación, GDevelop 5 y GitHub)](docs/MANUAL_EQUIPO.md)** — Instalación, ramas, sincronización y publicación desde Fallera Studio Oficial.
 * **[Convenciones Técnicas Oficiales](docs/CONVENCIONES_TECNICAS.md)** — Reglas obligatorias de nomenclatura (`snake_case`), prefijos por área, variables, capas (`Layers`) y formatos de archivos en `assets/`.
 * **[Reportar un Error (QA / Issues)](../../issues/new?template=bug_report.yml)** — Formulario directo para registrar fallos y asignarlos al responsable correspondiente.
 
@@ -12,21 +18,12 @@ Repositorio oficial del equipo de desarrollo del videojuego en **GDevelop 5**.
 
 ## Equipo y Ramas Asignadas
 
-| N.º Instalador | Integrante | Área / Rol Asignado | Rama Asignada |
+| N.º | Integrante | Área / Rol Asignado | Rama Asignada |
 | :---: | :--- | :--- | :--- |
-| **1** | **Adrián** | Audio y sonido | `audio/sonido-adrian` |
-| **2** | **Marta** | Arte de personajes | `art/personajes-marta` |
-| **3** | **Laura** | Arte de escenarios | `art/escenarios-laura` |
-| **4** | **Jaume** | Interfaz UI | `ui/interfaz-jaume` |
-| **5** | **Alexis** | Programación protagonista | `feat/protagonista-alexis` |
-| **6** | **Pablo** | Programación jefe | `feat/jefe-pablo` |
+| **1** | **Adrián** | Diseño, narrativa y sonido | `audio/sonido-adrian` |
+| **2** | **Marta** | Arte y animación de jefes | `art/personajes-marta` |
+| **3** | **Laura** | Escenarios e ilustraciones | `art/escenarios-laura` |
+| **4** | **Jaume** | Interfaz, menús y efectos | `ui/interfaz-jaume` |
+| **5** | **Alexis** | Protagonista y jefe 2 | `feat/protagonista-alexis` |
+| **6** | **Pablo** | Jefe 3 y sistemas comunes | `feat/jefe-pablo` |
 | **7** | **Erik** | Integración y QA (Administrador) | `qa/integracion-erik` |
-
----
-
-## Flujo Diario en 4 Pasos
-
-1. **Abrir siempre desde el Escritorio:** Haz doble clic en **`1 - Abrir Videojuego`** (descarga los últimos cambios aprobados en `main` antes de abrir GDevelop 5).
-2. **Editar solo en tu módulo:** Trabaja únicamente en tu hoja de eventos externa, tu diseño externo y tu subcarpeta dentro de `assets/`.
-3. **Guardar y cerrar:** Pulsa **`Ctrl + S`** en GDevelop 5, comprueba que desaparece el asterisco `*` y **cierra GDevelop por completo**.
-4. **Subir cambios:** Haz doble clic en **`2 - Subir Cambios`**, escribe qué has hecho y espera a que se genere automáticamente la *Pull Request* hacia `main`.

@@ -1,6 +1,6 @@
 {
   "name": "proyecto-videojuego-piloto",
   "scripts": {
-    "git-sync": "cmd /c Subir_Cambios.bat --desde-gdevelop"
+    "ayuda-fallera": "node docs/abrir-ayuda.cjs"
   }
 }
