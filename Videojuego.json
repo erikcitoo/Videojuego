@@ -93,22 +93,6 @@
   "resources": {
     "resources": [
       {
-        "file": "assets/escenarios/fondo upv.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo upv.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/mascleta_definitiva.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/mascleta_definitiva.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/Streak.png",
         "kind": "image",
         "metadata": "",
@@ -143,22 +127,6 @@
           "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/c693a024a868728da3e9e91c9d23513306582bda6ba10191afc24d6c5667dd5e_Explosion1.png",
           "name": "Explosion1.png"
         }
-      },
-      {
-        "file": "assets/escenarios/fondo 3d.webp",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/fondo 3d.webp",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/suelo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/suelo.png",
-        "smoothed": true,
-        "userAdded": false
       },
       {
         "file": "assets/personajes/plr_fallera.png",
@@ -335,38 +303,6 @@
         "userAdded": false
       },
       {
-        "file": "assets/escenarios/edificios_fondo_2.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/edificios_fondo_2.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/edificios_fondo_3.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/edificios_fondo_3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/edificios_fondo_5.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/edificios_fondo_5.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/edificios_fondo_6.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/edificios_fondo_6.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "assets/escenarios/env_mascleta_fondo.png",
         "kind": "image",
         "metadata": "",
@@ -487,14 +423,6 @@
         "kind": "image",
         "metadata": "",
         "name": "assets/escenarios/explosion_8_mascleta.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/escenarios/explosion_9___mascleta.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/escenarios/explosion_9___mascleta.png",
         "smoothed": true,
         "userAdded": false
       },
@@ -1063,14 +991,6 @@
         "kind": "image",
         "metadata": "",
         "name": "assets/ui/ui_boceto_hud.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/boss_petardo_suelo.gif",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/boss_petardo_suelo.gif",
         "smoothed": true,
         "userAdded": false
       },
