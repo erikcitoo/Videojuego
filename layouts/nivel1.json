@@ -80,6 +80,50 @@
         },
         {
           "name": "ui_barra_jefe_relleno"
+        },
+        {
+          "name": "ui_texto_nombre_jefe"
+        }
+      ]
+    },
+    {
+      "name": "Grupo_Enemigos",
+      "objects": [
+        {
+          "name": "boss_ninot1"
+        }
+      ]
+    },
+    {
+      "name": "Grupo_Danio_Jugador",
+      "objects": [
+        {
+          "name": "plr_bombeta"
+        }
+      ]
+    },
+    {
+      "name": "Grupo_Danio_Enemigo",
+      "objects": [
+        {
+          "name": "boss_proyectil_rasante"
+        },
+        {
+          "name": "boss_proyectil_lluvia"
+        }
+      ]
+    },
+    {
+      "name": "ui_grupo_avisos",
+      "objects": [
+        {
+          "name": "ui_aviso_ataque"
+        },
+        {
+          "name": "ui_aviso_rasante"
+        },
+        {
+          "name": "ui_aviso_lluvia"
         }
       ]
     }
@@ -4439,6 +4483,54 @@
               ]
             }
           ]
+        },
+        {
+          "name": "relleno_f2",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_barra_jefe_relleno_f2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 9,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 44
+                      },
+                      {
+                        "x": 512,
+                        "y": 86
+                      },
+                      {
+                        "x": 9,
+                        "y": 86
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6323,6 +6415,582 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "ui_texto_nombre_jefe",
+      "persistentUuid": "909c9ecf-663e-5c5c-bb9d-8cd5d9a38d1c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "FALLA INFANTIL",
+      "font": "ArchitectsDaughter.ttf",
+      "textAlignment": "center",
+      "characterSize": 24,
+      "color": {
+        "r": 255,
+        "g": 241,
+        "b": 184
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "55;22;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "FALLA INFANTIL",
+        "font": "ArchitectsDaughter.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 24,
+        "lineHeight": 0,
+        "color": "255;241;184"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_controles_inicio",
+      "persistentUuid": "b0eafe1e-2dcf-5e7b-b875-faed3d3dbfe4",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Moverse (A / D o Flechas) | Saltar (W / Espacio) | Disparar (Z / J / Clic izq.) | Dash (Q / Clic der.)",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "center",
+      "characterSize": 18,
+      "color": {
+        "r": 255,
+        "g": 248,
+        "b": 220
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "45;18;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Moverse (A / D o Flechas) | Saltar (W / Espacio) | Disparar (Z / J / Clic izq.) | Dash (Q / Clic der.)",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "255;248;220"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_aviso_ataque",
+      "persistentUuid": "e0d2fc32-69a1-590b-b11d-cc2cab50a2cd",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "aviso",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_aviso_ataque.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_aviso_rasante",
+      "persistentUuid": "5b8fab6e-20f9-5c90-ad8c-cc9db3bb5d4c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "aviso",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_aviso_rasante.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_aviso_lluvia",
+      "persistentUuid": "54ca0c5a-e011-5755-8dbe-75d6b0b3db60",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "aviso",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_aviso_lluvia.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "fx_impacto_golpe",
+      "persistentUuid": "8ef865e9-a943-559e-b145-5054d409637d",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "impacto",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_efecto_impacto.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_efecto_dano_jugador",
+      "persistentUuid": "185546ca-e9f4-5711-a89a-c8c7a8d8ec7c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "dano",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_efecto_dano_jugador.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 64,
+                        "y": 36
+                      },
+                      {
+                        "x": 1216,
+                        "y": 36
+                      },
+                      {
+                        "x": 1216,
+                        "y": 684
+                      },
+                      {
+                        "x": 64,
+                        "y": 684
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_volver_menu",
+      "persistentUuid": "8604fc9e-4479-537e-b41a-49bbe37f3c3f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "normal",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_volver.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 256,
+                    "y": 110
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 209
+                      },
+                      {
+                        "x": 25,
+                        "y": 209
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_continuar_victoria",
+      "persistentUuid": "fd5fbef4-b178-5a5e-9732-78ece440393d",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "normal",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_continuar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 256,
+                    "y": 110
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 209
+                      },
+                      {
+                        "x": 25,
+                        "y": 209
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_transicion_velo",
+      "persistentUuid": "a2bb3ca6-7f01-5174-92d6-ecb00e43abd9",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "velo",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/estados/ui_velo_fondo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 2,
+                        "y": 2
+                      },
+                      {
+                        "x": 30,
+                        "y": 2
+                      },
+                      {
+                        "x": 30,
+                        "y": 30
+                      },
+                      {
+                        "x": 2,
+                        "y": 30
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -6414,6 +7082,36 @@
       },
       {
         "objectName": "boss_petardo_subida"
+      },
+      {
+        "objectName": "ui_texto_nombre_jefe"
+      },
+      {
+        "objectName": "ui_texto_controles_inicio"
+      },
+      {
+        "objectName": "ui_aviso_ataque"
+      },
+      {
+        "objectName": "ui_aviso_rasante"
+      },
+      {
+        "objectName": "ui_aviso_lluvia"
+      },
+      {
+        "objectName": "fx_impacto_golpe"
+      },
+      {
+        "objectName": "ui_efecto_dano_jugador"
+      },
+      {
+        "objectName": "ui_boton_volver_menu"
+      },
+      {
+        "objectName": "ui_boton_continuar_victoria"
+      },
+      {
+        "objectName": "ui_transicion_velo"
       }
     ]
   },
