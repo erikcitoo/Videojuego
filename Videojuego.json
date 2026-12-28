@@ -1513,6 +1513,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/nivel1"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/nivel3"
     }
   ],
   "layoutsFolderStructure": {
@@ -1520,6 +1528,12 @@
     "children": [
       {
         "itemName": "Nivel1"
+      },
+      {
+        "itemName": "Nivel2"
+      },
+      {
+        "itemName": "Nivel3"
       }
     ]
   },
@@ -1547,28 +1561,127 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/eventos_escenario"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_protagonista_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_jefe_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_interfaz_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_estados_reinicio_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_personajes_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_escenario_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_escenario_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_personajes_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_estados_reinicio_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_interfaz_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_jefe_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_protagonista_nivel3"
     }
   ],
   "externalEventsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "Eventos_Protagonista"
+        "folderName": "Nivel1",
+        "children": [
+          {
+            "itemName": "Eventos_Escenario"
+          },
+          {
+            "itemName": "Eventos_Personajes"
+          },
+          {
+            "itemName": "Eventos_Estados_Reinicio"
+          },
+          {
+            "itemName": "Eventos_Interfaz"
+          },
+          {
+            "itemName": "Eventos_Jefe"
+          },
+          {
+            "itemName": "Eventos_Protagonista"
+          }
+        ]
       },
       {
-        "itemName": "Eventos_Jefe"
+        "folderName": "Nivel2",
+        "children": [
+          {
+            "itemName": "Eventos_Escenario_Nivel2"
+          },
+          {
+            "itemName": "Eventos_Personajes_Nivel2"
+          },
+          {
+            "itemName": "Eventos_Estados_Reinicio_Nivel2"
+          },
+          {
+            "itemName": "Eventos_Interfaz_Nivel2"
+          },
+          {
+            "itemName": "Eventos_Jefe_Nivel2"
+          },
+          {
+            "itemName": "Eventos_Protagonista_Nivel2"
+          }
+        ]
       },
       {
-        "itemName": "Eventos_Interfaz"
-      },
-      {
-        "itemName": "Eventos_Estados_Reinicio"
-      },
-      {
-        "itemName": "Eventos_Personajes"
-      },
-      {
-        "itemName": "Eventos_Escenario"
+        "folderName": "Nivel3",
+        "children": [
+          {
+            "itemName": "Eventos_Escenario_Nivel3"
+          },
+          {
+            "itemName": "Eventos_Personajes_Nivel3"
+          },
+          {
+            "itemName": "Eventos_Estados_Reinicio_Nivel3"
+          },
+          {
+            "itemName": "Eventos_Interfaz_Nivel3"
+          },
+          {
+            "itemName": "Eventos_Jefe_Nivel3"
+          },
+          {
+            "itemName": "Eventos_Protagonista_Nivel3"
+          }
+        ]
       }
     ]
   },
@@ -1684,28 +1797,127 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_estados_reinicio"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_protagonista_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_jefe_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_interfaz_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_estados_reinicio_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_personajes_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_escenario_nivel2"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_escenario_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_personajes_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_estados_reinicio_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_interfaz_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_jefe_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_protagonista_nivel3"
     }
   ],
   "externalLayoutsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "Layout_Escenario"
+        "folderName": "Nivel1",
+        "children": [
+          {
+            "itemName": "Layout_Estados_Reinicio"
+          },
+          {
+            "itemName": "Layout_Jefe"
+          },
+          {
+            "itemName": "Layout_Protagonista"
+          },
+          {
+            "itemName": "Layout_Interfaz"
+          },
+          {
+            "itemName": "Layout_Personajes"
+          },
+          {
+            "itemName": "Layout_Escenario"
+          }
+        ]
       },
       {
-        "itemName": "Layout_Personajes"
+        "folderName": "Nivel2",
+        "children": [
+          {
+            "itemName": "Layout_Escenario_Nivel2"
+          },
+          {
+            "itemName": "Layout_Personajes_Nivel2"
+          },
+          {
+            "itemName": "Layout_Estados_Reinicio_Nivel2"
+          },
+          {
+            "itemName": "Layout_Interfaz_Nivel2"
+          },
+          {
+            "itemName": "Layout_Jefe_Nivel2"
+          },
+          {
+            "itemName": "Layout_Protagonista_Nivel2"
+          }
+        ]
       },
       {
-        "itemName": "Layout_Interfaz"
-      },
-      {
-        "itemName": "Layout_Protagonista"
-      },
-      {
-        "itemName": "Layout_Jefe"
-      },
-      {
-        "itemName": "Layout_Estados_Reinicio"
+        "folderName": "Nivel3",
+        "children": [
+          {
+            "itemName": "Layout_Escenario_Nivel3"
+          },
+          {
+            "itemName": "Layout_Personajes_Nivel3"
+          },
+          {
+            "itemName": "Layout_Estados_Reinicio_Nivel3"
+          },
+          {
+            "itemName": "Layout_Interfaz_Nivel3"
+          },
+          {
+            "itemName": "Layout_Jefe_Nivel3"
+          },
+          {
+            "itemName": "Layout_Protagonista_Nivel3"
+          }
+        ]
       }
     ]
   }
