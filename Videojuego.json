@@ -1493,6 +1493,86 @@
         "name": "assets/escenarios/f12.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_fondo.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_fondo.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_disparo.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_disparo.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_dano_fallera.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_dano_fallera.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_victoria.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_victoria.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_derrota.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_derrota.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_impacto_madera.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_impacto_madera.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_aviso_ataque.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_aviso_ataque.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/audio/sfx_petardos.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/audio/sfx_petardos.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -1609,6 +1689,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/eventos_protagonista_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_sonido"
     }
   ],
   "externalEventsFolderStructure": {
@@ -1634,6 +1718,9 @@
           },
           {
             "itemName": "Eventos_Protagonista"
+          },
+          {
+            "itemName": "Eventos_Sonido"
           }
         ]
       },
