@@ -1,5 +1,5 @@
 {
-  "firstLayout": "",
+  "firstLayout": "Menu",
   "gdVersion": {
     "build": 290,
     "major": 5,
@@ -1573,6 +1573,198 @@
         "preloadAsSound": false,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_fondo_menu.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_fondo_menu.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_fondo_seleccion.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_fondo_seleccion.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_pantalla_intro.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_pantalla_intro.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_pantalla_final.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_pantalla_final.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_tarjeta_nivel1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_tarjeta_nivel1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_tarjeta_nivel2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_tarjeta_nivel2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_tarjeta_nivel3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_tarjeta_nivel3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_tarjeta_bloqueada.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_tarjeta_bloqueada.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_sello_completado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_sello_completado.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_seleccion.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_seleccion.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_historia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_historia.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_continuar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_continuar.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_boton_volver.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_boton_volver.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_barra_jefe_relleno_f2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_barra_jefe_relleno_f2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_aviso_ataque.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_aviso_ataque.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_aviso_rasante.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_aviso_rasante.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_aviso_lluvia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_aviso_lluvia.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_efecto_impacto.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_efecto_impacto.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_efecto_dano_jugador.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_efecto_dano_jugador.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_bombeta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_bombeta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_rasante.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_rasante.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_triple.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_triple.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_mascleta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_mascleta.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ui/ui_proyectil_crema.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/ui/ui_proyectil_crema.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1587,6 +1779,54 @@
       "persistentUuid": "e86f9854-dc2f-4427-bbd2-18bd59358b19",
       "type": "string",
       "value": "inicio"
+    },
+    {
+      "name": "g_nivel_actual",
+      "persistentUuid": "7b8bdc65-4776-5458-aa76-e44776a5584d",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "g_nivel_desbloqueado",
+      "persistentUuid": "ba7763e1-62be-5706-925b-3d973171420e",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "g_jefe_1_derrotado",
+      "persistentUuid": "b75b5b76-d9eb-5fda-80fe-3c4afaf44d50",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "g_jefe_2_derrotado",
+      "persistentUuid": "4a54bc4b-e7ab-52aa-a8a4-edff067dcfef",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "g_jefe_3_derrotado",
+      "persistentUuid": "17771d18-528f-5a1f-82c7-4640131a268b",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "g_nombre_jefe",
+      "persistentUuid": "fd0fa225-0115-5aa1-8b83-c3888e55a27a",
+      "type": "string",
+      "value": "FALLA INFANTIL"
+    },
+    {
+      "name": "g_aviso_tipo",
+      "persistentUuid": "6068b714-f91d-5bdc-bff8-89cfc9599afd",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "g_fase_jefe",
+      "persistentUuid": "d1701254-eddc-59ba-9b22-e02b7cc7b16d",
+      "type": "number",
+      "value": 1
     }
   ],
   "layouts": [
@@ -1601,11 +1841,39 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/menu"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/seleccion"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/intro"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/final"
     }
   ],
   "layoutsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
+      {
+        "itemName": "Menu"
+      },
+      {
+        "itemName": "Seleccion"
+      },
+      {
+        "itemName": "Intro"
+      },
+      {
+        "itemName": "Final"
+      },
       {
         "itemName": "Nivel1"
       },
@@ -1693,6 +1961,22 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/eventos_sonido"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_menu"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_seleccion"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_intro"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/eventos_final"
     }
   ],
   "externalEventsFolderStructure": {
@@ -1767,6 +2051,23 @@
           },
           {
             "itemName": "Eventos_Protagonista_Nivel3"
+          }
+        ]
+      },
+      {
+        "folderName": "Menus",
+        "children": [
+          {
+            "itemName": "Eventos_Menu"
+          },
+          {
+            "itemName": "Eventos_Seleccion"
+          },
+          {
+            "itemName": "Eventos_Intro"
+          },
+          {
+            "itemName": "Eventos_Final"
           }
         ]
       }
@@ -1932,6 +2233,22 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalLayouts/layout_protagonista_nivel3"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_menu"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_seleccion"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_intro"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalLayouts/layout_final"
     }
   ],
   "externalLayoutsFolderStructure": {
@@ -2003,6 +2320,23 @@
           },
           {
             "itemName": "Layout_Protagonista_Nivel3"
+          }
+        ]
+      },
+      {
+        "folderName": "Menus",
+        "children": [
+          {
+            "itemName": "Layout_Menu"
+          },
+          {
+            "itemName": "Layout_Seleccion"
+          },
+          {
+            "itemName": "Layout_Intro"
+          },
+          {
+            "itemName": "Layout_Final"
           }
         ]
       }

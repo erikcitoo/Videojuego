@@ -1,0 +1,1132 @@
+{
+  "b": 38,
+  "disableInputWhenNotFocused": true,
+  "mangledName": "Seleccion",
+  "name": "Seleccion",
+  "r": 28,
+  "renderer3DWorldScale": 100,
+  "standardSortMethod": true,
+  "stopSoundsOnStartup": true,
+  "title": "La Semana de Fuego - Seleccion",
+  "v": 22,
+  "uiSettings": {
+    "grid": false,
+    "gridType": "rectangular",
+    "gridWidth": 32,
+    "gridHeight": 32,
+    "gridDepth": 32,
+    "gridOffsetX": 0,
+    "gridOffsetY": 0,
+    "gridOffsetZ": 0,
+    "gridColor": 10401023,
+    "gridAlpha": 0.8,
+    "snap": false,
+    "zoomFactor": 0.65,
+    "windowMask": false,
+    "selectedLayer": "",
+    "gameEditorMode": "instances-editor",
+    "editorMode": "2d-editor"
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "name": "s_niveles_listos",
+      "persistentUuid": "2e53a47c-c8dc-4879-a927-5fb52e986595",
+      "type": "number",
+      "value": 1
+    }
+  ],
+  "instances": [],
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_fondo_seleccion",
+      "persistentUuid": "f257c105-38fc-5768-9b5e-55fe7d07f520",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "fondo",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_fondo_seleccion.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 64,
+                        "y": 36
+                      },
+                      {
+                        "x": 1216,
+                        "y": 36
+                      },
+                      {
+                        "x": 1216,
+                        "y": 684
+                      },
+                      {
+                        "x": 64,
+                        "y": 684
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_tarjeta_nivel_1",
+      "persistentUuid": "55065c69-1e8e-5911-b7d1-b3fd2d2d5de8",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "desbloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_nivel1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_bloqueada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_tarjeta_nivel_2",
+      "persistentUuid": "f5a19d87-266f-5bf7-bde2-6c6fdbebf579",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "desbloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_nivel2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_bloqueada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_tarjeta_nivel_3",
+      "persistentUuid": "7079bed5-c6b1-5e7a-922d-3214ccc45e1f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "desbloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_nivel3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bloqueada",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_tarjeta_bloqueada.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 192,
+                    "y": 256
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 19,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 25
+                      },
+                      {
+                        "x": 365,
+                        "y": 487
+                      },
+                      {
+                        "x": 19,
+                        "y": 487
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_sello_1",
+      "persistentUuid": "63921d34-f28a-5637-9deb-e19c24a43c89",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "sello",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_sello_completado.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_sello_2",
+      "persistentUuid": "98b06d62-91f8-5615-8d35-8e5753c9edd5",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "sello",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_sello_completado.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_sello_3",
+      "persistentUuid": "7b38ca88-151b-5662-a55c-ca1ed52cc5a9",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "sello",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_sello_completado.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 128,
+                    "y": 128
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 12,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 12
+                      },
+                      {
+                        "x": 244,
+                        "y": 244
+                      },
+                      {
+                        "x": 12,
+                        "y": 244
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_estado_1",
+      "persistentUuid": "d6ee71ba-987f-5b01-a609-6fec809c560f",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "NIVEL 1 - DISPONIBLE",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "center",
+      "characterSize": 19,
+      "color": {
+        "r": 255,
+        "g": 243,
+        "b": 190
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "55;22;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "NIVEL 1 - DISPONIBLE",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 19,
+        "lineHeight": 0,
+        "color": "255;243;190"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_estado_2",
+      "persistentUuid": "b9417e02-5470-5361-b4e8-42a871e49cc5",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "NIVEL 2 - BLOQUEADO",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "center",
+      "characterSize": 19,
+      "color": {
+        "r": 230,
+        "g": 224,
+        "b": 210
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "55;22;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "NIVEL 2 - BLOQUEADO",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 19,
+        "lineHeight": 0,
+        "color": "230;224;210"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_estado_3",
+      "persistentUuid": "f8b0950c-61e2-50ec-82d6-17cb0b56d0e4",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "NIVEL 3 - BLOQUEADO",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "center",
+      "characterSize": 19,
+      "color": {
+        "r": 230,
+        "g": 224,
+        "b": 210
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "55;22;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "NIVEL 3 - BLOQUEADO",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 19,
+        "lineHeight": 0,
+        "color": "230;224;210"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "ui_texto_aviso_seleccion",
+      "persistentUuid": "bcc44007-dc36-51e6-a9ea-d442f2d37298",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Elige un combate para defender Valencia",
+      "font": "assets/estados/BubbleRound.ttf",
+      "textAlignment": "center",
+      "characterSize": 20,
+      "color": {
+        "r": 255,
+        "g": 248,
+        "b": 220
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": true,
+        "italic": false,
+        "outlineColor": "55;22;8",
+        "outlineThickness": 4,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 3,
+        "shadowColor": "25;10;4",
+        "shadowDistance": 3,
+        "shadowOpacity": 165,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Elige un combate para defender Valencia",
+        "font": "assets/estados/BubbleRound.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "255;248;220"
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_volver",
+      "persistentUuid": "b274c6fc-db0d-5e25-9430-9aa32fb5c6b3",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "normal",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_volver.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 256,
+                    "y": 110
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 209
+                      },
+                      {
+                        "x": 25,
+                        "y": 209
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_boton_final",
+      "persistentUuid": "85e8175b-040f-576f-bcd6-7f0d6d6a9b9d",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "normal",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/ui/ui_boton_continuar.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 256,
+                    "y": 110
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 25,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 11
+                      },
+                      {
+                        "x": 487,
+                        "y": 209
+                      },
+                      {
+                        "x": 25,
+                        "y": 209
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "ui_transicion_velo",
+      "persistentUuid": "a2bb3ca6-7f01-5174-92d6-ecb00e43abd9",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "velo",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/estados/ui_velo_fondo.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 2,
+                        "y": 2
+                      },
+                      {
+                        "x": 30,
+                        "y": 2
+                      },
+                      {
+                        "x": 30,
+                        "y": 30
+                      },
+                      {
+                        "x": 2,
+                        "y": 30
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "ui_fondo_seleccion"
+      },
+      {
+        "objectName": "ui_tarjeta_nivel_1"
+      },
+      {
+        "objectName": "ui_tarjeta_nivel_2"
+      },
+      {
+        "objectName": "ui_tarjeta_nivel_3"
+      },
+      {
+        "objectName": "ui_sello_1"
+      },
+      {
+        "objectName": "ui_sello_2"
+      },
+      {
+        "objectName": "ui_sello_3"
+      },
+      {
+        "objectName": "ui_texto_estado_1"
+      },
+      {
+        "objectName": "ui_texto_estado_2"
+      },
+      {
+        "objectName": "ui_texto_estado_3"
+      },
+      {
+        "objectName": "ui_texto_aviso_seleccion"
+      },
+      {
+        "objectName": "ui_boton_volver"
+      },
+      {
+        "objectName": "ui_boton_final"
+      },
+      {
+        "objectName": "ui_transicion_velo"
+      }
+    ]
+  },
+  "events": [
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "name": "Cargar interfaz",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+              },
+              "parameters": [
+                "",
+                "\"Layout_Seleccion\"",
+                "0",
+                "0",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Eventos_Seleccion"
+        }
+      ],
+      "parameters": []
+    }
+  ],
+  "layers": [
+    {
+      "ambientLightColorB": 200,
+      "ambientLightColorG": 200,
+      "ambientLightColorR": 200,
+      "camera2DPlaneMaxDrawingDistance": 5000,
+      "camera3DFarPlaneDistance": 10000,
+      "camera3DFieldOfView": 45,
+      "camera3DNearPlaneDistance": 3,
+      "cameraType": "",
+      "followBaseLayerCamera": false,
+      "isLightingLayer": false,
+      "isLocked": false,
+      "name": "",
+      "renderingType": "",
+      "visibility": true,
+      "cameras": [
+        {
+          "defaultSize": true,
+          "defaultViewport": true,
+          "height": 0,
+          "viewportBottom": 1,
+          "viewportLeft": 0,
+          "viewportRight": 1,
+          "viewportTop": 0,
+          "width": 0
+        }
+      ],
+      "effects": []
+    }
+  ],
+  "behaviorsSharedData": [
+    {
+      "name": "Animation",
+      "type": "AnimatableCapability::AnimatableBehavior"
+    },
+    {
+      "name": "Effect",
+      "type": "EffectCapability::EffectBehavior"
+    },
+    {
+      "name": "Flippable",
+      "type": "FlippableCapability::FlippableBehavior"
+    },
+    {
+      "name": "Opacity",
+      "type": "OpacityCapability::OpacityBehavior"
+    },
+    {
+      "name": "Resizable",
+      "type": "ResizableCapability::ResizableBehavior"
+    },
+    {
+      "name": "Scale",
+      "type": "ScalableCapability::ScalableBehavior"
+    },
+    {
+      "name": "Text",
+      "type": "TextContainerCapability::TextContainerBehavior"
+    },
+    {
+      "name": "Tween",
+      "type": "Tween::TweenBehavior"
+    }
+  ]
+}
