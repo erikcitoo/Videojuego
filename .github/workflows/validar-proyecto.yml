@@ -1,0 +1,179 @@
+name: Validar el proyecto y sus niveles
+on:
+  push:
+    branches:
+      - main
+      - audio/sonido-adrian
+      - art/personajes-marta
+      - art/escenarios-laura
+      - ui/interfaz-jaume
+      - feat/protagonista-alexis
+      - feat/jefe-pablo
+      - qa/integracion-erik
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    if: github.event.deleted != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Descargar solo la revisión que se comprueba
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Comprobar JSON, referencias y asociaciones de escena
+        shell: python -I {0}
+        run: |
+          import json, os, re, sys
+          from functools import lru_cache
+          from pathlib import Path
+          root = Path.cwd()
+          def fail(message):
+              raise ValueError(message)
+          def pairs(items):
+              obj = {}
+              for key, value in items:
+                  if key in obj:
+                      fail("Clave repetida " + repr(key))
+                  obj[key] = value
+              return obj
+          @lru_cache(maxsize=256)
+          def entries(directory):
+              return set(os.listdir(directory))
+          def checked_file(path):
+              file = root
+              for part in path.split("/"):
+                  if (not part or part.startswith(".") or part.endswith((" ", ".")) or
+                          re.search(r'[\\:*?"<>|\x00-\x1f]', part)):
+                      fail("Ruta no válida " + repr(path))
+                  names = entries(file)
+                  if part not in names:
+                      if any(n.casefold() == part.casefold() for n in names):
+                          fail("No coinciden las mayúsculas de " + repr(path))
+                      fail("Falta el archivo " + repr(path))
+                  file = file / part
+                  if file.is_symlink():
+                      fail("Enlace no permitido " + repr(path))
+              if not file.is_file():
+                  fail("Falta el archivo " + repr(path) + ". Comprueba también las mayúsculas.")
+              return file
+          def document(path):
+              file = checked_file(path)
+              try:
+                  doc = json.loads(file.read_text(encoding="utf-8-sig"), object_pairs_hook=pairs, parse_constant=fail)
+              except ValueError as exc:
+                  fail("JSON inválido en " + repr(path) + " · " + str(exc))
+              if not isinstance(doc, dict):
+                  fail("Se esperaba un objeto en " + repr(path))
+              return doc
+          def normalized(value):
+              if not isinstance(value, str) or not value.strip():
+                  fail("Nombre o ruta de recurso vacío")
+              return re.sub(r"^(?:\./)+", "", value.replace("\\", "/"))
+          def resources(project):
+              if "resources" not in project:
+                  return 0
+              group = project["resources"]
+              if not isinstance(group, dict) or not isinstance(group.get("resources"), list):
+                  fail("Catálogo resources.resources inválido")
+              names, paths, errors = set(), set(), []
+              for i, record in enumerate(group["resources"], 1):
+                  try:
+                      if not isinstance(record, dict):
+                          fail("Entrada inválida en resources.resources")
+                      name, path = normalized(record.get("name")), normalized(record.get("file"))
+                      if not name.strip() or name.casefold() in names:
+                          errors.append(f"{i}. Nombre vacío o duplicado {name!r}")
+                      if path.casefold() in paths:
+                          errors.append(f"{i}. Ruta duplicada {path!r}")
+                      names.add(name.casefold())
+                      paths.add(path.casefold())
+                      checked_file(path)
+                  except (ValueError, OSError) as exc:
+                      errors.append(f"{i}. {exc}")
+              if errors:
+                  fail(f"{len(errors)} errores en resources.resources · " + " · ".join(errors[:20]))
+              return len(names)
+          def verify():
+              candidates = [p for p in ("Videojuego.json","Prueba.json") if p in entries(root)]
+              if len(candidates) != 1:
+                  fail("Se necesita un único proyecto en la raíz, Videojuego.json o Prueba.json.")
+              entry = candidates[0]
+              project = document(entry)
+              if project["gdVersion"]["major"] != 5 or project["properties"].get("folderProject") is not True:
+                  fail("Se necesita un proyecto GDevelop 5 en varios archivos.")
+              paths, names, scenes = set(), set(), set()
+              related = []
+              for key in ["layouts","externalEvents","externalLayouts","eventsFunctionsExtensions","extensions"]:
+                  modules = project.get(key, [])
+                  if not isinstance(modules, list):
+                      fail("Se esperaba una lista en " + key)
+                  extension = key in ("eventsFunctionsExtensions","extensions")
+                  for item in modules:
+                      if extension and "referenceTo" not in item and "__REFERENCE_TO_SPLIT_OBJECT" not in item and isinstance(item.get("eventsFunctions"),list):
+                          node, path = item, entry
+                      else:
+                          path = item.get("referenceTo", "").removeprefix("/")
+                          allowed = ("eventsFunctionsExtensions","extensions") if extension else (key,)
+                          if item.get("__REFERENCE_TO_SPLIT_OBJECT") is not True or "/" not in path or path.split("/")[0] not in allowed:
+                              fail("Referencia incorrecta en " + key + " · " + repr(path))
+                          if not path.lower().endswith(".json"):
+                              path += ".json"
+                          if path.casefold() in paths:
+                              fail("Referencia repetida " + repr(path))
+                          paths.add(path.casefold())
+                          node = document(path)
+                      for field in ("events","instances","eventsFunctions"):
+                          values = node.get(field, [])
+                          if not isinstance(values,list) or not all(isinstance(v,dict) for v in values):
+                              fail("Lista inválida en " + repr(path) + " · " + field)
+                          if field == "instances":
+                              ids = set()
+                              for instance in values:
+                                  uid = instance.get("persistentUuid","")
+                                  if not isinstance(uid,str) or (uid and uid.casefold() in ids):
+                                      fail("Identificador de instancia inválido o duplicado en " + repr(path))
+                                  ids.add(uid.casefold())
+                      if not isinstance(node.get("associatedLayout",""),str):
+                          fail("Asociación inválida en " + repr(path))
+                      name = node.get("name")
+                      if not isinstance(name,str) or not name.strip():
+                          fail("Falta el nombre en " + repr(path))
+                      identity = ("extension" if extension else key, name)
+                      if identity in names:
+                          fail("Nombre repetido " + repr(name))
+                      names.add(identity)
+                      if key == "layouts":
+                          scenes.add(name)
+                      if key in ("externalLayouts","externalEvents"):
+                          related.append((name,path,node.get("associatedLayout")))
+              if not scenes:
+                  fail("No hay escenas.")
+              if not isinstance(project.get("firstLayout",""),str) or (project.get("firstLayout") and project["firstLayout"] not in scenes):
+                  fail("La escena inicial no existe.")
+              for name,path,scene in related:
+                  if scene and scene not in scenes:
+                      fail(repr(path) + " apunta a una escena ausente " + repr(scene))
+                  suffix = re.search(r"_Nivel[ _-]*([0-9]+)$",name,re.I)
+                  if suffix:
+                      possible = [s for s in scenes if re.fullmatch("Nivel[ _-]*"+suffix[1],s,re.I)]
+                      if (scene and scene not in possible) or (not scene and len(possible)!=1):
+                          fail("Comprueba en GDevelop la asociación de " + repr(path) + " con Nivel" + suffix[1])
+              count = resources(project)
+              with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as out:
+                  print(f"### Validación de GDevelop 5 · {entry} · {count} recursos",file=out)
+                  scene_count = "1 escena" if len(scenes) == 1 else f"{len(scenes)} escenas"
+                  print(f"{scene_count} · {len(related)} hojas y diseños · {len(names)} módulos en total.",file=out)
+                  print("Se comprobaron los JSON y sus referencias. Prueba también el nivel en GDevelop.",file=out)
+          try:
+              verify()
+          except (ValueError,TypeError,KeyError,AttributeError,OSError) as exc:
+              print("Validación fallida · " + repr(str(exc)),file=sys.stderr)
+              sys.exit(1)
